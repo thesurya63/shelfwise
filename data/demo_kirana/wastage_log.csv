@@ -1,0 +1,37 @@
+date,sku_id,batch_id,qty,reason,value_at_cost_inr
+2026-09-02,KS001,B00001,26,Expired,797.94
+2026-09-02,KS007,B00007,10,Expired,595.2
+2026-09-02,KS026,B00026,1,Damaged / spilled,23.66
+2026-09-03,KS118,B00118,1,Damaged / spilled,92.65
+2026-09-04,KS137,B00137,1,Damaged / spilled,77.9
+2026-09-08,KS028,B00028,1,Damaged / spilled,273.0
+2026-09-11,KS045,B00253,1,Damaged / spilled,197.8
+2026-09-14,KS107,B00486,1,Damaged / spilled,15.3
+2026-09-15,KS134,B00458,1,Damaged / spilled,369.0
+2026-09-16,KS062,B00508,1,Damaged / spilled,59.5
+2026-09-20,KS072,B00367,1,Damaged / spilled,103.2
+2026-09-21,KS010,B00587,1,Expired,35.1
+2026-09-22,KS048,B00296,1,Damaged / spilled,248.4
+2026-09-27,KS040,B00544,1,Damaged / spilled,80.1
+2026-10-03,KS076,B00918,1,Damaged / spilled,102.0
+2026-10-07,KS040,B01133,1,Damaged / spilled,80.1
+2026-10-08,KS071,B01160,1,Damaged / spilled,64.5
+2026-10-13,KS012,B01403,1,Damaged / spilled,40.5
+2026-10-15,KS084,B01293,1,Damaged / spilled,102.08
+2026-10-16,KS010,B01371,1,Expired,35.1
+2026-10-24,KS018,B01744,1,Damaged / spilled,13.12
+2026-10-26,KS022,B01636,1,Damaged / spilled,273.0
+2026-10-29,KS044,B01792,1,Damaged / spilled,206.08
+2026-10-30,KS005,B01706,1,Damaged / spilled,91.14
+2026-11-03,KS133,B01782,1,Damaged / spilled,89.04
+2026-11-04,KS011,B02027,1,Damaged / spilled,40.5
+2026-11-07,KS005,B02021,1,Damaged / spilled,91.14
+2026-11-08,KS091,B02183,1,Damaged / spilled,154.0
+2026-11-10,KS134,B01256,1,Damaged / spilled,369.0
+2026-11-13,KS010,B02243,1,Expired,35.1
+2026-11-13,KS010,B02284,1,Expired,35.1
+2026-11-13,KS044,B02269,1,Damaged / spilled,206.08
+2026-11-15,KS128,B02254,1,Damaged / spilled,79.68
+2026-11-18,KS043,B02428,1,Damaged / spilled,253.0
+2026-11-19,KS065,B02541,1,Damaged / spilled,25.8
+2026-11-24,KS063,B02257,1,Damaged / spilled,60.2

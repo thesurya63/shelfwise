@@ -1,0 +1,165 @@
+{
+  "grn_id": "GRN0479",
+  "supplier_id": "SUP01",
+  "supplier_name": "Sri Lakshmi Dairy Agency",
+  "invoice_no": "01/2611/0479",
+  "date": "2026-11-29",
+  "grand_total_inr": 5183.74,
+  "photo_style": true,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "AMUL FRESH TONED MILK",
+      "sku_id": "KS001",
+      "product_name": "Fresh Toned Milk",
+      "qty": 30,
+      "rate_inr": 30.69,
+      "amount_inr": 920.7,
+      "expiry_date": "2026-11-30",
+      "batch_id": "B02874"
+    },
+    {
+      "line": 2,
+      "printed_name": "BRITANNIA DAILY FRESH DAHI",
+      "sku_id": "KS002",
+      "product_name": "Daily Fresh Dahi",
+      "qty": 4,
+      "rate_inr": 9.3,
+      "amount_inr": 37.2,
+      "expiry_date": "2026-12-04",
+      "batch_id": "B02875"
+    },
+    {
+      "line": 3,
+      "printed_name": "ID FRESH NATURAL THICK",
+      "sku_id": "KS003",
+      "product_name": "Fresh Natural Thick Curd",
+      "qty": 7,
+      "rate_inr": 111.6,
+      "amount_inr": 781.2,
+      "expiry_date": "2026-12-03",
+      "batch_id": "B02876"
+    },
+    {
+      "line": 4,
+      "printed_name": "AMUL MALAI PANEER",
+      "sku_id": "KS004",
+      "product_name": "Malai Paneer",
+      "qty": 8,
+      "rate_inr": 69.75,
+      "amount_inr": 558.0,
+      "expiry_date": "2026-12-05",
+      "batch_id": "B02877"
+    },
+    {
+      "line": 5,
+      "printed_name": "AMUL LASSI ROSE FLAVOUR",
+      "sku_id": "KS006",
+      "product_name": "Lassi - Rose Flavour",
+      "qty": 1,
+      "rate_inr": 130.2,
+      "amount_inr": 130.2,
+      "expiry_date": "2026-12-04",
+      "batch_id": "B02878"
+    },
+    {
+      "line": 6,
+      "printed_name": "AMUL HOMOGENISED TONED MIL",
+      "sku_id": "KS007",
+      "product_name": "Homogenised Toned Milk",
+      "qty": 12,
+      "rate_inr": 59.52,
+      "amount_inr": 714.24,
+      "expiry_date": "2026-12-01",
+      "batch_id": "B02879"
+    },
+    {
+      "line": 7,
+      "printed_name": "BRITANNIA DAILY FRESH DAHI",
+      "sku_id": "KS008",
+      "product_name": "Daily Fresh - Dahi",
+      "qty": 2,
+      "rate_inr": 18.6,
+      "amount_inr": 37.2,
+      "expiry_date": "2026-12-03",
+      "batch_id": "B02880"
+    },
+    {
+      "line": 8,
+      "printed_name": "ID CREAMY THICK CURD",
+      "sku_id": "KS009",
+      "product_name": "Creamy Thick Curd",
+      "qty": 4,
+      "rate_inr": 32.55,
+      "amount_inr": 130.2,
+      "expiry_date": "2026-12-04",
+      "batch_id": "B02881"
+    },
+    {
+      "line": 9,
+      "printed_name": "FRESHO WHITE SANDWICH BREA",
+      "sku_id": "KS010",
+      "product_name": "White Sandwich Bread - Safe, Preservative Free",
+      "qty": 3,
+      "rate_inr": 35.1,
+      "amount_inr": 105.3,
+      "expiry_date": "2026-12-02",
+      "batch_id": "B02882"
+    },
+    {
+      "line": 10,
+      "printed_name": "BRITANNIA BROWN BREAD",
+      "sku_id": "KS011",
+      "product_name": "Brown Bread",
+      "qty": 7,
+      "rate_inr": 40.5,
+      "amount_inr": 283.5,
+      "expiry_date": "2026-12-03",
+      "batch_id": "B02883"
+    },
+    {
+      "line": 11,
+      "printed_name": "BRITANNIA MILK BREAD",
+      "sku_id": "KS012",
+      "product_name": "Milk Bread",
+      "qty": 6,
+      "rate_inr": 40.5,
+      "amount_inr": 243.0,
+      "expiry_date": "2026-12-02",
+      "batch_id": "B02884"
+    },
+    {
+      "line": 12,
+      "printed_name": "BRITANNIA BREAD HEALTHY SL",
+      "sku_id": "KS013",
+      "product_name": "Bread - Healthy Slice",
+      "qty": 4,
+      "rate_inr": 40.5,
+      "amount_inr": 162.0,
+      "expiry_date": "2026-12-03",
+      "batch_id": "B02885"
+    },
+    {
+      "line": 13,
+      "printed_name": "FRESHO FARM EGGS TABLE",
+      "sku_id": "KS014",
+      "product_name": "Farm Eggs - Table Tray, Medium, Antibiotic Residue-Free",
+      "qty": 5,
+      "rate_inr": 101.2,
+      "amount_inr": 506.0,
+      "expiry_date": "2026-12-12",
+      "batch_id": "B02886"
+    },
+    {
+      "line": 14,
+      "printed_name": "FRESHO COUNTRY EGGS ANTIBI",
+      "sku_id": "KS015",
+      "product_name": "Country Eggs - Kadaknath, Small, Antibiotic Residue-Free",
+      "qty": 5,
+      "rate_inr": 115.0,
+      "amount_inr": 575.0,
+      "expiry_date": "2026-12-11",
+      "batch_id": "B02887"
+    }
+  ]
+}

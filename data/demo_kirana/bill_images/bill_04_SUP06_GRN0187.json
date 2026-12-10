@@ -1,0 +1,44 @@
+{
+  "grn_id": "GRN0187",
+  "supplier_id": "SUP06",
+  "supplier_name": "Coastal Beverages",
+  "invoice_no": "06/2610/0187",
+  "date": "2026-10-09",
+  "grand_total_inr": 7825.1,
+  "photo_style": false,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "BISLERI SODA THE CLUB",
+      "sku_id": "KS107",
+      "product_name": "Soda - The Club",
+      "qty": 12,
+      "rate_inr": 15.3,
+      "amount_inr": 183.6,
+      "expiry_date": "2027-03-20",
+      "batch_id": "B01250"
+    },
+    {
+      "line": 2,
+      "printed_name": "SPRITE SOFT DRINK",
+      "sku_id": "KS106",
+      "product_name": "Soft Drink",
+      "qty": 17,
+      "rate_inr": 433.5,
+      "amount_inr": 7369.5,
+      "expiry_date": "2027-03-18",
+      "batch_id": "B01251"
+    },
+    {
+      "line": 3,
+      "printed_name": "KINLEY DRINKING WATER WITH",
+      "sku_id": "KS112",
+      "product_name": "Drinking Water With Added Minerals",
+      "qty": 34,
+      "rate_inr": 8.0,
+      "amount_inr": 272.0,
+      "expiry_date": "2027-03-09",
+      "batch_id": "B01252"
+    }
+  ]
+}

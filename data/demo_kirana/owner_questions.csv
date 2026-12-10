@@ -1,0 +1,8 @@
+question_id,owner_question,expected_answer,agent
+Q01,How much Sun Lite - Sunflower Refined Oil is left?,8 pcs in system (count on 2026-11-29 found 5).,Owner Assistant
+Q02,What were yesterday's total sales?,"₹29,582.00 across 75 bills (2026-11-29).",Owner Assistant
+Q03,Top 3 sellers in the last 7 days?,Fresh Toned Milk (178); Homogenised Toned Milk (70); Malai Paneer (40),Insights
+Q04,"What expires in the next 3 days (today, tomorrow, day after)?","5 batches, 17 units.",Expiry & Waste
+Q05,Which orders are overdue?,"1 PO lines overdue, suppliers: SUP06.",Reorder
+Q06,How much did we waste in November?,"₹1,438.64 at cost.",Expiry & Waste
+Q07,Should I order Mixed Fruit Jam?,"No — dead stock: 8 on hand, 4 sold in 90 days; suggest clearing it.",Reorder

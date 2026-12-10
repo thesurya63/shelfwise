@@ -1,0 +1,55 @@
+{
+  "grn_id": "GRN0465",
+  "supplier_id": "SUP02",
+  "supplier_name": "Annapurna Wholesale Traders",
+  "invoice_no": "02/2611/0465",
+  "date": "2026-11-27",
+  "grand_total_inr": 7770.06,
+  "photo_style": false,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "TATA TOOR DAL TOGARI",
+      "sku_id": "KS033",
+      "product_name": "Toor Dal/Togari Bele",
+      "qty": 10,
+      "rate_inr": 170.1,
+      "amount_inr": 1701.0,
+      "expiry_date": "2027-08-07",
+      "batch_id": "B02812"
+    },
+    {
+      "line": 2,
+      "printed_name": "TATA MOONG DAL HESARU",
+      "sku_id": "KS034",
+      "product_name": "Moong Dal/Hesaru Bele",
+      "qty": 9,
+      "rate_inr": 166.5,
+      "amount_inr": 1498.5,
+      "expiry_date": "2027-09-14",
+      "batch_id": "B02813"
+    },
+    {
+      "line": 3,
+      "printed_name": "FORTUNE FORTUNE PREMIUM KA",
+      "sku_id": "KS044",
+      "product_name": "Fortune Premium Kachi Ghani Pure Mustard Oil",
+      "qty": 12,
+      "rate_inr": 206.08,
+      "amount_inr": 2472.96,
+      "expiry_date": "2027-07-29",
+      "batch_id": "B02814"
+    },
+    {
+      "line": 4,
+      "printed_name": "FORTUNE SOYA BEAN OIL",
+      "sku_id": "KS046",
+      "product_name": "Soya Bean Oil",
+      "qty": 12,
+      "rate_inr": 174.8,
+      "amount_inr": 2097.6,
+      "expiry_date": "2027-08-02",
+      "batch_id": "B02815"
+    }
+  ]
+}

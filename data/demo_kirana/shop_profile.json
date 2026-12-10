@@ -1,0 +1,11 @@
+{
+  "shop_name": "Sri Balaji Kirana Stores (fictional demo shop)",
+  "currency": "INR",
+  "period_start": "2026-09-01",
+  "period_end": "2026-11-29",
+  "as_of_date": "2026-11-30",
+  "diwali": "2026-11-08",
+  "skus": 142,
+  "suppliers": 6,
+  "note": "Product names, brands, categories and MRP from BigBasket catalogue; everything else simulated (seed 42)."
+}

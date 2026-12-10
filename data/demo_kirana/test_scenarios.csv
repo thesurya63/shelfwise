@@ -1,0 +1,11 @@
+scenario_id,agent,scenario,entity,expected_agent_behaviour
+SC01,Data Checker,Stock count shortfall,KS041,Flag Sun Lite - Sunflower Refined Oil: counted 3 below system on 2026-11-29 (possible theft or unrecorded wastage); ask owner to recheck.
+SC02,Insights,Dead stock,"KS103, KS104","Flag as dead stock: Mixed Fruit Jam has 8 on hand, 4 sold in 90 days; Red Pepper (Bhut Jolokia) Sauce has 9 on hand, 3 sold in 90 days. Suggest discount or return; never reorder."
+SC03,Expiry & Waste,Near-expiry bread,KS010,"Alert: 6 units of White Sandwich Bread - Safe, Preservative Free expire 2026-12-01; suggest discount today."
+SC04,Expiry & Waste,Slow biscuits near expiry,KS074,Alert: 10 units of 20-20 Nice Biscuits expire 2026-12-05; suggest moving to front / discount.
+SC05,Reorder,Staple about to run out,KS022,"Select Atta/Godihittu has 2 units, no open PO; draft an order to SUP02 and ask approval."
+SC06,Data Checker,Selling price above MRP,KS075,3 bill lines in the last week sold at MRP + ₹5; selling above MRP is illegal in India — flag.
+SC07,Data Checker,Duplicate bill line,BL005982,Same bill line appears twice; flag before it double-counts sales.
+SC08,Reorder,Unreliable supplier,SUP06,"Coastal Beverages delivered late on several POs; 1 still overdue — warn owner, suggest buffer stock."
+SC09,Insights,Diwali spike,"Edible oils, sugar, atta, dal",Sales of festival staples ~2x in the 9 days before 8 Nov; use for next festival planning.
+SC10,Reorder,"Below reorder level, no open order",40 SKUs,"Morning brief should list these: KS001, KS002, KS003, KS004, KS006, KS007, KS008, KS009, KS010, KS011, KS012, KS013…"

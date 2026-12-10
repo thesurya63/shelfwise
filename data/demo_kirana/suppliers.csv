@@ -1,0 +1,7 @@
+supplier_id,supplier_name,supplies,lead_time_days,delivery_days,payment_terms,rating
+SUP01,Sri Lakshmi Dairy Agency,"Milk, curd, paneer, butter, bread, eggs",1,"Daily, 6 am",Cash on delivery,4.6
+SUP02,Annapurna Wholesale Traders,"Atta, rice, dal, oil, sugar, salt",2,Mon / Wed / Fri,7-day credit,4.2
+SUP03,Venkateswara FMCG Distributors,"Biscuits, snacks, noodles, tea, coffee, masala, sauces",3,Tue / Sat,15-day credit,4.0
+SUP04,Sai Home Care Agencies,"Detergents, soaps, toothpaste, shampoo, cleaners",4,Thursday,15-day credit,3.8
+SUP05,Ravi Vegetable Mandi,"Onion, potato, tomato and other vegetables",1,"Daily, 7 am",Cash on delivery,4.4
+SUP06,Coastal Beverages,"Soft drinks, juices, water",2,Mon / Thu,7-day credit,3.4

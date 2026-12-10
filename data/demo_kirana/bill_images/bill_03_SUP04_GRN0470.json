@@ -1,0 +1,44 @@
+{
+  "grn_id": "GRN0470",
+  "supplier_id": "SUP04",
+  "supplier_name": "Sai Home Care Agencies",
+  "invoice_no": "04/2611/0470",
+  "date": "2026-11-28",
+  "grand_total_inr": 2263.75,
+  "photo_style": false,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "VIM DISHWASH LIQUID GEL",
+      "sku_id": "KS118",
+      "product_name": "Dishwash Liquid - Gel Lemon",
+      "qty": 9,
+      "rate_inr": 92.65,
+      "amount_inr": 833.85,
+      "expiry_date": null,
+      "batch_id": "B02836"
+    },
+    {
+      "line": 2,
+      "printed_name": "LUX INTERNATIONAL CREAMY P",
+      "sku_id": "KS122",
+      "product_name": "International Creamy Perfection Soap Bar",
+      "qty": 10,
+      "rate_inr": 53.95,
+      "amount_inr": 539.5,
+      "expiry_date": null,
+      "batch_id": "B02837"
+    },
+    {
+      "line": 3,
+      "printed_name": "COLGATE ACTIVE SALT TOOTHP",
+      "sku_id": "KS133",
+      "product_name": "Active Salt Toothpaste - Lemon",
+      "qty": 10,
+      "rate_inr": 89.04,
+      "amount_inr": 890.4,
+      "expiry_date": null,
+      "batch_id": "B02838"
+    }
+  ]
+}

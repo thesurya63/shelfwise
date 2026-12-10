@@ -1,0 +1,66 @@
+{
+  "grn_id": "GRN0480",
+  "supplier_id": "SUP05",
+  "supplier_name": "Ravi Vegetable Mandi",
+  "invoice_no": "05/2611/0480",
+  "date": "2026-11-29",
+  "grand_total_inr": 865.35,
+  "photo_style": false,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "FRESHO SPRING ONION",
+      "sku_id": "KS016",
+      "product_name": "Spring Onion",
+      "qty": 25,
+      "rate_inr": 12.19,
+      "amount_inr": 304.75,
+      "expiry_date": "2026-12-17",
+      "batch_id": "B02888"
+    },
+    {
+      "line": 2,
+      "printed_name": "FRESHO TOMATO HYBRID",
+      "sku_id": "KS018",
+      "product_name": "Tomato - Hybrid",
+      "qty": 3,
+      "rate_inr": 13.12,
+      "amount_inr": 39.36,
+      "expiry_date": "2026-12-05",
+      "batch_id": "B02889"
+    },
+    {
+      "line": 3,
+      "printed_name": "FRESHO CARROT OOTY",
+      "sku_id": "KS019",
+      "product_name": "Carrot - Ooty",
+      "qty": 7,
+      "rate_inr": 35.62,
+      "amount_inr": 249.34,
+      "expiry_date": "2026-12-05",
+      "batch_id": "B02890"
+    },
+    {
+      "line": 4,
+      "printed_name": "FRESHO BEANS HARICOT",
+      "sku_id": "KS020",
+      "product_name": "Beans - Haricot",
+      "qty": 1,
+      "rate_inr": 37.5,
+      "amount_inr": 37.5,
+      "expiry_date": "2026-12-04",
+      "batch_id": "B02891"
+    },
+    {
+      "line": 5,
+      "printed_name": "FRESHO CUCUMBER MANGALORE",
+      "sku_id": "KS021",
+      "product_name": "Cucumber - Mangalore",
+      "qty": 5,
+      "rate_inr": 46.88,
+      "amount_inr": 234.4,
+      "expiry_date": "2026-12-05",
+      "batch_id": "B02892"
+    }
+  ]
+}

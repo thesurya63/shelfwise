@@ -1,0 +1,52 @@
+dataset,table,step,rows_affected,note
+DS1_store_daily_inventory,store_daily,load,73100,"Raw rows, all 5 categories"
+DS1_store_daily_inventory,store_daily,filter niche,58489,Kept Category = Groceries only; other categories dropped
+DS1_store_daily_inventory,store_daily,dedupe on date+store+product,0,Grain check
+DS1_store_daily_inventory,store_daily,clip negative forecast,143,Negative demand forecasts set to 0 and flagged
+DS1_store_daily_inventory,store_daily,derive KPIs,14611,"effective_price, price_gap, sell_through, forecast_error, days_of_cover, low_stock_flag"
+DS1_store_daily_inventory,store_daily,currency,14611,Source states no currency; price columns labelled as INR (values 10-100 fit Indian grocery prices)
+DS1_store_daily_inventory,store_daily,final,14611,Clean rows written
+DS2_sku_stock_snapshot,sku_snapshot,load,990,Raw rows
+DS2_sku_stock_snapshot,sku_snapshot,fill missing category,1,Filled from the most common category of the same product name
+DS2_sku_stock_snapshot,sku_snapshot,parse price,990,Stripped '$' and cast to number (currency USD in source)
+DS2_sku_stock_snapshot,sku_snapshot,parse dates,990,M/D/YYYY text to ISO dates
+DS2_sku_stock_snapshot,sku_snapshot,drop column,990,"'percentage' dropped: undocumented, mixed signs/leading zeros, no derivable meaning"
+DS2_sku_stock_snapshot,sku_snapshot,flag,496,Expiry date earlier than received date (logically impossible)
+DS2_sku_stock_snapshot,sku_snapshot,flag,475,"Last order date earlier than received date (possible, but check)"
+DS2_sku_stock_snapshot,sku_snapshot,flag,33,Unit price above Q3+1.5*IQR within its category
+DS2_sku_stock_snapshot,sku_snapshot,currency,990,USD converted to INR at 95.6 per USD
+DS2_sku_stock_snapshot,sku_snapshot,final,990,Clean rows written
+DS3_grocery_ops_relational,products,load,11556,"';' delimiter, ',' decimals"
+DS3_grocery_ops_relational,products,drop exact duplicates,1501,Identical rows
+DS3_grocery_ops_relational,products,resolve conflicting IDs,55,Same product_id with different values; kept first occurrence
+DS3_grocery_ops_relational,products,fill missing brand,500,Missing brand set to 'Unknown'
+DS3_grocery_ops_relational,products,impute unit_cost,500,Missing cost = list_price x category median cost/price ratio; flagged
+DS3_grocery_ops_relational,products,flag,100,List price above 99th percentile (151.21)
+DS3_grocery_ops_relational,suppliers,load,2334,'|' delimiter
+DS3_grocery_ops_relational,suppliers,drop exact duplicates,334,Identical rows
+DS3_grocery_ops_relational,suppliers,resolve conflicting IDs,0,Same supplier_id with different values; kept first occurrence
+DS3_grocery_ops_relational,inventory_movements,load,22610,"',' delimiter"
+DS3_grocery_ops_relational,inventory_movements,drop exact duplicates,2554,Identical rows
+DS3_grocery_ops_relational,inventory_movements,resolve conflicting IDs,56,Same inventory_id with different values; kept first occurrence
+DS3_grocery_ops_relational,inventory_movements,fill missing warehouse,400,Missing warehouse set to 'Unknown'
+DS3_grocery_ops_relational,inventory_movements,check stock balance,0,beginning + received - sold = ending; rows failing
+DS3_grocery_ops_relational,sales_transactions,load,24979,"Tab delimiter, ',' decimals"
+DS3_grocery_ops_relational,sales_transactions,drop exact duplicates,4901,Identical rows
+DS3_grocery_ops_relational,sales_transactions,resolve conflicting IDs,78,Same transaction_id with different values; kept first occurrence
+DS3_grocery_ops_relational,sales_transactions,check amount,2,units_sold x list_price = sales_amount; rows failing
+DS3_grocery_ops_relational,sales_transactions,drop column,20000,employee_id dropped (salesforce table out of inventory scope)
+DS3_grocery_ops_relational,inventory_movements,FK check product_id,0,Orphan keys (should be 0)
+DS3_grocery_ops_relational,sales_transactions,FK check product_id,0,Orphan keys (should be 0)
+DS3_grocery_ops_relational,products,FK check supplier_id,0,Orphan keys (should be 0)
+DS3_grocery_ops_relational,products+sales,currency,30000,Source states no currency; price columns labelled as INR
+DS3_grocery_ops_relational,products,final,10000,Clean rows written
+DS3_grocery_ops_relational,suppliers,final,2000,Clean rows written
+DS3_grocery_ops_relational,inventory_movements,final,20000,Clean rows written
+DS3_grocery_ops_relational,sales_transactions,final,20000,Clean rows written
+DS4_india_product_master,bigbasket_food,load,27555,"Raw rows, all categories"
+DS4_india_product_master,bigbasket_food,filter niche,14732,"Kept food & grocery categories; beauty, household, kitchen, baby dropped"
+DS4_india_product_master,bigbasket_food,nulls in name/brand,1,Rows without product name dropped; missing brand set to 'Unknown'
+DS4_india_product_master,bigbasket_food,dedupe SKU,615,"Same product+brand+price listed under several sub-categories; merged, all listings kept in listed_in_sub_categories"
+DS4_india_product_master,bigbasket_food,flag missing rating,4139,Rating left blank (not imputed) and flagged
+DS4_india_product_master,bigbasket_food,add key,12207,Surrogate sku_id added (source has no product code)
+DS4_india_product_master,bigbasket_food,final,12207,Clean rows written

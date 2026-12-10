@@ -1,0 +1,16 @@
+# Files git must never save.
+
+# Secrets (API keys, WhatsApp tokens) — only .env.example is saved
+.env
+
+# The project's private Python folder (recreate with: python -m venv .venv)
+.venv/
+
+# Generated files: rebuilt from data/ by app/db/load_demo.py
+app/db/shop.db
+logs/
+
+# Python and pytest caches
+__pycache__/
+*.pyc
+.pytest_cache/

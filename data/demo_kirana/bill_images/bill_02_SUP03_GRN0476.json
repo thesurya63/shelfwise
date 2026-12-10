@@ -1,0 +1,77 @@
+{
+  "grn_id": "GRN0476",
+  "supplier_id": "SUP03",
+  "supplier_name": "Venkateswara FMCG Distributors",
+  "invoice_no": "03/2611/0476",
+  "date": "2026-11-29",
+  "grand_total_inr": 8562.1,
+  "photo_style": true,
+  "lines": [
+    {
+      "line": 1,
+      "printed_name": "TATA CORIANDER POWDER",
+      "sku_id": "KS055",
+      "product_name": "Coriander Powder",
+      "qty": 6,
+      "rate_inr": 131.75,
+      "amount_inr": 790.5,
+      "expiry_date": "2027-10-15",
+      "batch_id": "B02866"
+    },
+    {
+      "line": 2,
+      "printed_name": "PARLE KRACKJACK BISCUITS",
+      "sku_id": "KS069",
+      "product_name": "Krackjack Biscuits",
+      "qty": 36,
+      "rate_inr": 25.8,
+      "amount_inr": 928.8,
+      "expiry_date": "2027-04-30",
+      "batch_id": "B02867"
+    },
+    {
+      "line": 3,
+      "printed_name": "BRITANNIA 50 50 MASKA",
+      "sku_id": "KS071",
+      "product_name": "50-50 Maska Chaska",
+      "qty": 14,
+      "rate_inr": 64.5,
+      "amount_inr": 903.0,
+      "expiry_date": "2027-05-24",
+      "batch_id": "B02868"
+    },
+    {
+      "line": 4,
+      "printed_name": "BRITANNIA TIGER KRUNCH BIS",
+      "sku_id": "KS073",
+      "product_name": "Tiger Krunch Biscuits",
+      "qty": 16,
+      "rate_inr": 86.0,
+      "amount_inr": 1376.0,
+      "expiry_date": "2027-05-06",
+      "batch_id": "B02869"
+    },
+    {
+      "line": 5,
+      "printed_name": "TATA PREMIUM",
+      "sku_id": "KS092",
+      "product_name": "Premium",
+      "qty": 8,
+      "rate_inr": 457.6,
+      "amount_inr": 3660.8,
+      "expiry_date": "2027-11-23",
+      "batch_id": "B02870"
+    },
+    {
+      "line": 6,
+      "printed_name": "KISSAN KETCHUP FRESH TOMAT",
+      "sku_id": "KS102",
+      "product_name": "Ketchup - Squeezo, Fresh Tomato",
+      "qty": 10,
+      "rate_inr": 90.3,
+      "amount_inr": 903.0,
+      "expiry_date": "2027-09-30",
+      "batch_id": "B02871"
+    }
+  ]
+}

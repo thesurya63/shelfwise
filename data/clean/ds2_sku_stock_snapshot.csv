@@ -1,0 +1,991 @@
+product_id,product_name,category,status,supplier_id,supplier_name,storage_address,date_received,last_order_date,expiration_date,shelf_life_days,stock_quantity,reorder_level,reorder_quantity,unit_price_inr,sales_volume,inventory_turnover_rate,flag_expiry_before_received,flag_last_order_before_received,flag_price_outlier
+70-815-4015,Butter Biscuit,Bakery,Active,89-134-9717,Ozu,175 Sycamore Circle,2024-12-10,2024-07-15,2024-08-30,-102,38,93,61,573.6,67,100,True,True,False
+65-780-5622,Butter Biscuit,Bakery,Active,69-460-9770,InnoZ,65 Forster Way,2025-02-05,2024-05-02,2024-05-27,-254,74,81,41,573.6,51,67,True,True,False
+98-652-9569,Butter Biscuit,Bakery,Discontinued,65-160-1426,Ooba,32 6th Lane,2025-02-06,2025-02-17,2024-06-23,-228,12,7,23,573.6,72,16,True,False,False
+80-698-0324,Butter Biscuit,Bakery,Active,98-587-7923,Bluejam,7 Duke Parkway,2024-04-17,2025-02-04,2024-05-25,38,84,58,28,573.6,51,12,False,False,False
+65-759-3721,Butter Biscuit,Bakery,Discontinued,21-634-5781,Vipe,315 Acker Alley,2024-06-16,2024-05-24,2024-12-28,195,33,60,67,573.6,20,7,False,True,False
+99-420-3592,Butter Biscuit,Bakery,Active,88-647-5082,Quatz,206 Pine View Junction,2024-07-19,2024-07-21,2024-11-13,117,22,24,94,573.6,47,71,False,False,False
+88-977-0175,Chocolate Biscuit,Bakery,Active,58-087-3463,Yodo,7561 5th Terrace,2024-08-02,2024-03-21,2024-07-19,-14,100,1,26,478.0,47,79,True,True,False
+60-632-8752,Chocolate Biscuit,Bakery,Active,07-948-8632,Trunyx,48 Golf View Pass,2024-11-04,2024-04-04,2025-01-26,83,96,16,48,478.0,45,68,False,True,False
+20-054-3716,Chocolate Biscuit,Bakery,Discontinued,49-591-1019,JumpXS,39 Lakewood Gardens Center,2024-03-05,2024-09-16,2024-02-25,-9,11,6,100,478.0,88,24,True,False,False
+54-758-4622,Chocolate Biscuit,Bakery,Backordered,94-903-2643,Devcast,865 Eagle Crest Park,2024-06-05,2025-01-16,2024-11-21,169,99,3,79,478.0,65,16,False,False,False
+76-476-9996,Chocolate Biscuit,Bakery,Backordered,88-428-6227,Photobean,0 Larry Terrace,2024-10-06,2025-01-14,2024-12-06,61,37,96,82,478.0,35,23,False,False,False
+82-395-5070,Chocolate Biscuit,Bakery,Active,01-801-9502,Vidoo,43442 Homewood Street,2024-07-09,2025-02-17,2025-02-20,226,75,81,17,478.0,69,38,False,False,False
+14-115-8371,Chocolate Biscuit,Bakery,Backordered,80-833-3051,Yakitri,40 Cody Pass,2025-01-07,2024-09-19,2024-09-01,-128,23,76,70,478.0,97,38,True,True,False
+01-018-6418,Chocolate Biscuit,Bakery,Backordered,78-888-6073,Chatterbridge,481 Mifflin Hill,2024-11-13,2024-09-27,2024-07-16,-120,68,29,100,478.0,70,26,True,True,False
+28-107-4953,Chocolate Biscuit,Bakery,Discontinued,01-165-8830,Babbleblab,29755 Daystar Street,2024-03-29,2024-11-12,2024-10-18,203,53,19,94,478.0,82,56,False,False,False
+41-538-3129,Digestive Biscuit,Bakery,Backordered,91-589-9007,Devshare,2 Carioca Crossing,2024-09-01,2024-03-17,2024-07-31,-32,77,79,65,382.4,62,75,True,True,False
+34-291-4939,Digestive Biscuit,Bakery,Discontinued,39-284-1614,Eimbee,983 Sommers Circle,2024-03-09,2024-11-24,2025-02-13,341,34,49,27,382.4,78,20,False,False,False
+89-673-1543,Digestive Biscuit,Bakery,Discontinued,43-679-7350,Lajo,297 Petterle Way,2024-11-10,2024-03-28,2025-01-03,54,72,78,1,382.4,85,30,False,True,False
+93-813-2419,Digestive Biscuit,Bakery,Active,12-264-4503,Dynabox,7407 Farragut Pass,2024-12-21,2024-04-09,2024-06-22,-182,39,16,57,382.4,98,12,True,True,False
+91-290-9062,Digestive Biscuit,Bakery,Backordered,95-609-1485,Zoonder,9821 Novick Hill,2024-03-21,2024-04-19,2024-09-25,188,29,2,84,382.4,80,85,False,False,False
+51-583-6029,Digestive Biscuit,Bakery,Active,78-024-3286,Kanoodle,83894 Delaware Plaza,2024-04-20,2024-08-18,2025-02-18,304,38,43,91,382.4,72,64,False,False,False
+16-354-8122,Digestive Biscuit,Bakery,Backordered,61-604-8116,BlogXS,66 Raven Pass,2024-04-25,2025-01-22,2024-11-27,216,97,99,96,382.4,57,42,False,False,False
+29-436-6570,Digestive Biscuit,Bakery,Discontinued,12-140-7809,Quatz,30590 Bowman Alley,2024-06-20,2024-09-27,2024-09-17,89,61,8,45,382.4,73,64,False,False,False
+29-756-7042,Digestive Biscuit,Bakery,Discontinued,20-426-2191,Dabvine,99 Fair Oaks Circle,2024-06-29,2024-04-15,2024-05-07,-53,90,52,50,382.4,63,14,True,True,False
+47-441-7682,Digestive Biscuit,Bakery,Discontinued,90-998-1236,Vimbo,4247 David Crossing,2024-07-29,2024-12-12,2024-11-30,124,40,91,24,382.4,28,47,False,False,False
+28-433-8533,Multigrain Bread,Bakery,Active,81-694-0300,Topicware,8 Mayer Trail,2024-05-08,2024-02-27,2025-02-02,270,87,70,77,305.92,73,44,False,True,False
+30-832-5429,Multigrain Bread,Bakery,Backordered,41-800-2842,Topicshots,894 Kingsford Road,2025-01-10,2024-10-05,2024-09-17,-115,46,43,46,334.6,68,59,True,True,False
+10-768-2443,Multigrain Bread,Bakery,Backordered,44-451-2764,Katz,4 Orin Lane,2025-02-11,2024-03-05,2024-12-19,-54,93,55,95,310.7,56,72,True,True,False
+24-478-8277,Multigrain Bread,Bakery,Active,64-070-7611,Bubblebox,55276 Golf Hill,2024-12-13,2025-01-12,2024-11-26,-17,47,26,40,310.7,30,72,True,False,False
+51-273-4240,Multigrain Bread,Bakery,Discontinued,32-506-0556,Devpulse,7 Prairieview Place,2025-02-18,2024-09-26,2024-06-20,-243,85,57,25,334.6,30,42,True,True,False
+60-343-7973,Multigrain Bread,Bakery,Backordered,06-303-4127,Zoombox,85408 Toban Crossing,2024-04-15,2024-04-29,2024-04-09,-6,56,86,23,305.92,67,56,True,False,False
+63-270-7076,Multigrain Bread,Bakery,Backordered,85-532-0172,Roombo,6 Lunder Parkway,2024-04-21,2024-06-12,2025-01-24,278,65,36,37,334.6,32,70,False,False,False
+40-205-8252,Multigrain Bread,Bakery,Backordered,68-493-0378,Innojam,883 Marcy Place,2024-06-14,2024-10-05,2024-07-14,30,38,37,27,334.6,45,88,False,False,False
+85-806-0613,Oatmeal Biscuit,Bakery,Active,06-286-2758,Kwimbee,9269 Main Trail,2024-03-07,2025-01-01,2024-04-26,50,41,21,47,478.0,50,99,False,False,False
+38-049-9319,Oatmeal Biscuit,Bakery,Active,90-447-5123,Trunyx,6 Lillian Junction,2024-11-07,2024-04-29,2024-05-09,-182,82,6,53,478.0,21,58,True,True,False
+58-182-6781,Oatmeal Biscuit,Bakery,Active,75-328-1709,Pixope,86 Maryland Junction,2024-10-11,2024-06-29,2024-11-15,35,34,55,22,478.0,77,85,False,True,False
+69-834-2874,Oatmeal Biscuit,Bakery,Discontinued,51-600-6076,Skajo,39 Oxford Drive,2024-03-27,2024-06-25,2024-10-07,194,28,62,81,478.0,28,30,False,False,False
+63-890-1246,Oatmeal Biscuit,Bakery,Discontinued,29-273-1595,Vidoo,3 Melrose Trail,2024-06-27,2024-05-16,2024-10-09,104,93,50,43,478.0,76,35,False,True,False
+31-211-5803,Oatmeal Biscuit,Bakery,Backordered,75-503-9347,Gigazoom,492 Shoshone Road,2024-07-16,2024-08-21,2025-02-07,206,16,9,32,478.0,50,98,False,False,False
+24-310-9184,Rye Bread,Bakery,Backordered,69-378-2045,Brainlounge,6 Haas Circle,2024-07-05,2024-07-26,2024-04-08,-88,69,65,91,286.8,98,50,True,False,False
+15-796-3130,Rye Bread,Bakery,Active,45-912-2948,Kwilith,85 Lunder Court,2024-10-14,2024-04-17,2024-05-29,-138,50,58,78,286.8,83,49,True,True,False
+75-094-1179,Rye Bread,Bakery,Discontinued,57-615-0729,Vitz,13 Forest Run Place,2024-12-13,2025-02-09,2024-07-18,-148,26,79,31,286.8,47,41,True,False,False
+04-038-1547,Rye Bread,Bakery,Discontinued,61-912-9541,Realblab,76 Shelley Pass,2024-03-26,2024-11-24,2024-06-08,74,48,2,16,267.68,27,1,False,False,False
+94-525-6925,Rye Bread,Bakery,Discontinued,31-892-6816,Kwilith,667 Arkansas Circle,2024-03-27,2024-05-16,2024-09-17,174,50,56,63,286.8,70,100,False,False,False
+41-475-5305,Rye Bread,Bakery,Backordered,93-900-1170,Kwideo,88 Hooker Parkway,2024-04-19,2024-03-13,2024-09-12,146,61,20,29,286.8,71,97,False,True,False
+26-629-5920,Rye Bread,Bakery,Active,19-264-7608,Jetwire,77563 Russell Lane,2024-05-15,2024-07-16,2024-12-14,213,99,6,88,286.8,49,9,False,False,False
+97-710-2449,Rye Bread,Bakery,Backordered,39-676-9308,Tanoodle,0 Miller Pass,2024-05-23,2025-01-23,2024-06-19,27,28,94,80,267.68,31,1,False,False,False
+71-074-6292,Sourdough Bread,Bakery,Discontinued,42-201-4495,Plajo,338 Annamark Court,2024-04-02,2024-06-10,2024-10-17,198,65,79,49,382.4,100,9,False,False,False
+53-805-9523,Sourdough Bread,Bakery,Active,99-864-0256,Rhyloo,94 Mallory Center,2024-07-02,2024-03-19,2024-05-14,-49,40,30,65,430.2,54,29,True,True,False
+56-635-6764,Sourdough Bread,Bakery,Backordered,20-257-6927,Avamba,744 Green Center,2024-06-03,2025-01-16,2024-08-05,63,12,59,62,430.2,75,92,False,False,False
+69-468-5468,Sourdough Bread,Bakery,Active,37-099-6976,Vinte,72083 Acker Crossing,2024-11-03,2024-06-10,2024-11-26,23,59,78,6,430.2,32,3,False,True,False
+62-100-2245,Sourdough Bread,Bakery,Backordered,18-110-8314,Meevee,56830 Fremont Road,2024-07-09,2024-11-08,2024-07-12,3,22,60,73,401.52,62,3,False,False,False
+73-561-2867,Sourdough Bread,Bakery,Discontinued,60-386-5077,Eayo,7444 Saint Paul Circle,2024-10-10,2024-06-29,2024-09-29,-11,12,86,98,382.4,75,86,True,True,False
+10-555-5971,Sourdough Bread,Bakery,Backordered,30-410-3509,Gigashots,8425 New Castle Parkway,2025-01-04,2024-12-02,2024-09-27,-99,94,56,80,382.4,47,96,True,True,False
+70-854-6891,Sourdough Bread,Bakery,Active,79-575-9351,Flashspan,24045 Bluestem Point,2025-01-28,2024-11-28,2024-11-12,-77,41,84,90,382.4,42,65,True,True,False
+94-697-2396,Sourdough Bread,Bakery,Discontinued,34-161-7429,Zoomlounge,44 Thompson Terrace,2024-11-27,2024-02-26,2024-07-07,-143,71,97,44,382.4,58,14,True,True,False
+53-080-8252,Sourdough Bread,Bakery,Discontinued,73-744-7022,Thoughtstorm,2 Grayhawk Junction,2024-12-19,2024-09-24,2024-11-20,-29,30,85,21,430.2,32,83,True,True,False
+75-029-9003,Sourdough Bread,Bakery,Discontinued,61-917-4271,Eadel,19180 Hagan Parkway,2024-05-16,2024-10-07,2024-04-01,-45,34,42,86,382.4,28,23,True,False,False
+24-986-5091,Vanilla Biscuit,Bakery,Discontinued,51-076-1164,Ozu,88 Lighthouse Bay Crossing,2024-05-12,2024-06-25,2024-08-14,94,89,22,23,525.8,83,25,False,False,False
+74-562-7431,Vanilla Biscuit,Bakery,Backordered,66-174-9633,Linkbridge,79 Ronald Regan Avenue,2024-03-18,2024-03-20,2024-11-01,228,94,34,21,525.8,74,70,False,False,False
+82-342-7339,Vanilla Biscuit,Bakery,Backordered,14-325-9173,Yozio,317 Anniversary Pass,2024-07-27,2024-07-31,2024-03-04,-145,80,61,23,525.8,63,75,True,False,False
+74-943-9034,White Bread,Bakery,Active,15-739-5480,Tagfeed,0 Saint Paul Center,2024-07-11,2024-11-18,2024-05-06,-66,30,91,34,239.0,97,88,True,False,False
+83-108-1174,White Bread,Bakery,Backordered,56-439-3559,Devpoint,3 Monument Street,2024-09-12,2024-03-05,2024-12-25,104,78,68,68,239.0,89,24,False,True,False
+02-920-4829,White Bread,Bakery,Backordered,41-587-4864,Skyble,4 Judy Hill,2024-10-19,2024-06-14,2024-05-22,-150,92,87,84,239.0,61,31,True,True,False
+85-510-2915,White Bread,Bakery,Discontinued,55-134-2668,Mybuzz,8 Merrick Lane,2024-12-16,2024-05-29,2024-10-09,-68,62,49,38,239.0,42,44,True,True,False
+56-657-4387,White Bread,Bakery,Backordered,78-629-7560,Meevee,5 Lyons Street,2024-03-21,2024-02-29,2024-06-22,93,61,77,45,239.0,51,48,False,True,False
+21-650-9319,White Bread,Bakery,Backordered,73-445-3017,Jazzy,4 Hagan Court,2024-03-28,2025-01-28,2024-04-24,27,42,88,95,239.0,67,94,False,False,False
+96-503-7712,White Bread,Bakery,Backordered,97-325-5889,Twitterbridge,84148 Prairie Rose Center,2024-05-25,2024-07-28,2025-01-19,239,93,76,82,239.0,76,51,False,False,False
+61-317-9944,White Bread,Bakery,Discontinued,03-220-5535,Skivee,21844 Artisan Trail,2024-06-29,2024-05-17,2024-10-29,122,72,20,71,239.0,87,68,False,True,False
+31-627-6025,White Bread,Bakery,Backordered,17-084-8551,Ozu,44638 Corscot Lane,2024-08-22,2024-09-03,2025-01-20,151,56,62,64,239.0,56,73,False,False,False
+88-183-5781,Whole Wheat Bread,Bakery,Backordered,49-247-1217,Lazz,46 Delaware Place,2024-08-02,2024-08-24,2024-12-27,147,17,63,3,334.6,93,26,False,False,False
+17-274-6898,Whole Wheat Bread,Bakery,Backordered,34-738-1209,Photobug,657 Texas Street,2024-07-07,2024-06-01,2024-03-22,-107,36,53,92,334.6,67,43,True,True,False
+19-610-2236,Whole Wheat Bread,Bakery,Active,53-799-3174,Mybuzz,8524 Shelley Way,2024-12-07,2024-08-03,2024-03-19,-263,58,48,9,334.6,98,69,True,True,False
+65-235-7676,Whole Wheat Bread,Bakery,Active,22-083-3504,Quire,31208 Westerfield Way,2025-01-10,2024-08-01,2024-06-03,-221,91,71,17,334.6,74,57,True,True,False
+40-681-9981,Arabica Coffee,Beverages,Discontinued,54-470-2479,Feedmix,36 3rd Place,2024-11-01,2024-05-29,2024-05-08,-177,45,77,2,1912.0,85,1,True,True,False
+55-154-4728,Arabica Coffee,Beverages,Backordered,33-466-7894,Yotz,96 Westridge Junction,2024-04-02,2025-01-07,2024-03-29,-4,65,63,41,1912.0,28,26,True,False,False
+11-155-7826,Arabica Coffee,Beverages,Active,91-788-3177,Feedfire,321 Barby Parkway,2024-07-06,2025-01-31,2024-12-26,173,98,83,5,1912.0,39,79,False,False,False
+31-969-4614,Arabica Coffee,Beverages,Discontinued,83-104-8425,Voomm,993 Kensington Drive,2024-09-08,2024-06-06,2025-01-15,129,62,89,6,1912.0,23,11,False,True,False
+35-617-3857,Arabica Coffee,Beverages,Backordered,90-718-2724,Youspan,292 Charing Cross Terrace,2025-01-04,2024-03-21,2024-03-06,-304,46,31,89,1912.0,59,65,True,True,False
+48-427-0551,Arabica Coffee,Beverages,Backordered,01-900-4509,Jetpulse,2 7th Center,2024-10-17,2024-12-16,2024-11-03,17,13,55,77,1912.0,67,68,False,False,False
+59-725-4038,Arabica Coffee,Beverages,Active,39-055-1703,Zoozzy,697 Hoepker Center,2024-11-13,2024-08-26,2024-08-23,-82,78,34,39,1959.8,62,2,True,True,False
+40-860-4532,Arabica Coffee,Beverages,Active,73-625-5112,Yadel,988 Southridge Way,2024-11-15,2024-02-27,2025-02-05,82,74,72,18,2007.6,83,54,False,True,False
+83-704-6367,Arabica Coffee,Beverages,Discontinued,41-628-8713,Feedmix,298 Corry Plaza,2024-11-17,2024-09-02,2024-09-07,-71,21,87,12,2007.6,20,38,True,True,False
+76-954-1442,Arabica Coffee,Beverages,Backordered,68-200-8955,Mynte,43024 Elka Avenue,2024-11-22,2024-04-24,2024-03-18,-249,97,77,99,1912.0,74,98,True,True,False
+43-469-7551,Arabica Coffee,Beverages,Active,64-361-4238,Rhycero,760 Butternut Plaza,2024-12-27,2024-05-26,2025-01-25,29,45,36,97,1912.0,36,6,False,True,False
+84-629-1532,Arabica Coffee,Beverages,Discontinued,50-378-4320,Chatterpoint,7 Sloan Park,2024-02-25,2024-11-27,2024-07-20,146,22,89,25,2007.6,30,62,False,False,False
+86-330-0214,Arabica Coffee,Beverages,Backordered,87-840-7803,Jayo,5818 Twin Pines Place,2024-03-15,2025-02-18,2024-03-30,15,36,64,63,1912.0,91,35,False,False,False
+16-632-1308,Arabica Coffee,Beverages,Backordered,45-903-0036,Voonyx,60094 Goodland Junction,2024-03-27,2024-05-21,2024-11-21,239,23,13,15,1912.0,31,28,False,False,False
+48-414-6162,Arabica Coffee,Beverages,Active,10-060-8515,Skivee,17780 Lindbergh Junction,2024-05-29,2024-11-08,2024-05-05,-24,55,93,84,1912.0,46,84,True,False,False
+80-459-5950,Arabica Coffee,Beverages,Backordered,04-866-2231,Rhyzio,5 Killdeer Trail,2024-07-27,2024-10-02,2024-03-20,-129,74,10,74,1912.0,100,66,True,False,False
+05-184-4175,Black Coffee,Beverages,Active,31-676-5646,Skyndu,57 Di Loreto Circle,2024-09-05,2024-10-23,2024-05-03,-125,40,30,60,1434.0,33,84,True,False,False
+47-221-3391,Black Coffee,Beverages,Active,21-450-5520,Digitube,0023 Upham Road,2024-04-06,2024-07-09,2024-09-12,159,78,38,27,1434.0,54,42,False,False,False
+88-951-9038,Black Coffee,Beverages,Active,14-713-5795,Youfeed,5 Anderson Trail,2024-07-08,2024-10-11,2025-02-11,218,11,72,5,1434.0,89,4,False,False,False
+14-844-4138,Black Coffee,Beverages,Discontinued,90-534-2165,Flipbug,40643 Sullivan Lane,2025-02-03,2024-10-25,2024-03-03,-337,61,43,29,1434.0,67,6,True,True,False
+21-816-1004,Black Coffee,Beverages,Backordered,68-482-4786,Realpoint,564 Hazelcrest Crossing,2025-01-26,2024-12-04,2024-07-22,-188,84,13,88,1434.0,25,34,True,True,False
+00-641-8691,Black Coffee,Beverages,Discontinued,34-824-0575,Brainverse,797 Mcbride Lane,2024-11-28,2024-09-24,2024-08-30,-90,33,22,94,1434.0,96,56,True,True,False
+00-534-9775,Black Coffee,Beverages,Backordered,79-955-6260,Tagpad,68 Dakota Center,2024-12-29,2024-05-23,2024-08-17,-134,87,91,23,1424.44,90,75,True,True,False
+11-922-3342,Black Coffee,Beverages,Discontinued,33-523-9077,Gabspot,094 Carberry Lane,2024-03-18,2024-06-10,2024-03-04,-14,24,77,32,1481.8,80,42,True,False,False
+57-562-2358,Black Coffee,Beverages,Backordered,22-644-6447,Quamba,00 6th Parkway,2024-06-17,2025-01-19,2025-02-04,232,37,94,76,1434.0,94,66,False,False,False
+38-555-9147,Black Coffee,Beverages,Discontinued,35-370-7603,Aimbu,0 Oneill Hill,2024-07-23,2024-04-29,2024-03-08,-137,62,23,25,1481.8,34,68,True,True,False
+85-806-8672,Black Tea,Beverages,Active,44-646-7502,Kare,24 South Trail,2024-04-05,2024-10-12,2024-11-21,230,35,88,87,449.32,39,62,False,False,False
+58-122-2282,Black Tea,Beverages,Discontinued,55-773-9118,Ozu,96 American Ash Center,2024-12-06,2024-06-30,2024-06-12,-177,59,20,17,478.0,45,15,True,True,False
+67-473-7093,Black Tea,Beverages,Active,92-830-6986,Topicstorm,87417 Forest Pass,2024-12-10,2024-03-20,2024-04-19,-235,56,12,85,478.0,52,46,True,True,False
+92-152-5820,Black Tea,Beverages,Active,50-747-2259,Jaloo,0920 Monica Pass,2024-05-12,2024-05-01,2024-06-24,43,18,36,53,506.68,65,100,False,True,False
+16-187-5729,Black Tea,Beverages,Active,79-366-7207,Zoombeat,22555 Macpherson Plaza,2025-01-06,2024-03-21,2024-03-30,-282,45,58,84,478.0,90,67,True,True,False
+95-262-6208,Black Tea,Beverages,Discontinued,66-227-1125,Devshare,44662 American Plaza,2024-12-24,2024-04-15,2024-07-29,-148,19,78,90,478.0,72,84,True,True,False
+78-237-0277,Black Tea,Beverages,Active,50-314-5433,Brainbox,79 Cardinal Court,2024-09-15,2024-09-23,2025-01-13,120,46,27,76,478.0,64,96,False,False,False
+95-738-4658,Green Coffee,Beverages,Backordered,67-404-3362,Skyndu,35 Golf Course Alley,2024-04-02,2024-11-26,2024-10-30,211,90,68,74,1147.2,81,26,False,False,False
+15-045-8444,Green Coffee,Beverages,Discontinued,29-143-2001,Aibox,97 Thierer Terrace,2024-03-04,2024-07-12,2024-03-27,23,27,12,93,1147.2,88,83,False,False,False
+74-305-1263,Green Coffee,Beverages,Active,83-076-5024,Photobean,744 Lakewood Gardens Crossing,2024-10-05,2024-07-10,2024-08-16,-50,29,91,48,1147.2,28,40,True,True,False
+36-918-2937,Green Coffee,Beverages,Active,53-844-0478,Kwinu,90865 Sherman Court,2024-03-12,2025-02-12,2024-11-28,261,62,89,18,1147.2,35,36,False,False,False
+35-031-1497,Green Coffee,Beverages,Active,84-835-1656,Linklinks,581 Oneill Crossing,2025-01-09,2024-07-04,2024-11-02,-68,20,68,20,1147.2,38,51,True,True,False
+74-610-2295,Green Coffee,Beverages,Active,22-959-6357,Lajo,87 Bluestem Parkway,2024-12-30,2024-03-16,2024-09-26,-95,61,31,100,1195.0,95,61,True,True,False
+04-001-1793,Green Coffee,Beverages,Backordered,29-359-0109,Oozz,0 Stoughton Terrace,2024-03-31,2025-02-02,2024-04-09,9,43,38,63,1147.2,88,65,False,False,False
+40-810-9261,Green Coffee,Beverages,Discontinued,56-554-1762,Cogibox,3 Raven Court,2024-06-26,2024-12-09,2024-05-23,-34,75,47,33,1195.0,33,12,True,False,False
+60-198-7050,Green Tea,Beverages,Active,27-493-6787,Photobug,5306 Arkansas Avenue,2024-08-10,2024-11-24,2024-03-19,-144,26,59,54,764.8,92,49,True,False,False
+27-881-1177,Green Tea,Beverages,Backordered,64-807-5250,Skalith,1223 Monument Drive,2025-01-23,2024-07-03,2024-11-23,-61,34,47,99,764.8,97,47,True,True,False
+51-000-8113,Green Tea,Beverages,Active,56-825-0880,Vidoo,51369 Dawn Hill,2024-10-14,2025-01-31,2024-11-20,37,24,27,35,764.8,49,58,False,False,False
+06-706-6490,Green Tea,Beverages,Backordered,85-670-6379,Tanoodle,443 Browning Terrace,2024-10-18,2024-07-03,2024-03-15,-217,15,66,85,764.8,60,40,True,True,False
+32-987-5559,Green Tea,Beverages,Backordered,01-665-0053,Zoovu,7 Hallows Alley,2024-11-25,2025-01-30,2024-05-15,-194,39,88,100,764.8,28,18,True,False,False
+14-550-2152,Green Tea,Beverages,Active,60-003-2919,Livepath,3 Forster Point,2024-03-29,2024-06-18,2024-11-17,233,51,1,61,726.56,96,26,False,False,False
+55-680-0982,Green Tea,Beverages,Discontinued,57-412-5368,Jetpulse,0 Sutteridge Trail,2024-05-28,2025-01-14,2024-08-19,83,64,66,28,764.8,25,52,False,False,False
+74-845-3299,Green Tea,Beverages,Active,21-792-1000,Oyoyo,2 Petterle Road,2024-08-18,2025-02-12,2024-04-29,-111,63,92,26,764.8,93,99,True,False,False
+85-237-3505,Green Tea,Beverages,Discontinued,92-296-1266,Thoughtsphere,20073 Northfield Way,2024-08-23,2024-11-13,2024-11-03,72,88,50,88,764.8,78,28,False,False,False
+46-436-5351,Green Tea,Beverages,Active,07-471-0050,Fiveclub,226 Calypso Road,2024-08-24,2024-09-30,2024-04-16,-130,80,54,21,812.6,81,37,True,False,False
+79-136-9840,Herbal Tea,Beverages,Discontinued,07-809-0926,Pixonyx,26175 Oxford Way,2024-11-05,2024-08-19,2024-06-23,-135,77,45,75,2868.0,25,37,True,True,False
+19-244-9890,Herbal Tea,Beverages,Active,98-107-0604,Wikido,620 Mockingbird Pass,2024-03-07,2024-10-02,2024-11-09,247,61,22,98,2868.0,90,11,False,False,False
+80-374-5711,Herbal Tea,Beverages,Backordered,77-566-9826,Browsecat,13 Bluejay Way,2025-01-28,2024-10-05,2024-12-07,-52,48,77,81,2963.6,70,74,True,True,False
+24-228-6840,Herbal Tea,Beverages,Backordered,26-280-5472,Myworks,68241 Hanson Circle,2024-04-16,2024-08-09,2024-11-28,226,27,1,3,2868.0,34,63,False,False,False
+39-192-3521,Herbal Tea,Beverages,Discontinued,74-062-7176,Dynazzy,428 Oriole Avenue,2024-06-26,2025-02-22,2024-03-16,-102,20,9,12,2915.8,46,32,True,False,False
+27-442-3654,Herbal Tea,Beverages,Active,57-544-2465,Yoveo,67677 Lakewood Gardens Way,2024-07-21,2024-08-26,2024-12-03,135,59,17,1,2868.0,69,82,False,False,False
+41-735-9837,Robusta Coffee,Beverages,Discontinued,35-462-7569,Devpulse,2374 Chive Court,2024-08-02,2024-08-28,2024-09-01,30,14,77,78,956.0,32,24,False,False,False
+63-956-0739,Robusta Coffee,Beverages,Backordered,17-123-1252,Jetwire,6808 Chinook Parkway,2024-12-05,2025-02-21,2024-12-22,17,68,12,42,956.0,39,6,False,False,False
+87-097-5691,Robusta Coffee,Beverages,Discontinued,26-213-7885,Photofeed,236 Gateway Lane,2024-04-08,2024-08-29,2024-03-26,-13,62,78,97,956.0,62,97,True,False,False
+92-455-2959,Robusta Coffee,Beverages,Backordered,13-109-8639,Katz,0 Ohio Hill,2024-09-11,2024-07-16,2024-02-25,-199,59,62,57,984.68,90,94,True,True,False
+61-801-8665,Robusta Coffee,Beverages,Discontinued,78-283-9751,Demivee,58 La Follette Park,2024-10-19,2024-12-06,2024-06-24,-117,42,88,17,1003.8,34,51,True,False,False
+26-799-3714,Robusta Coffee,Beverages,Active,50-877-0990,Mymm,49225 Homewood Place,2024-02-29,2025-02-03,2024-04-06,37,74,2,45,956.0,37,99,False,False,False
+37-064-7275,Robusta Coffee,Beverages,Discontinued,63-522-2633,Skiptube,149 Lawn Way,2024-03-22,2024-06-25,2024-09-22,184,20,42,45,956.0,72,28,False,False,False
+28-185-7303,Robusta Coffee,Beverages,Active,97-143-0641,Yozio,25696 Westerfield Alley,2024-09-15,2025-01-21,2024-10-22,37,59,31,3,956.0,48,51,False,False,False
+86-482-6451,White Tea,Beverages,Backordered,56-965-0404,Brightbean,5501 Fuller Way,2024-05-05,2024-10-27,2024-08-10,97,91,78,61,2390.0,63,15,False,False,False
+20-225-3930,White Tea,Beverages,Active,73-069-2753,Skipstorm,5756 Stephen Avenue,2024-12-08,2024-02-29,2024-03-17,-266,99,87,10,2390.0,93,70,True,True,False
+14-681-7035,White Tea,Beverages,Backordered,01-308-0960,Voolith,95261 Morningstar Way,2024-12-11,2024-08-07,2024-05-18,-207,36,90,57,2390.0,35,68,True,True,False
+78-689-8958,White Tea,Beverages,Active,52-744-6162,Chatterbridge,04 Mesta Parkway,2025-01-07,2024-02-27,2024-03-29,-284,20,43,43,2390.0,73,6,True,True,False
+57-394-4703,White Tea,Beverages,Backordered,52-130-3457,Agivu,38 Banding Lane,2024-10-26,2025-01-07,2024-10-16,-10,81,83,36,2390.0,74,86,True,False,False
+96-334-2593,White Tea,Beverages,Active,64-831-3071,Rhycero,9559 Muir Trail,2024-12-26,2024-06-27,2024-11-19,-37,60,27,58,2418.68,43,91,True,True,False
+65-282-0419,White Tea,Beverages,Active,85-932-1011,Feedbug,509 Waywood Center,2024-12-28,2024-07-17,2024-12-05,-23,50,100,91,2437.8,29,31,True,True,False
+24-009-1208,White Tea,Beverages,Backordered,96-405-4286,Aivee,99 Duke Lane,2024-04-30,2024-06-10,2025-02-06,282,62,31,24,2390.0,89,100,False,False,False
+93-166-3169,White Tea,Beverages,Active,21-156-0102,Viva,339 Crescent Oaks Plaza,2024-06-24,2025-02-13,2025-01-02,192,58,81,66,2390.0,85,78,False,False,False
+13-409-9040,White Tea,Beverages,Discontinued,34-303-5097,Jazzy,9623 Cottonwood Park,2024-06-30,2024-08-05,2025-01-08,192,35,20,42,2413.9,53,56,False,False,False
+19-672-8982,Butter,Dairy,Discontinued,50-214-3802,Meembee,285 East Plaza,2025-01-03,2025-01-23,2024-03-31,-278,21,87,67,296.36,64,69,True,False,False
+43-164-5984,Butter,Dairy,Discontinued,10-008-6747,Shuffletag,70862 Lighthouse Bay Junction,2024-04-13,2024-06-17,2024-11-23,224,36,75,35,277.24,26,41,False,False,False
+44-305-1866,Butter,Dairy,Discontinued,25-190-3172,Jayo,51205 Rieder Junction,2024-04-29,2024-07-02,2024-08-29,122,48,71,86,286.8,95,3,False,False,False
+43-693-2092,Butter,Dairy,Discontinued,19-469-9841,Kayveo,76 Toban Plaza,2024-04-30,2024-10-21,2024-09-22,145,51,100,70,286.8,40,21,False,False,False
+90-773-9557,Butter,Dairy,Active,02-165-5779,Npath,904 Del Mar Crossing,2024-08-20,2024-06-30,2024-06-12,-69,85,28,21,286.8,45,89,True,True,False
+83-553-9523,Buttermilk,Dairy,Active,89-976-4338,Zoombox,84336 Haas Place,2024-11-05,2025-02-14,2025-01-28,84,28,90,70,234.22,76,78,False,False,False
+03-597-9488,Buttermilk,Dairy,Active,03-983-0515,Wordpedia,53 Lawn Circle,2024-11-11,2024-07-11,2024-03-28,-228,70,66,74,239.0,47,77,True,True,False
+97-093-4278,Buttermilk,Dairy,Discontinued,38-200-4863,Twitterlist,467 Dexter Pass,2024-10-29,2024-04-09,2024-06-01,-150,69,98,89,243.78,29,34,True,True,False
+04-104-6993,Buttermilk,Dairy,Active,06-776-1072,Trilia,55095 Northview Drive,2024-11-16,2024-08-27,2024-10-15,-32,60,1,42,234.22,42,91,True,True,False
+83-763-5038,Buttermilk,Dairy,Backordered,26-438-8349,Jatri,5 Armistice Parkway,2024-11-22,2024-09-09,2024-10-23,-30,52,64,54,229.44,21,55,True,True,False
+14-521-4167,Buttermilk,Dairy,Discontinued,68-609-1972,Vinder,00847 Reindahl Place,2024-05-13,2024-06-29,2024-03-06,-68,47,2,76,239.0,48,36,True,False,False
+06-068-6793,Buttermilk,Dairy,Discontinued,94-958-6101,Twitterbeat,25 Nancy Place,2024-07-20,2024-08-06,2024-08-15,26,39,80,68,239.0,46,54,False,False,False
+62-393-9939,Cheddar Cheese,Dairy,Active,93-877-9384,Gabcube,5 Oxford Pass,2024-06-01,2024-06-02,2024-10-05,126,60,9,89,860.4,95,63,False,False,False
+92-995-8689,Cheddar Cheese,Dairy,Backordered,18-682-7828,Wordify,1 Merchant Circle,2024-12-03,2024-10-17,2024-03-06,-272,31,65,94,860.4,63,7,True,True,False
+18-199-5799,Cheddar Cheese,Dairy,Backordered,76-870-2139,Jayo,87784 Blaine Way,2024-10-09,2024-04-28,2024-10-30,21,40,81,40,860.4,40,48,False,True,False
+22-778-3553,Cheddar Cheese,Dairy,Active,49-590-1752,Quaxo,0782 Dapin Avenue,2024-04-10,2024-10-24,2025-02-09,305,36,77,49,860.4,30,84,False,False,False
+66-716-8221,Cheddar Cheese,Dairy,Backordered,67-024-9832,LiveZ,54 Weeping Birch Lane,2025-02-08,2024-06-24,2025-01-17,-22,70,96,35,860.4,63,84,True,True,False
+02-085-7218,Cheddar Cheese,Dairy,Backordered,41-978-3326,Oyonder,2835 Schlimgen Parkway,2025-01-17,2024-06-25,2025-01-28,11,85,28,32,850.84,57,41,False,True,False
+60-456-8169,Cheddar Cheese,Dairy,Backordered,54-529-4459,Oyoba,710 Service Park,2025-01-28,2024-02-28,2024-02-25,-338,21,28,72,860.4,69,51,True,True,False
+51-312-8608,Cheddar Cheese,Dairy,Active,06-315-0552,Jabbersphere,406 Westridge Alley,2024-02-27,2024-10-02,2024-04-29,62,68,60,21,850.84,79,46,False,False,False
+53-680-5293,Cheddar Cheese,Dairy,Active,47-732-4446,Demizz,97687 Mendota Terrace,2024-05-28,2024-05-31,2024-08-24,88,88,74,97,860.4,79,5,False,False,False
+50-772-2613,Cheddar Cheese,Dairy,Backordered,74-619-4608,Roomm,7 Lunder Hill,2024-06-20,2024-05-19,2024-03-23,-89,86,23,1,860.4,100,86,True,True,False
+82-380-5378,Cheese,Dairy,Active,96-353-3049,Oozz,05518 Saint Paul Street,2024-06-01,2024-06-03,2024-03-07,-86,78,24,31,860.4,60,41,True,False,False
+08-961-3009,Cheese,Dairy,Backordered,41-825-5869,Eimbee,01 Gateway Plaza,2024-06-02,2024-12-19,2024-09-08,98,50,14,6,879.52,60,72,False,False,False
+14-305-5348,Cheese,Dairy,Active,71-092-6845,Shuffledrive,19 Shoshone Circle,2024-08-02,2024-10-12,2024-03-20,-135,53,63,2,860.4,56,95,True,False,False
+24-972-6969,Cheese,Dairy,Active,27-532-7847,Twitterbeat,5862 Hooker Pass,2024-09-11,2024-05-28,2024-06-13,-90,69,53,32,879.52,28,56,True,True,False
+92-291-7089,Cheese,Dairy,Discontinued,08-523-5066,Jaxspan,9307 Kingsford Road,2025-02-01,2024-07-26,2024-05-06,-271,76,15,99,908.2,60,49,True,True,False
+41-237-5498,Cheese,Dairy,Discontinued,38-643-1626,Omba,29817 Coleman Drive,2025-01-04,2024-12-24,2025-02-06,33,88,53,44,860.4,56,14,False,True,False
+42-141-5718,Cheese,Dairy,Backordered,67-662-3444,Mydeo,1700 Briar Crest Parkway,2024-09-13,2025-01-06,2024-12-26,104,100,31,43,860.4,88,52,False,False,False
+82-678-8097,Cottage Cheese,Dairy,Backordered,65-403-0311,Feedmix,6172 Hovde Circle,2024-04-08,2024-08-24,2024-04-05,-3,68,82,58,458.88,90,2,True,False,False
+49-891-4927,Cottage Cheese,Dairy,Active,89-155-3471,Midel,46 Hoffman Trail,2025-01-02,2024-02-26,2024-11-28,-35,37,5,1,478.0,68,99,True,True,False
+80-371-3695,Cottage Cheese,Dairy,Backordered,42-254-7371,Divape,163 Esch Pass,2024-12-15,2024-11-30,2024-12-10,-5,89,42,76,478.0,94,81,True,True,False
+98-909-9395,Cottage Cheese,Dairy,Backordered,74-119-5491,Feedfire,43 Heath Street,2024-04-22,2024-08-31,2024-12-07,229,67,98,92,478.0,35,98,False,False,False
+54-374-9986,Cream,Dairy,Discontinued,33-818-4917,Oyondu,74997 Katie Terrace,2024-06-03,2024-10-22,2024-03-21,-74,92,52,80,239.0,72,96,True,False,False
+49-730-0159,Cream,Dairy,Active,62-766-8232,Riffpedia,09189 2nd Drive,2024-10-03,2024-12-10,2024-08-26,-38,82,3,82,229.44,48,31,True,False,False
+58-229-1358,Cream,Dairy,Backordered,66-883-2383,Bubblebox,1 Lillian Plaza,2024-04-05,2024-09-11,2024-09-28,176,21,24,2,224.66,87,36,False,False,False
+12-798-9401,Cream,Dairy,Backordered,96-609-6152,Thoughtblab,5 Forster Point,2025-01-05,2024-05-12,2024-05-25,-225,18,14,77,239.0,78,4,True,True,False
+46-931-6897,Cream,Dairy,Discontinued,22-946-8052,Meevee,44 Kensington Road,2024-09-21,2024-06-15,2024-09-15,-6,29,32,26,239.0,64,85,True,True,False
+56-937-8675,Cream,Dairy,Discontinued,37-996-3243,Trilith,668 Claremont Place,2024-09-21,2024-05-31,2024-12-08,78,62,91,14,239.0,41,77,False,True,False
+40-913-9772,Egg (Chicken),Dairy,Backordered,51-215-2283,Einti,553 Hooker Trail,2024-04-11,2024-03-03,2024-05-26,45,36,30,44,19.12,68,88,False,True,False
+81-573-0943,Egg (Chicken),Dairy,Active,07-754-2313,Topiclounge,20 Marcy Circle,2025-02-07,2024-06-28,2024-11-14,-85,22,58,2,19.12,33,68,True,True,False
+95-449-1286,Egg (Chicken),Dairy,Backordered,18-260-7354,Realfire,1 Jackson Pass,2024-12-29,2024-12-23,2024-09-08,-112,10,17,70,19.12,100,63,True,True,False
+96-682-8546,Egg (Chicken),Dairy,Backordered,03-882-3517,Kaymbo,97 Walton Avenue,2024-03-31,2024-10-26,2024-09-17,170,70,29,24,19.12,62,55,False,False,False
+98-148-0940,Egg (Chicken),Dairy,Active,06-175-9657,Babblestorm,588 Waywood Trail,2024-04-17,2024-04-02,2024-11-05,202,63,62,18,19.12,67,17,False,True,False
+74-181-4135,Egg (Chicken),Dairy,Discontinued,00-487-2428,Meembee,79878 Katie Trail,2024-04-18,2024-03-17,2024-09-17,152,22,19,4,19.12,88,24,False,True,False
+84-327-7787,Egg (Chicken),Dairy,Discontinued,97-571-0561,Bubblemix,739 Rowland Way,2024-08-14,2024-08-26,2024-09-06,23,83,35,43,19.12,94,68,False,False,False
+97-300-7511,Egg (Duck),Dairy,Backordered,47-687-2255,Katz,45190 Fordem Court,2024-04-03,2024-07-17,2024-03-21,-13,37,53,61,95.6,90,89,True,False,False
+41-594-5069,Egg (Duck),Dairy,Discontinued,45-471-5053,Blogtags,9 Clemons Hill,2024-11-05,2025-02-05,2024-03-21,-229,77,1,41,95.6,58,55,True,False,False
+46-452-9419,Egg (Duck),Dairy,Active,67-137-4215,Wordify,55782 Welch Hill,2024-11-18,2024-11-14,2024-07-08,-133,43,10,15,95.6,27,69,True,True,False
+68-436-1268,Egg (Duck),Dairy,Backordered,10-694-6636,Aivee,1 Mockingbird Parkway,2024-11-30,2024-08-17,2024-07-11,-142,70,92,74,95.6,95,26,True,True,False
+83-321-7887,Egg (Duck),Dairy,Discontinued,70-444-9176,Yombu,35598 Fuller Terrace,2024-12-14,2024-11-29,2024-08-02,-134,44,75,72,95.6,96,38,True,True,False
+01-820-5784,Egg (Duck),Dairy,Active,80-567-5598,Skipfire,6982 Crownhardt Circle,2024-12-23,2025-02-12,2024-04-26,-241,63,38,77,95.6,23,18,True,False,False
+48-770-6319,Egg (Duck),Dairy,Backordered,64-452-2395,Fivebridge,34 Fremont Point,2024-04-28,2024-11-21,2025-02-02,280,52,31,18,95.6,77,16,False,False,False
+61-607-7622,Egg (Duck),Dairy,Discontinued,77-175-2969,Zoonoodle,329 Helena Park,2024-05-13,2025-02-21,2025-01-15,247,23,38,25,95.6,84,78,False,False,False
+47-866-6589,Egg (Duck),Dairy,Discontinued,78-203-1075,Dynazzy,30880 Barnett Junction,2024-07-26,2025-02-03,2024-07-27,1,41,61,69,95.6,30,100,False,False,False
+53-930-2215,Egg (Goose),Dairy,Active,42-210-6541,Gabvine,292 Utah Street,2024-07-05,2024-10-04,2024-07-09,4,60,43,32,239.0,77,60,False,False,False
+87-272-6544,Egg (Goose),Dairy,Discontinued,93-699-8001,Skalith,4 Nelson Alley,2024-05-06,2024-05-03,2025-02-13,283,90,3,49,239.0,51,87,False,True,False
+51-761-6320,Egg (Goose),Dairy,Backordered,28-461-1136,Youopia,587 Vermont Terrace,2024-03-09,2024-08-30,2024-06-22,105,43,78,85,239.0,48,98,False,False,False
+27-757-4489,Egg (Goose),Dairy,Discontinued,04-456-0715,Abatz,27535 Morrow Avenue,2024-04-12,2025-01-19,2024-07-04,83,35,78,68,239.0,95,91,False,False,False
+39-629-5554,Egg (Goose),Dairy,Discontinued,67-679-4930,Muxo,267 International Plaza,2025-02-03,2024-04-09,2025-02-05,2,44,90,17,239.0,21,91,False,True,False
+86-672-4191,Egg (Goose),Dairy,Discontinued,79-219-8469,Einti,18 Troy Avenue,2025-01-04,2024-09-29,2025-02-08,35,88,22,61,239.0,54,100,False,True,False
+85-835-3445,Egg (Goose),Dairy,Backordered,13-433-4930,Gigashots,288 Fair Oaks Place,2025-01-11,2024-03-02,2024-05-12,-244,50,93,37,234.22,78,79,True,True,False
+33-378-1365,Egg (Goose),Dairy,Active,31-483-9201,Tagchat,23560 Talmadge Center,2024-10-22,2024-12-07,2025-02-04,105,50,66,1,239.0,76,73,False,False,False
+82-711-0772,Egg (Goose),Dairy,Active,78-877-1866,Skyble,463 Oxford Crossing,2025-02-15,2024-05-16,2024-10-23,-115,72,58,52,229.44,36,14,True,True,False
+06-503-5891,Egg (Goose),Dairy,Backordered,19-098-2529,Babblestorm,49646 Derek Lane,2024-03-22,2024-09-23,2024-03-16,-6,40,22,74,234.22,76,70,True,False,False
+00-215-7434,Egg (Goose),Dairy,Backordered,85-272-3969,Quatz,389 Ridgeway Park,2024-04-28,2025-02-19,2024-11-28,214,14,63,74,239.0,59,63,False,False,False
+00-842-9790,Egg (Goose),Dairy,Backordered,37-079-2530,Oba,53894 Myrtle Place,2024-07-31,2025-01-30,2024-12-28,150,65,94,4,239.0,66,36,False,False,False
+59-075-2457,Egg (Goose),Dairy,Discontinued,18-733-2453,Dynava,2 Barby Lane,2024-08-21,2025-02-03,2024-11-10,81,97,26,15,239.0,33,58,False,False,False
+02-508-3777,Egg (Quail),Dairy,Discontinued,69-933-2582,Realpoint,895 Northland Hill,2024-11-05,2024-07-07,2024-06-26,-132,97,88,81,76.48,97,18,True,True,False
+07-834-3320,Egg (Quail),Dairy,Active,47-831-9154,Trunyx,79 Monterey Avenue,2024-12-08,2024-03-07,2024-09-20,-79,94,60,78,76.48,100,42,True,True,False
+07-389-5740,Egg (Quail),Dairy,Backordered,72-784-3292,Skimia,59 Veith Center,2025-01-03,2024-03-12,2024-07-17,-170,34,94,69,76.48,96,30,True,True,False
+70-206-4860,Egg (Quail),Dairy,Discontinued,82-527-9395,Meejo,75 High Crossing Junction,2025-02-09,2024-03-11,2024-09-17,-145,93,68,71,76.48,30,37,True,True,False
+65-674-6076,Egg (Quail),Dairy,Active,16-933-3355,Ntags,9738 Old Shore Trail,2024-05-27,2024-10-06,2024-12-18,205,78,61,6,76.48,49,60,False,False,False
+76-623-7844,Egg (Quail),Dairy,Discontinued,84-498-3849,Vinte,868 Swallow Point,2024-07-19,2024-08-23,2024-05-15,-65,29,33,88,76.48,50,35,True,False,False
+12-998-3882,Egg (Turkey),Dairy,Backordered,06-151-9076,Bluezoom,94862 Beilfuss Terrace,2024-10-01,2024-08-17,2024-05-26,-128,76,54,76,239.0,69,27,True,True,False
+10-218-2680,Egg (Turkey),Dairy,Backordered,72-024-1595,Quinu,6810 Aberg Junction,2024-06-04,2024-05-28,2025-01-03,213,39,93,57,239.0,26,44,False,True,False
+60-327-4114,Egg (Turkey),Dairy,Active,59-968-8346,Katz,3 Bellgrove Way,2024-09-07,2024-11-22,2024-10-17,40,63,7,23,224.66,78,100,False,False,False
+85-212-2729,Egg (Turkey),Dairy,Backordered,58-226-6435,Browsecat,93 Longview Junction,2024-12-17,2024-12-21,2024-05-16,-215,42,94,79,239.0,61,92,True,False,False
+39-768-8205,Egg (Turkey),Dairy,Backordered,07-987-4536,Gigabox,32 Rigney Terrace,2024-02-28,2024-07-17,2024-11-29,275,56,97,29,239.0,82,100,False,False,False
+13-798-3397,Egg (Turkey),Dairy,Active,89-992-6472,Twimm,93321 Kennedy Point,2024-03-27,2024-05-09,2024-12-20,268,86,16,37,239.0,34,66,False,False,False
+67-512-9754,Egg (Turkey),Dairy,Discontinued,35-941-2585,DabZ,69 Orin Plaza,2024-04-25,2024-07-21,2024-03-22,-34,19,100,83,239.0,66,28,True,False,False
+24-364-3341,Egg (Turkey),Dairy,Discontinued,13-290-8513,Topiclounge,120 Gale Circle,2024-07-29,2024-04-11,2024-09-25,58,44,84,63,239.0,51,67,False,True,False
+65-368-2479,Egg (Turkey),Dairy,Active,99-570-8162,Browsedrive,231 Merry Pass,2024-08-15,2024-03-10,2024-10-07,53,23,21,59,229.44,81,8,False,True,False
+36-177-0573,Egg (Turkey),Dairy,Discontinued,62-687-0951,Oyondu,35 Portage Road,2024-08-27,2024-10-02,2024-04-13,-136,92,1,23,239.0,78,36,True,False,False
+18-107-7886,Evaporated Milk,Dairy,Active,11-466-3182,Demivee,55309 6th Junction,2024-11-05,2024-11-07,2024-02-27,-252,64,28,35,191.2,74,50,True,False,False
+96-209-1739,Evaporated Milk,Dairy,Backordered,82-930-7733,Miboo,779 Ridgeway Street,2024-09-08,2024-02-27,2024-02-29,-192,70,81,75,191.2,24,54,True,True,False
+39-913-2999,Evaporated Milk,Dairy,Discontinued,74-119-8973,Centimia,15 Oriole Park,2024-06-09,2024-04-06,2024-04-10,-60,23,99,97,191.2,68,76,True,True,False
+59-857-6577,Evaporated Milk,Dairy,Discontinued,57-569-7172,Blognation,230 Tony Court,2024-05-10,2024-08-10,2024-03-04,-67,23,100,77,191.2,63,26,True,False,False
+76-070-1411,Evaporated Milk,Dairy,Discontinued,63-528-0643,Realcube,87578 Stoughton Parkway,2025-02-01,2025-02-12,2025-02-14,13,15,75,78,181.64,71,21,False,False,False
+62-998-7250,Evaporated Milk,Dairy,Backordered,72-002-3904,Photobug,9171 Redwing Street,2025-01-18,2024-07-31,2024-10-05,-105,72,3,10,191.2,52,14,True,True,False
+06-996-3221,Evaporated Milk,Dairy,Discontinued,97-821-7402,Buzzshare,579 Schlimgen Alley,2024-10-13,2024-12-04,2024-06-10,-125,11,9,65,191.2,48,96,True,False,False
+49-919-8798,Evaporated Milk,Dairy,Discontinued,82-482-3670,Gigabox,3 Dottie Junction,2024-06-19,2024-08-04,2024-10-10,113,64,31,91,181.64,85,42,False,False,False
+46-753-8430,Feta Cheese,Dairy,Discontinued,35-042-9391,Rhynyx,60356 Derek Lane,2024-10-02,2024-11-19,2024-08-05,-58,98,77,7,669.2,92,29,True,False,False
+27-459-0724,Feta Cheese,Dairy,Discontinued,45-331-8563,Quaxo,4 Duke Way,2024-11-09,2024-08-12,2025-02-24,107,91,7,64,669.2,32,65,False,True,False
+27-783-5470,Feta Cheese,Dairy,Discontinued,45-997-6429,Thoughtstorm,6 Tony Junction,2025-01-30,2024-07-27,2024-03-16,-320,74,65,5,669.2,21,42,True,True,False
+39-449-0772,Feta Cheese,Dairy,Backordered,84-504-7617,Youfeed,195 Portage Junction,2024-02-27,2024-04-02,2024-10-05,221,94,13,15,669.2,20,24,False,False,False
+91-553-1774,Feta Cheese,Dairy,Active,74-943-4552,Demivee,84 Washington Crossing,2024-06-26,2024-09-05,2024-04-12,-75,80,43,80,669.2,64,53,True,False,False
+95-349-0828,Feta Cheese,Dairy,Active,43-977-2343,Avaveo,60 Towne Hill,2024-09-27,2024-08-29,2025-02-06,132,97,57,84,669.2,95,28,False,True,False
+85-440-3667,Gouda Cheese,Dairy,Backordered,00-680-5333,Kamba,6151 Forster Drive,2024-08-06,2024-06-03,2024-09-09,34,68,29,31,669.2,53,20,False,True,False
+25-522-6043,Gouda Cheese,Dairy,Discontinued,29-122-7037,Kazu,890 Eggendart Pass,2024-10-09,2024-08-19,2025-02-03,117,71,93,75,669.2,77,58,False,True,False
+18-278-2383,Gouda Cheese,Dairy,Backordered,73-210-4267,Skimia,96 American Center,2024-11-11,2024-09-15,2024-07-02,-132,97,77,13,669.2,43,40,True,True,False
+81-578-7404,Gouda Cheese,Dairy,Active,90-177-6733,Rhyloo,5989 Longview Drive,2025-02-13,2024-08-11,2024-04-06,-313,67,79,98,669.2,73,36,True,True,False
+21-890-2826,Gouda Cheese,Dairy,Active,32-371-1686,Avaveo,84 Hoffman Way,2024-06-15,2024-05-04,2024-09-19,96,48,12,62,669.2,59,23,False,True,False
+57-613-5779,Gouda Cheese,Dairy,Backordered,29-009-9132,Thoughtblab,6 John Wall Plaza,2024-06-19,2024-03-11,2024-08-29,71,100,21,64,669.2,20,13,False,True,False
+70-542-4269,Gouda Cheese,Dairy,Active,27-772-7906,Gigazoom,7 Victoria Hill,2024-06-19,2024-04-23,2024-04-17,-63,41,22,11,669.2,86,30,True,True,False
+66-268-8345,Greek Yogurt,Dairy,Active,32-182-1895,Thoughtstorm,550 Clemons Plaza,2024-12-04,2024-06-02,2025-01-08,35,91,84,11,286.8,56,90,False,True,False
+09-286-8107,Greek Yogurt,Dairy,Discontinued,90-727-4816,Skyndu,75 Bunting Junction,2025-01-20,2024-09-07,2024-12-15,-36,90,62,54,286.8,70,83,True,True,False
+55-631-7937,Greek Yogurt,Dairy,Active,79-508-5241,Avamba,82 Drewry Junction,2024-10-15,2024-06-19,2025-01-21,98,26,54,90,286.8,25,81,False,True,False
+28-956-1320,Greek Yogurt,Dairy,Discontinued,01-445-8931,Thoughtblab,95 Onsgard Way,2024-05-23,2024-10-18,2024-09-05,105,62,2,98,286.8,50,11,False,False,False
+17-253-5688,Greek Yogurt,Dairy,Backordered,42-638-2086,Shufflester,7 Hooker Way,2024-08-15,2024-07-07,2024-06-20,-56,39,55,39,286.8,47,59,True,True,False
+65-464-5070,Heavy Cream,Dairy,Discontinued,01-517-7793,Ntags,00 Luster Alley,2025-02-03,2024-03-16,2024-09-01,-155,12,60,73,382.4,20,35,True,True,False
+72-341-1154,Heavy Cream,Dairy,Discontinued,84-090-6472,Yodo,8682 Golf Course Junction,2025-01-06,2024-10-31,2024-09-09,-119,85,66,85,401.52,65,58,True,True,False
+08-495-6853,Heavy Cream,Dairy,Active,07-432-0137,Yadel,7943 Amoth Parkway,2024-12-27,2025-01-13,2024-08-14,-135,74,62,6,382.4,65,96,True,False,False
+39-315-3936,Heavy Cream,Dairy,Backordered,99-034-7010,Yata,850 Glacier Hill Drive,2025-02-21,2024-09-25,2024-08-10,-195,57,62,72,382.4,23,4,True,True,False
+95-130-9020,Heavy Cream,Dairy,Active,75-985-6744,Youbridge,2 Canary Street,2024-02-28,2024-06-20,2025-01-21,328,82,12,94,391.96,69,93,False,False,False
+99-961-0767,Heavy Cream,Dairy,Active,78-954-5649,Tambee,40113 Blaine Place,2024-04-16,2024-10-25,2024-12-06,234,85,15,30,382.4,95,63,False,False,False
+70-149-6756,Heavy Cream,Dairy,Discontinued,97-150-9199,Skynoodle,6 Messerschmidt Place,2024-04-21,2025-01-06,2024-06-26,66,14,99,97,401.52,28,45,False,False,False
+32-261-0008,Heavy Cream,Dairy,Discontinued,26-073-5798,Oyoyo,2 Kingsford Center,2024-05-30,2025-02-18,2024-07-18,49,63,48,22,382.4,21,90,False,False,False
+93-218-8108,Heavy Cream,Dairy,Backordered,05-966-6460,Talane,9848 Little Fleur Point,2024-06-17,2024-05-22,2024-11-17,153,74,60,27,382.4,99,68,False,True,False
+20-405-4865,Milk,Dairy,Backordered,16-019-7101,Centimia,36483 Burning Wood Pass,2024-06-02,2024-11-05,2024-09-18,108,13,39,98,86.04,46,46,False,False,False
+50-329-3145,Milk,Dairy,Backordered,88-418-3855,Jatri,591 Maple Wood Drive,2024-11-06,2024-12-20,2024-04-21,-199,12,54,48,95.6,31,88,True,False,False
+89-602-6755,Milk,Dairy,Discontinued,51-054-3811,BlogXS,4 Bashford Court,2024-05-23,2025-02-07,2024-07-17,55,74,90,26,95.6,24,11,False,False,False
+00-963-2193,Milk,Dairy,Discontinued,39-521-8484,Thoughtsphere,5030 Moose Junction,2024-07-19,2025-02-03,2024-12-23,157,43,88,33,95.6,84,75,False,False,False
+37-606-0510,Milk,Dairy,Active,09-489-6314,Jabbercube,53 Homewood Alley,2024-09-13,2024-06-09,2024-11-09,57,18,64,86,95.6,73,38,False,True,False
+79-400-6216,Mozzarella Cheese,Dairy,Discontinued,83-361-7509,Devpoint,4 Warbler Center,2025-02-10,2024-03-10,2024-10-02,-131,16,56,13,688.32,56,28,True,True,False
+43-193-9915,Mozzarella Cheese,Dairy,Discontinued,23-931-2988,Roodel,61 Transport Parkway,2025-01-17,2024-07-12,2024-09-23,-116,55,58,6,688.32,48,17,True,True,False
+87-762-1317,Mozzarella Cheese,Dairy,Discontinued,58-474-3510,Dazzlesphere,9305 Warrior Way,2025-01-28,2024-11-20,2025-02-09,12,45,63,75,669.2,83,5,False,True,False
+83-400-9746,Mozzarella Cheese,Dairy,Active,02-510-0629,Eidel,40 Merchant Terrace,2024-11-18,2024-07-12,2024-02-29,-263,24,1,65,669.2,58,61,True,True,False
+98-064-4465,Mozzarella Cheese,Dairy,Active,93-719-9817,Feedfire,109 Twin Pines Avenue,2024-04-19,2024-10-01,2024-11-11,206,96,38,17,669.2,72,84,False,False,False
+12-828-1063,Mozzarella Cheese,Dairy,Discontinued,48-707-5857,Buzzdog,018 Oxford Crossing,2024-04-28,2024-03-29,2024-08-05,99,36,82,85,678.76,27,67,False,True,False
+33-807-7247,Mozzarella Cheese,Dairy,Backordered,94-453-3755,Blogspan,63464 Jana Court,2024-06-23,2024-07-07,2025-01-03,194,58,17,26,669.2,62,89,False,False,False
+28-146-2641,Parmesan Cheese,Dairy,Discontinued,82-995-0739,BlogXS,73 Graedel Street,2024-04-01,2024-12-21,2024-04-08,7,38,67,66,1147.2,35,24,False,False,False
+11-815-7923,Parmesan Cheese,Dairy,Active,98-304-8407,Rhyloo,89 Springs Alley,2025-01-26,2024-06-16,2024-08-06,-173,96,9,57,1128.08,78,67,True,True,False
+31-387-5020,Parmesan Cheese,Dairy,Active,02-811-7933,Buzzbean,854 Kipling Point,2024-10-22,2024-12-17,2024-08-14,-69,63,41,98,1137.64,37,7,True,False,False
+98-499-2220,Parmesan Cheese,Dairy,Discontinued,69-666-2257,Skidoo,27 School Court,2024-10-25,2024-04-22,2024-11-21,27,37,3,45,1147.2,39,28,False,True,False
+26-000-1012,Parmesan Cheese,Dairy,Backordered,60-284-1974,Quatz,3 Bayside Point,2024-11-30,2024-11-29,2024-04-12,-232,65,54,29,1147.2,69,79,True,True,False
+68-418-6724,Parmesan Cheese,Dairy,Active,75-465-6257,Feedspan,49869 Bunker Hill Terrace,2024-12-21,2025-01-13,2024-09-30,-82,63,4,85,1147.2,59,71,True,False,False
+47-581-0363,Parmesan Cheese,Dairy,Active,08-359-2568,Tagpad,8 Dawn Court,2024-07-14,2024-12-05,2025-01-20,190,99,10,88,1147.2,69,98,False,False,False
+35-257-9312,Parmesan Cheese,Dairy,Backordered,35-927-4986,Photospace,9463 Northland Court,2024-08-18,2024-10-12,2024-04-06,-134,80,100,48,1147.2,100,28,True,False,False
+67-984-5368,Parmesan Cheese,Dairy,Backordered,39-714-7313,Yakidoo,0 Fordem Place,2024-09-27,2024-10-04,2024-07-28,-61,52,56,34,1147.2,31,69,True,False,False
+36-127-4273,Ricotta Cheese,Dairy,Active,05-719-6858,Skimia,10342 Division Place,2024-10-01,2024-07-03,2024-07-31,-62,50,46,38,592.72,88,70,True,True,False
+76-090-4411,Ricotta Cheese,Dairy,Active,82-552-6786,Shufflester,15 Loomis Avenue,2024-12-12,2024-08-10,2024-04-16,-240,49,94,18,573.6,38,11,True,True,False
+12-714-5135,Ricotta Cheese,Dairy,Discontinued,97-055-2756,Janyx,2003 Delladonna Pass,2025-01-09,2025-01-14,2024-04-25,-259,49,28,74,573.6,70,38,True,False,False
+35-836-6718,Ricotta Cheese,Dairy,Backordered,27-838-4345,Thoughtblab,05 Canary Circle,2025-02-10,2025-01-25,2025-01-22,-19,91,14,99,573.6,50,5,True,True,False
+55-697-5242,Ricotta Cheese,Dairy,Discontinued,74-726-0855,Shufflebeat,19112 Little Fleur Road,2025-01-31,2024-06-30,2024-09-24,-129,51,53,88,573.6,54,59,True,True,False
+34-861-4446,Ricotta Cheese,Dairy,Active,40-696-4237,Photobug,113 Donald Court,2024-11-27,2025-01-18,2025-01-06,40,66,40,8,573.6,43,49,False,False,False
+31-157-1822,Ricotta Cheese,Dairy,Discontinued,53-998-1422,Kwideo,803 Cottonwood Crossing,2024-12-19,2024-07-30,2025-01-28,40,96,80,20,583.16,94,49,False,True,False
+61-796-6540,Ricotta Cheese,Dairy,Discontinued,40-002-8400,Fliptune,126 Spohn Plaza,2024-04-24,2024-06-02,2024-08-14,112,88,4,79,573.6,23,39,False,False,False
+49-579-4325,Ricotta Cheese,Dairy,Discontinued,98-558-5813,Eadel,6 Anniversary Circle,2024-05-24,2024-08-22,2024-05-17,-7,64,95,62,573.6,55,1,True,False,False
+51-459-5630,Sour Cream,Dairy,Active,29-567-3732,Skyvu,805 Center Parkway,2024-08-02,2024-09-29,2024-12-14,134,11,30,4,382.4,84,4,False,False,False
+40-793-7235,Sour Cream,Dairy,Discontinued,89-048-3542,Chatterbridge,68086 Crowley Circle,2024-04-05,2024-12-09,2024-05-19,44,92,67,51,382.4,23,78,False,False,False
+02-034-6209,Sour Cream,Dairy,Backordered,34-724-1913,Yodel,96 Brown Drive,2025-02-01,2024-07-26,2024-10-08,-116,22,43,3,391.96,45,87,True,True,False
+49-570-8214,Sour Cream,Dairy,Backordered,17-345-5800,Realblab,1823 Elgar Park,2024-05-13,2024-05-27,2024-12-18,219,81,76,10,382.4,68,100,False,False,False
+34-538-1180,Sour Cream,Dairy,Backordered,40-907-4937,Voonder,19 Aberg Trail,2024-05-29,2024-11-03,2024-04-06,-53,29,39,80,382.4,23,85,True,False,False
+08-213-2058,Sour Cream,Dairy,Active,13-179-9553,Babblestorm,33 Clarendon Hill,2024-07-28,2024-09-07,2024-08-26,29,43,73,14,382.4,59,65,False,False,False
+82-041-7211,Swiss Cheese,Dairy,Discontinued,03-615-0558,Reallinks,285 1st Park,2024-09-10,2024-05-19,2024-07-01,-71,49,49,26,764.8,78,61,True,True,False
+97-040-3822,Swiss Cheese,Dairy,Backordered,78-459-1417,Gevee,42 Clemons Terrace,2024-05-12,2024-08-23,2024-05-17,5,50,99,73,764.8,42,1,False,False,False
+70-871-4536,Swiss Cheese,Dairy,Active,72-514-7323,Cogilith,5 Waxwing Junction,2025-01-19,2024-11-13,2024-06-17,-216,29,4,17,764.8,59,52,True,True,False
+98-858-6323,Swiss Cheese,Dairy,Active,79-086-1717,Janyx,80729 Homewood Plaza,2024-10-22,2025-01-07,2024-11-16,25,20,17,71,764.8,50,65,False,False,False
+80-375-9075,Swiss Cheese,Dairy,Discontinued,86-487-3354,Centidel,3831 Goodland Road,2024-11-23,2024-10-20,2024-06-19,-157,96,34,57,764.8,71,17,True,True,False
+57-861-4379,Swiss Cheese,Dairy,Backordered,73-383-4390,Feedmix,64407 Marcy Plaza,2024-02-28,2024-05-15,2025-02-04,342,93,8,51,764.8,93,85,False,False,False
+35-621-2546,Swiss Cheese,Dairy,Discontinued,14-190-2260,Skiptube,3 Fairfield Center,2024-04-22,2024-04-07,2025-02-15,299,85,89,41,764.8,68,93,False,True,False
+07-858-5487,Swiss Cheese,Dairy,Active,92-991-6167,Meeveo,6 Susan Alley,2024-06-23,2024-05-16,2024-12-29,189,64,14,44,764.8,53,33,False,True,False
+45-402-0421,Swiss Cheese,Dairy,Active,87-201-6047,Quinu,36 Longview Street,2024-07-20,2024-12-08,2024-07-14,-6,70,84,72,764.8,71,20,True,False,False
+27-262-2437,Swiss Cheese,Dairy,Active,05-181-2682,Skidoo,739 Swallow Road,2024-08-26,2024-11-20,2024-10-09,44,80,9,29,774.36,54,62,False,False,False
+73-567-6194,Whipped Cream,Dairy,Active,81-927-7236,Yakitri,069 Basil Center,2024-03-04,2024-12-10,2024-09-08,188,76,81,85,382.4,65,68,False,False,False
+46-632-8420,Whipped Cream,Dairy,Active,27-996-8883,Skippad,9 Meadow Ridge Center,2024-03-08,2024-12-21,2024-05-23,76,98,24,4,391.96,89,80,False,False,False
+55-522-8242,Whipped Cream,Dairy,Backordered,48-884-5431,Feedbug,7 Spohn Avenue,2024-11-08,2024-03-30,2024-09-07,-62,29,36,40,382.4,60,96,True,True,False
+26-134-9069,Whipped Cream,Dairy,Active,80-068-0825,Devcast,4929 Westend Point,2024-03-10,2024-11-11,2025-01-30,326,14,87,8,382.4,90,14,False,False,False
+03-149-9760,Whipped Cream,Dairy,Discontinued,08-141-2402,Yotz,554 Eliot Point,2025-02-19,2024-07-13,2024-03-26,-330,92,99,93,382.4,43,90,True,True,False
+41-526-4036,Whipped Cream,Dairy,Backordered,45-923-7206,Flashset,38726 Gina Pass,2024-05-13,2024-03-02,2025-01-29,261,55,25,87,382.4,69,48,False,True,False
+23-265-8144,Yogurt,Dairy,Backordered,31-524-1628,Jaxnation,14042 Dottie Avenue,2024-06-01,2024-11-09,2024-10-25,146,55,50,56,162.52,62,26,False,False,False
+56-894-3733,Yogurt,Dairy,Backordered,57-133-8386,Skinte,897 Independence Circle,2024-04-05,2024-03-17,2025-02-02,303,85,83,13,167.3,49,75,False,True,False
+22-760-4605,Yogurt,Dairy,Discontinued,01-495-9336,Bubblemix,09264 Forest Dale Drive,2025-02-12,2024-07-07,2024-08-03,-193,86,20,67,167.3,83,82,True,True,False
+34-131-8805,Yogurt,Dairy,Discontinued,84-472-8001,Eimbee,44249 Sutteridge Crossing,2025-01-21,2024-09-10,2024-12-22,-30,92,92,28,167.3,50,67,True,True,False
+03-441-4252,Yogurt,Dairy,Backordered,11-430-6041,Wordpedia,6 Bobwhite Alley,2024-10-27,2024-06-28,2024-07-24,-95,12,83,93,167.3,22,9,True,True,False
+40-997-2786,Yogurt,Dairy,Backordered,18-743-4684,Browsecat,5551 Mallory Lane,2024-11-14,2024-05-23,2024-10-14,-31,76,98,41,167.3,62,48,True,True,False
+69-674-5387,Yogurt,Dairy,Discontinued,04-313-0298,Miboo,6211 Hanson Terrace,2024-06-15,2024-06-27,2025-02-01,231,59,27,63,167.3,92,82,False,False,False
+98-546-7398,Yogurt,Dairy,Backordered,37-921-2953,Thoughtworks,15658 Talisman Lane,2024-08-27,2024-05-03,2024-04-17,-132,80,69,71,167.3,41,43,True,True,False
+66-806-6051,Yogurt,Dairy,Backordered,19-875-5642,Devpulse,8 Kensington Place,2024-09-23,2024-07-01,2024-05-23,-123,63,12,82,162.52,56,31,True,True,False
+14-836-2894,Apple,Fruits & Vegetables,Active,82-157-4299,Jabbersphere,2 Hooker Terrace,2024-03-08,2025-01-11,2024-09-25,201,44,92,92,334.6,41,61,False,False,False
+17-022-9721,Apple,Fruits & Vegetables,Discontinued,59-629-0798,Chatterpoint,39 Dahle Alley,2024-11-08,2024-12-13,2025-01-12,65,43,63,99,334.6,39,77,False,False,False
+00-405-7428,Apple,Fruits & Vegetables,Discontinued,42-746-2717,Zava,42 Mallory Court,2025-01-20,2025-01-27,2025-01-12,-8,81,74,45,334.6,42,23,True,False,False
+46-415-8633,Apple,Fruits & Vegetables,Backordered,32-497-0478,Omba,5 Eggendart Parkway,2025-01-29,2024-11-17,2025-01-02,-27,71,36,45,334.6,87,2,True,True,False
+61-680-9496,Apple,Fruits & Vegetables,Discontinued,75-448-1356,Wikido,2 Northridge Street,2024-03-24,2024-10-05,2024-04-14,21,17,14,17,334.6,36,64,False,False,False
+70-005-5970,Apple,Fruits & Vegetables,Discontinued,18-490-4140,Skaboo,82955 Dayton Street,2024-05-18,2024-10-02,2024-12-24,220,84,46,80,334.6,66,84,False,False,False
+15-884-7413,Apple,Fruits & Vegetables,Discontinued,39-412-7454,Geba,6225 Westend Pass,2024-06-22,2024-05-23,2024-04-16,-67,77,58,13,334.6,63,28,True,True,False
+15-905-7750,Apricot,Fruits & Vegetables,Backordered,48-176-1622,Skinix,36687 Maple Avenue,2024-12-02,2025-01-31,2024-09-29,-64,42,61,52,478.0,86,99,True,False,False
+16-380-0753,Apricot,Fruits & Vegetables,Active,24-603-5521,Quinu,701 Logan Court,2024-10-07,2024-05-16,2024-05-08,-152,38,22,71,478.0,33,62,True,True,False
+15-082-9124,Apricot,Fruits & Vegetables,Discontinued,02-997-1489,LiveZ,38 Dawn Street,2025-01-31,2024-10-08,2024-05-07,-269,89,35,19,478.0,49,55,True,True,False
+04-637-8815,Apricot,Fruits & Vegetables,Active,60-959-6355,Zoonder,537 Maple Alley,2024-11-24,2024-11-27,2024-11-24,0,90,91,62,478.0,34,72,False,False,False
+61-582-7399,Apricot,Fruits & Vegetables,Discontinued,15-062-6342,Topiczoom,8 Hanover Center,2024-03-29,2025-02-05,2024-07-22,115,73,83,74,478.0,87,10,False,False,False
+34-369-7712,Apricot,Fruits & Vegetables,Discontinued,95-241-9348,Fivebridge,0 Lerdahl Parkway,2024-05-16,2024-05-11,2024-06-06,21,55,96,40,478.0,23,47,False,True,False
+68-977-6854,Apricot,Fruits & Vegetables,Backordered,73-830-9633,Blognation,2633 Shasta Alley,2024-08-19,2024-07-29,2024-03-02,-170,90,30,42,478.0,76,69,True,True,False
+83-117-7658,Asparagus,Fruits & Vegetables,Backordered,61-424-7670,Yabox,0282 Emmet Hill,2024-04-05,2024-02-25,2024-12-19,258,92,3,81,478.0,62,20,False,True,False
+83-625-3618,Asparagus,Fruits & Vegetables,Backordered,64-528-9996,Realmix,2696 Katie Road,2024-08-05,2025-01-11,2024-07-04,-32,68,12,73,478.0,84,95,True,False,False
+40-902-1995,Asparagus,Fruits & Vegetables,Backordered,86-879-7811,Zoomzone,1519 Delaware Court,2024-10-08,2024-12-08,2024-04-01,-190,46,88,20,458.88,59,79,True,False,False
+98-235-2711,Asparagus,Fruits & Vegetables,Active,23-052-4744,Devpoint,5 Transport Pass,2024-09-12,2024-12-31,2025-01-26,136,22,40,7,478.0,98,60,False,False,False
+31-803-5001,Asparagus,Fruits & Vegetables,Backordered,14-414-1945,Voonder,64 1st Plaza,2024-10-12,2024-12-04,2024-06-01,-133,78,16,37,449.32,25,96,True,False,False
+20-448-2972,Asparagus,Fruits & Vegetables,Discontinued,26-920-6626,Buzzbean,49770 Hoffman Court,2025-01-14,2025-01-20,2024-09-16,-120,80,6,92,478.0,26,71,True,False,False
+82-931-7126,Asparagus,Fruits & Vegetables,Discontinued,67-596-1997,Vitz,856 School Plaza,2024-10-14,2024-10-17,2024-05-12,-155,34,95,18,478.0,41,26,True,False,False
+89-624-7462,Asparagus,Fruits & Vegetables,Backordered,39-506-2186,Jaxspan,25 Drewry Alley,2024-10-18,2025-02-16,2024-11-24,37,18,3,39,478.0,58,61,False,False,False
+48-957-8596,Banana,Fruits & Vegetables,Discontinued,40-817-2222,Youfeed,3825 Raven Avenue,2024-09-04,2024-04-24,2024-10-18,44,95,25,91,5145.19,87,5,False,True,True
+69-561-2496,Banana,Fruits & Vegetables,Backordered,38-790-7081,Skinix,154 Delladonna Hill,2024-08-08,2024-03-18,2024-12-09,123,82,29,62,1463.64,77,27,False,True,True
+93-772-3085,Banana,Fruits & Vegetables,Active,61-807-0746,Edgetag,07359 Porter Park,2024-03-30,2024-07-18,2025-01-20,296,39,19,18,1337.44,58,90,False,False,True
+87-698-0944,Banana,Fruits & Vegetables,Active,73-717-0190,Vinder,8 Heffernan Point,2024-09-17,2024-08-27,2025-02-02,138,56,12,59,9409.91,35,16,False,True,True
+29-017-6255,Bell Pepper,Fruits & Vegetables,Discontinued,43-348-2450,Eimbee,20 Pennsylvania Parkway,2024-03-01,2025-01-06,2025-01-31,336,46,64,17,439.76,96,55,False,False,False
+07-970-9352,Bell Pepper,Fruits & Vegetables,Active,14-724-4622,Tagtune,459 Gateway Pass,2024-03-10,2024-05-16,2024-07-12,124,96,33,72,425.42,74,100,False,False,False
+13-900-9016,Bell Pepper,Fruits & Vegetables,Discontinued,63-969-9608,Meetz,521 Burning Wood Trail,2024-06-10,2025-01-06,2024-09-19,101,89,96,94,430.2,38,96,False,False,False
+73-997-6251,Bell Pepper,Fruits & Vegetables,Discontinued,17-167-4304,Livetube,1666 Dayton Terrace,2025-01-04,2024-10-15,2024-09-17,-109,94,18,84,430.2,44,49,True,True,False
+33-440-2588,Bell Pepper,Fruits & Vegetables,Backordered,68-596-5506,Tagpad,4 6th Plaza,2025-01-17,2024-09-16,2025-02-24,38,26,12,43,420.64,73,20,False,True,False
+67-130-4114,Bell Pepper,Fruits & Vegetables,Backordered,53-718-1768,Devcast,9327 Hanover Way,2024-04-15,2024-02-27,2025-01-24,284,84,26,37,430.2,46,67,False,True,False
+08-226-5155,Bell Pepper,Fruits & Vegetables,Backordered,64-584-7898,Zava,81503 Graedel Plaza,2024-04-27,2024-05-01,2024-04-27,0,49,93,15,430.2,52,31,False,False,False
+34-110-1040,Bell Pepper,Fruits & Vegetables,Discontinued,14-427-6604,Leenti,42397 Knutson Place,2024-05-30,2024-06-09,2024-06-24,25,75,85,27,430.2,26,68,False,False,False
+64-119-7804,Bell Pepper,Fruits & Vegetables,Backordered,53-497-9614,Jaxbean,06584 Mendota Avenue,2024-06-25,2024-03-06,2024-12-29,187,98,43,9,430.2,86,62,False,True,False
+36-679-4670,Bell Pepper,Fruits & Vegetables,Backordered,60-508-7567,Fatz,5 Warner Court,2024-06-30,2025-02-22,2025-01-13,197,90,22,20,430.2,81,88,False,False,False
+58-063-8633,Bell Pepper,Fruits & Vegetables,Discontinued,21-932-5200,Skimia,33424 Express Avenue,2024-07-21,2024-06-30,2024-09-22,63,50,3,88,430.2,69,73,False,True,False
+96-316-7600,Bell Pepper,Fruits & Vegetables,Discontinued,76-671-7104,Linklinks,6 Swallow Crossing,2024-07-31,2024-07-27,2024-07-07,-24,70,31,55,430.2,23,80,True,True,False
+66-378-7532,Blueberries,Fruits & Vegetables,Backordered,15-365-5585,Flipbug,88678 Bayside Park,2025-01-07,2024-06-05,2024-05-06,-246,87,51,67,956.0,55,100,True,True,True
+01-173-0029,Blueberries,Fruits & Vegetables,Active,18-880-7910,DabZ,8 Dakota Avenue,2025-01-10,2024-07-05,2024-04-12,-273,42,4,53,956.0,37,53,True,True,True
+32-933-0329,Blueberries,Fruits & Vegetables,Active,86-760-5412,Linklinks,57150 Del Sol Alley,2025-01-17,2024-07-14,2024-04-15,-277,23,38,54,956.0,40,15,True,True,True
+60-771-0879,Blueberries,Fruits & Vegetables,Discontinued,90-554-0576,Kayveo,9 Karstens Center,2024-11-17,2025-02-11,2024-05-03,-198,89,15,22,956.0,79,42,True,False,True
+89-543-3456,Blueberries,Fruits & Vegetables,Active,23-178-8962,Jaloo,22782 Oriole Way,2024-02-28,2024-06-22,2025-02-06,344,66,40,96,956.0,24,61,False,False,True
+84-272-0790,Blueberries,Fruits & Vegetables,Backordered,00-635-4638,Eidel,53 Caliangt Junction,2024-05-23,2024-11-18,2024-07-29,67,28,86,44,956.0,48,12,False,False,True
+01-026-2772,Blueberries,Fruits & Vegetables,Discontinued,20-532-0144,Buzzbean,3 Bunting Point,2024-08-28,2024-06-11,2024-05-27,-93,40,61,47,956.0,76,10,True,True,True
+00-440-9568,Blueberries,Fruits & Vegetables,Active,43-605-2448,Kamba,052 Northland Trail,2024-09-23,2024-09-04,2024-12-20,88,53,98,25,956.0,55,51,False,True,True
+08-519-5579,Broccoli,Fruits & Vegetables,Discontinued,32-178-2765,Abatz,89 Karstens Alley,2024-08-09,2024-08-22,2024-08-16,7,35,4,76,382.4,90,30,False,False,False
+71-300-2191,Broccoli,Fruits & Vegetables,Active,98-677-4279,Yamia,7 Heffernan Drive,2024-07-11,2024-05-06,2024-05-01,-71,79,72,6,382.4,67,63,True,True,False
+52-402-9245,Broccoli,Fruits & Vegetables,Active,37-519-7762,Plajo,185 Stone Corner Parkway,2024-10-16,2025-02-12,2024-09-19,-27,89,40,64,382.4,93,48,True,False,False
+72-066-4597,Broccoli,Fruits & Vegetables,Active,97-994-0773,Zoovu,03 Fisk Alley,2025-02-20,2024-12-08,2024-12-13,-69,31,54,52,382.4,69,77,True,True,False
+37-246-0018,Broccoli,Fruits & Vegetables,Discontinued,61-907-0994,Skilith,52 Alpine Crossing,2024-03-20,2025-01-14,2024-04-11,22,30,59,76,382.4,61,3,False,False,False
+19-021-5024,Broccoli,Fruits & Vegetables,Active,75-369-5047,Rhyzio,4 Heffernan Lane,2024-05-19,2025-02-13,2024-05-07,-12,47,63,86,382.4,76,29,True,False,False
+28-008-2951,Broccoli,Fruits & Vegetables,Discontinued,64-118-1480,Buzzster,26 Barnett Junction,2024-07-20,2025-01-16,2024-05-20,-61,95,29,28,382.4,52,46,True,False,False
+94-029-2717,Broccoli,Fruits & Vegetables,Discontinued,37-878-9392,Jetpulse,071 Nobel Circle,2024-07-26,2025-02-06,2024-06-09,-47,40,8,98,382.4,86,12,True,False,False
+35-529-2933,Broccoli,Fruits & Vegetables,Discontinued,57-591-6452,Jabbersphere,2 School Drive,2024-07-28,2024-10-23,2024-07-13,-15,85,54,18,382.4,85,44,True,False,False
+81-844-2979,Broccoli,Fruits & Vegetables,Discontinued,02-575-7332,Realblab,16 Elgar Point,2024-09-24,2025-01-15,2024-05-11,-136,73,87,46,382.4,47,67,True,False,False
+31-745-6850,Cabbage,Fruits & Vegetables,Active,96-215-2767,Lajo,081 Jana Lane,2024-10-03,2024-10-24,2024-11-01,29,94,90,12,86.04,98,71,False,False,False
+67-025-1245,Cabbage,Fruits & Vegetables,Active,28-575-0716,Chatterbridge,51890 Lindbergh Terrace,2024-04-09,2024-03-06,2024-08-12,125,88,46,55,95.6,73,63,False,True,False
+21-013-3508,Cabbage,Fruits & Vegetables,Backordered,64-489-8494,Meevee,84305 Fair Oaks Plaza,2024-06-09,2024-06-13,2024-11-10,154,12,95,49,95.6,25,23,False,False,False
+45-380-4627,Cabbage,Fruits & Vegetables,Discontinued,20-201-5639,Zoombox,0 Thackeray Point,2024-10-20,2025-01-11,2025-02-16,119,90,1,40,86.04,52,19,False,False,False
+10-378-9729,Cabbage,Fruits & Vegetables,Discontinued,83-941-9620,Rooxo,2 Butterfield Pass,2024-12-23,2024-11-26,2024-09-21,-93,69,21,68,6362.18,36,35,True,True,True
+79-428-8753,Cabbage,Fruits & Vegetables,Active,29-521-7910,Skivee,9 Holmberg Circle,2024-05-16,2024-07-06,2024-12-30,228,62,79,95,95.6,34,12,False,False,False
+82-538-4809,Cabbage,Fruits & Vegetables,Backordered,74-357-2990,Twitternation,700 Northland Crossing,2024-09-16,2024-11-05,2024-10-24,38,83,61,4,95.6,35,7,False,False,False
+75-927-9108,Cabbage,Fruits & Vegetables,Discontinued,27-406-7972,Topdrive,43 Washington Street,2024-09-29,2024-06-17,2024-07-02,-89,24,32,17,95.6,55,72,True,True,False
+11-581-9869,Carrot,Fruits & Vegetables,Discontinued,22-867-3079,Avaveo,44801 Myrtle Center,2024-05-01,2024-12-12,2024-09-26,148,51,60,98,143.4,44,95,False,False,False
+68-636-4774,Carrot,Fruits & Vegetables,Active,40-436-0171,Gevee,7744 Oxford Pass,2024-11-03,2024-08-30,2025-02-19,108,18,50,77,138.62,44,19,False,True,False
+34-709-9237,Carrot,Fruits & Vegetables,Discontinued,66-680-8738,Gigaclub,1509 Hoard Circle,2024-10-27,2024-03-13,2024-04-24,-186,61,81,99,143.4,26,76,True,True,False
+95-252-9619,Carrot,Fruits & Vegetables,Backordered,38-819-2922,Skynoodle,57453 Northwestern Alley,2024-12-27,2024-12-07,2024-11-09,-48,92,39,50,152.96,30,41,True,True,False
+40-126-0515,Carrot,Fruits & Vegetables,Active,78-379-0369,Gigashots,28351 Cascade Plaza,2025-02-14,2024-03-04,2024-12-18,-58,74,37,57,143.4,91,18,True,True,False
+05-720-8792,Carrot,Fruits & Vegetables,Active,33-265-4588,Linkbridge,2 Northview Avenue,2024-03-24,2024-07-08,2024-10-26,216,80,91,36,143.4,81,74,False,False,False
+94-190-5193,Carrot,Fruits & Vegetables,Discontinued,95-778-2888,Quinu,24385 Prentice Plaza,2024-09-23,2024-11-21,2024-04-09,-167,67,68,50,143.4,67,82,True,False,False
+47-843-8207,Cauliflower,Fruits & Vegetables,Active,55-838-9088,Cogilith,01 Northfield Road,2024-09-01,2024-04-10,2024-12-27,117,34,92,26,239.0,28,71,False,True,False
+71-436-5841,Cauliflower,Fruits & Vegetables,Discontinued,87-546-9674,Dynabox,52 Victoria Plaza,2024-07-04,2024-09-25,2024-06-25,-9,87,91,94,239.0,47,4,True,False,False
+74-642-2435,Cauliflower,Fruits & Vegetables,Backordered,52-012-3409,Skinix,6292 Chive Street,2024-04-06,2024-12-28,2024-04-08,2,66,31,18,239.0,85,39,False,False,False
+02-888-9412,Cauliflower,Fruits & Vegetables,Backordered,22-307-4653,Photobug,880 Calypso Road,2024-06-08,2024-03-28,2025-02-04,241,95,66,69,237.09,92,72,False,True,False
+37-666-3902,Cauliflower,Fruits & Vegetables,Backordered,58-536-6583,Meevee,85276 Lakewood Gardens Alley,2024-03-12,2024-08-11,2024-06-12,92,19,73,60,234.22,70,48,False,False,False
+38-664-2155,Cauliflower,Fruits & Vegetables,Discontinued,10-540-5841,Realpoint,843 Pepper Wood Hill,2025-01-13,2024-04-12,2024-05-30,-228,48,27,73,243.78,52,97,True,True,False
+05-498-7751,Cauliflower,Fruits & Vegetables,Active,17-963-6051,Abata,30408 5th Way,2024-10-28,2024-07-10,2024-03-24,-218,52,22,37,239.0,56,44,True,True,False
+07-337-9889,Cauliflower,Fruits & Vegetables,Active,84-949-8378,Twitterwire,4 Loomis Way,2024-12-31,2024-08-15,2024-09-29,-93,95,6,59,239.0,49,77,True,True,False
+74-132-5528,Cauliflower,Fruits & Vegetables,Backordered,41-713-1053,Vinder,611 Fieldstone Drive,2024-05-30,2024-03-21,2025-01-22,237,63,62,98,239.0,62,45,False,True,False
+94-092-3355,Cauliflower,Fruits & Vegetables,Discontinued,76-641-2070,Flashspan,929 Thierer Lane,2024-06-13,2024-12-01,2024-08-04,52,57,43,46,239.0,87,88,False,False,False
+99-194-5600,Cauliflower,Fruits & Vegetables,Active,70-064-6828,Tanoodle,973 Spaight Place,2024-06-14,2024-02-25,2024-05-14,-31,57,25,98,239.0,78,37,True,True,False
+67-248-6306,Cauliflower,Fruits & Vegetables,Active,86-173-6891,Avamm,05 Bartelt Street,2024-07-27,2024-10-02,2024-12-22,148,77,54,10,239.0,64,73,False,False,False
+88-401-3700,Cauliflower,Fruits & Vegetables,Discontinued,39-299-6093,Jabberstorm,39014 Randy Court,2024-07-29,2025-02-04,2025-01-20,175,86,66,24,239.0,30,6,False,False,False
+15-562-3712,Cauliflower,Fruits & Vegetables,Discontinued,53-243-7800,Yakitri,1 Hudson Hill,2024-08-27,2024-06-20,2024-10-28,62,33,89,15,239.0,90,52,False,True,False
+74-404-0582,Cherry,Fruits & Vegetables,Active,31-628-6696,Jabbersphere,07 Maple Wood Drive,2024-09-10,2024-11-20,2024-06-11,-91,57,82,59,764.8,44,57,True,False,False
+40-630-1431,Cherry,Fruits & Vegetables,Discontinued,61-040-9004,Voomm,8119 Homewood Drive,2024-10-29,2024-07-11,2024-11-07,9,29,66,21,764.8,74,93,False,True,False
+11-053-0107,Cherry,Fruits & Vegetables,Active,07-410-2867,Rooxo,734 Thackeray Avenue,2024-12-25,2024-07-12,2024-06-28,-180,30,25,11,764.8,42,76,True,True,False
+84-546-7624,Cherry,Fruits & Vegetables,Active,34-730-9079,Gigazoom,61057 Hallows Junction,2024-06-16,2024-04-08,2024-06-01,-15,43,41,100,764.8,27,78,True,True,False
+20-325-1965,Coconut,Fruits & Vegetables,Backordered,97-155-1262,Katz,78884 Union Street,2024-09-04,2024-04-04,2024-05-21,-106,56,75,13,478.0,42,53,True,True,False
+21-718-6746,Coconut,Fruits & Vegetables,Discontinued,96-012-3393,Eamia,277 Pawling Terrace,2024-06-11,2025-01-20,2024-06-06,-5,16,53,12,478.0,21,29,True,False,False
+34-928-2775,Coconut,Fruits & Vegetables,Discontinued,07-959-3210,Browseblab,7945 Mayer Center,2024-12-18,2025-02-24,2025-01-28,41,19,47,25,478.0,96,37,False,False,False
+24-989-3302,Coconut,Fruits & Vegetables,Backordered,89-159-0852,Eazzy,736 Redwing Parkway,2024-05-25,2024-06-03,2024-07-30,66,85,90,16,478.0,61,80,False,False,False
+15-797-4824,Coconut,Fruits & Vegetables,Backordered,46-830-4835,Mudo,25923 Loeprich Junction,2024-05-30,2024-11-20,2025-01-14,229,32,27,26,478.0,38,79,False,False,False
+49-861-7823,Coconut,Fruits & Vegetables,Discontinued,22-152-0111,Skippad,26 Graceland Circle,2024-07-16,2024-07-13,2024-08-10,25,99,8,27,478.0,41,50,False,True,False
+50-364-5828,Coconut,Fruits & Vegetables,Active,17-239-6309,Mydo,772 Golf Course Junction,2024-08-15,2024-06-14,2024-12-23,130,89,57,92,478.0,38,16,False,True,False
+03-833-3577,Cucumber,Fruits & Vegetables,Active,87-032-6971,Kanoodle,38 Killdeer Point,2024-05-02,2024-08-20,2024-10-16,167,67,14,25,172.08,81,77,False,False,False
+76-340-4432,Cucumber,Fruits & Vegetables,Backordered,79-915-4185,Brainverse,157 David Center,2024-05-03,2024-03-28,2024-03-06,-58,19,36,72,167.3,31,81,True,True,False
+26-177-5690,Cucumber,Fruits & Vegetables,Discontinued,06-708-1412,Skinte,61707 Mariners Cove Park,2024-03-06,2024-07-15,2025-01-21,321,85,33,50,172.08,64,38,False,False,False
+69-895-3397,Cucumber,Fruits & Vegetables,Discontinued,02-575-2074,Yabox,98 Melody Street,2025-01-16,2025-01-16,2024-03-04,-318,28,5,9,172.08,33,9,True,False,False
+38-822-8005,Cucumber,Fruits & Vegetables,Backordered,45-886-1540,Innojam,6 Stang Hill,2025-01-19,2025-01-12,2024-03-31,-294,47,20,65,167.3,49,19,True,True,False
+63-168-6018,Cucumber,Fruits & Vegetables,Active,01-853-2191,Bubblemix,0847 Artisan Hill,2025-01-26,2024-10-03,2024-05-01,-270,60,63,81,172.08,74,31,True,True,False
+98-575-4736,Cucumber,Fruits & Vegetables,Active,44-429-6199,Flashset,83 Pleasure Street,2024-10-20,2024-05-25,2024-09-17,-33,76,11,15,172.08,22,91,True,True,False
+79-884-8810,Cucumber,Fruits & Vegetables,Backordered,14-108-0409,Dabtype,546 Declaration Place,2025-02-20,2024-12-06,2024-08-15,-189,12,93,29,167.3,45,12,True,True,False
+58-005-5343,Cucumber,Fruits & Vegetables,Discontinued,83-401-2709,Youbridge,43211 Lakeland Place,2024-05-27,2024-05-03,2024-08-21,86,38,94,87,172.08,89,100,False,True,False
+66-993-4234,Cucumber,Fruits & Vegetables,Backordered,15-852-0491,Gigazoom,22 Dexter Trail,2024-07-18,2025-01-16,2024-06-24,-24,13,60,100,172.08,44,32,True,False,False
+71-085-4290,Cucumber,Fruits & Vegetables,Active,26-593-3478,Eire,2 Basil Street,2024-08-26,2024-10-07,2024-12-04,100,31,98,72,172.08,91,29,False,False,False
+13-144-2169,Eggplant,Fruits & Vegetables,Backordered,11-742-5033,Blogpad,52 Namekagon Junction,2024-10-01,2024-12-01,2024-09-07,-24,25,62,11,286.8,57,98,True,False,False
+25-010-9478,Eggplant,Fruits & Vegetables,Active,24-576-3402,Topicblab,357 Maple Park,2024-08-09,2024-10-13,2024-07-31,-9,74,30,24,286.8,82,12,True,False,False
+15-240-6267,Eggplant,Fruits & Vegetables,Active,12-983-3026,Mybuzz,25784 Old Gate Crossing,2024-03-11,2024-04-10,2024-04-26,46,91,55,94,286.8,42,93,False,False,False
+28-968-4195,Eggplant,Fruits & Vegetables,Backordered,17-562-1176,Blogtag,5 Loftsgordon Trail,2025-01-19,2024-07-17,2024-10-13,-98,97,52,80,286.8,22,90,True,True,False
+44-408-7594,Eggplant,Fruits & Vegetables,Backordered,08-828-3804,Eire,81 Oneill Circle,2024-11-24,2024-05-01,2025-01-08,45,39,21,5,286.8,51,98,False,True,False
+85-207-4164,Eggplant,Fruits & Vegetables,Backordered,07-067-3439,Tanoodle,41 Comanche Park,2024-02-29,2025-02-06,2024-12-10,285,97,20,72,286.8,29,59,False,False,False
+12-439-8428,Eggplant,Fruits & Vegetables,Backordered,43-542-6868,Ainyx,6 Rusk Pass,2024-03-21,2024-09-14,2024-05-31,71,17,3,33,286.8,49,17,False,False,False
+76-264-0748,Eggplant,Fruits & Vegetables,Active,27-557-2375,Roombo,55 Morning Terrace,2024-04-15,2024-06-01,2025-01-09,269,47,41,63,286.8,39,54,False,False,False
+63-162-9244,Eggplant,Fruits & Vegetables,Active,58-945-2944,Vimbo,04 Rockefeller Terrace,2024-05-24,2024-08-11,2024-05-17,-7,49,89,65,286.8,37,48,True,False,False
+48-957-6116,Eggplant,Fruits & Vegetables,Discontinued,34-334-6888,Topicstorm,938 Hanover Point,2024-05-30,2024-05-16,2024-08-05,67,31,44,9,286.8,46,9,False,True,False
+13-202-4809,Garlic,Fruits & Vegetables,Discontinued,24-281-7685,Katz,6195 Monterey Center,2024-05-01,2024-07-28,2024-05-20,19,27,22,89,669.2,91,77,False,False,False
+80-227-6886,Garlic,Fruits & Vegetables,Active,91-632-7343,Layo,4374 Corry Terrace,2024-03-13,2025-01-12,2024-06-14,93,33,4,31,669.2,46,92,False,False,False
+83-917-7384,Garlic,Fruits & Vegetables,Discontinued,84-923-5086,Tavu,3 Ilene Terrace,2024-03-27,2024-08-24,2024-05-11,45,76,97,20,669.2,52,82,False,False,False
+57-359-3397,Garlic,Fruits & Vegetables,Active,54-659-1177,Twiyo,81071 West Alley,2024-07-13,2024-10-02,2024-12-19,159,43,40,30,669.2,95,26,False,False,False
+80-025-6757,Grapes,Fruits & Vegetables,Discontinued,49-608-3851,Thoughtmix,183 Algoma Trail,2024-04-04,2024-11-29,2025-01-01,272,59,29,100,525.8,74,16,False,False,False
+91-417-0366,Grapes,Fruits & Vegetables,Discontinued,28-442-2578,Riffwire,1 Elmside Parkway,2024-06-07,2024-12-07,2024-12-04,180,25,74,100,525.8,41,59,False,False,False
+53-151-5726,Grapes,Fruits & Vegetables,Backordered,93-180-4005,Flipopia,84239 Meadow Vale Trail,2024-12-08,2025-01-12,2024-04-20,-232,37,45,62,525.8,34,23,True,False,False
+09-712-3630,Grapes,Fruits & Vegetables,Backordered,17-807-6972,Aibox,10 Golf Course Hill,2024-07-09,2024-03-25,2024-09-30,83,87,62,2,525.8,22,38,False,True,False
+00-366-9496,Grapes,Fruits & Vegetables,Active,40-515-1141,Kimia,898 Rowland Trail,2024-08-09,2025-02-08,2024-12-28,141,30,66,28,525.8,63,98,False,False,False
+65-527-9488,Grapes,Fruits & Vegetables,Active,23-482-0516,Layo,23704 Algoma Park,2024-07-10,2024-06-24,2024-10-10,92,38,72,39,525.8,59,8,False,True,False
+15-679-3935,Grapes,Fruits & Vegetables,Backordered,35-906-1010,Jabbersphere,95 Garrison Plaza,2025-02-09,2024-06-15,2025-02-20,11,22,69,87,525.8,34,26,False,True,False
+89-388-3239,Grapes,Fruits & Vegetables,Backordered,28-521-7083,Centizu,4346 Columbus Way,2025-02-12,2024-05-24,2024-04-19,-299,54,88,43,525.8,81,77,True,True,False
+80-334-0215,Grapes,Fruits & Vegetables,Discontinued,19-156-3869,Camimbo,611 Waubesa Circle,2024-11-27,2024-04-30,2024-06-22,-158,88,27,92,525.8,57,37,True,True,False
+88-586-8797,Grapes,Fruits & Vegetables,Active,02-530-5932,Edgewire,9469 Bayside Plaza,2024-03-30,2024-08-25,2025-02-09,316,98,62,97,525.8,59,19,False,False,False
+05-193-8096,Grapes,Fruits & Vegetables,Backordered,86-709-5618,Rhynoodle,38 Rutledge Plaza,2024-04-14,2024-03-19,2024-07-08,85,82,21,85,525.8,39,18,False,True,False
+01-050-2246,Grapes,Fruits & Vegetables,Discontinued,80-462-5807,Gabspot,38 Esch Pass,2024-07-13,2024-02-25,2024-09-08,57,99,68,1,525.8,59,16,False,True,False
+95-356-1566,Grapes,Fruits & Vegetables,Backordered,57-204-2098,Rhynyx,622 Buena Vista Trail,2024-07-22,2025-02-21,2025-01-29,191,13,61,77,525.8,42,18,False,False,False
+68-977-2498,Grapes,Fruits & Vegetables,Backordered,26-222-1156,Skinix,6482 Ramsey Alley,2024-07-30,2024-05-20,2024-07-21,-9,88,99,41,525.8,93,99,True,True,False
+68-734-1585,Greek Yogurt,Fruits & Vegetables,Discontinued,54-537-5633,Meeveo,3 Hagan Drive,2025-01-08,2024-04-16,2024-07-13,-179,62,44,11,4891.85,92,37,True,True,True
+32-270-1385,Greek Yogurt,Fruits & Vegetables,Backordered,81-072-8266,Quaxo,0500 Calypso Pass,2024-10-28,2024-12-15,2024-08-08,-81,28,38,23,4070.65,48,56,True,False,True
+54-281-3746,Green Beans,Fruits & Vegetables,Discontinued,08-824-4585,Viva,00 Ridgeway Plaza,2024-09-07,2024-03-10,2024-11-03,57,26,70,52,191.2,36,10,False,True,False
+24-975-4231,Green Beans,Fruits & Vegetables,Active,99-145-4924,Jayo,62494 Longview Drive,2024-03-10,2024-07-09,2024-08-17,160,31,61,28,200.76,55,70,False,False,False
+17-002-4721,Green Beans,Fruits & Vegetables,Active,38-310-4533,Omba,379 Duke Court,2024-09-10,2025-02-18,2024-10-29,49,31,55,5,191.2,71,46,False,False,False
+93-014-4256,Green Beans,Fruits & Vegetables,Active,37-599-8579,BlogXS,6 Bay Road,2025-01-05,2025-01-11,2024-10-13,-84,19,92,41,191.2,51,79,True,False,False
+79-494-2472,Green Beans,Fruits & Vegetables,Active,04-391-8892,Kanoodle,1615 Bellgrove Crossing,2025-01-09,2024-04-19,2024-04-23,-261,42,48,18,191.2,39,57,True,True,False
+30-996-2526,Green Beans,Fruits & Vegetables,Active,30-942-0054,Izio,77 Monterey Avenue,2024-10-20,2024-02-28,2024-09-07,-43,86,90,39,200.76,98,85,True,True,False
+67-382-4435,Green Beans,Fruits & Vegetables,Active,49-901-0828,Fivespan,92 Bartelt Terrace,2024-07-25,2024-12-21,2024-03-02,-145,99,37,74,200.76,46,46,True,False,False
+78-614-4402,Green Beans,Fruits & Vegetables,Discontinued,51-014-4287,Gigazoom,37 Browning Trail,2024-09-30,2025-02-14,2024-04-25,-158,81,99,28,191.2,20,85,True,False,False
+29-741-8132,Kale,Fruits & Vegetables,Backordered,49-384-4540,Blogpad,85 Farwell Parkway,2024-03-02,2024-07-14,2024-06-03,93,47,22,69,382.4,26,59,False,False,False
+24-571-1080,Kale,Fruits & Vegetables,Discontinued,07-520-1107,Devshare,5325 Milwaukee Lane,2024-06-07,2025-02-21,2024-04-11,-57,60,15,89,382.4,21,29,True,False,False
+38-655-2312,Kale,Fruits & Vegetables,Backordered,91-127-7174,Dabshots,17 Reinke Circle,2024-08-07,2024-04-09,2024-10-18,72,79,74,87,382.4,80,26,False,True,False
+49-526-7806,Kale,Fruits & Vegetables,Active,66-973-4855,Yodoo,6744 Helena Pass,2024-12-19,2024-11-19,2024-05-01,-232,77,52,28,382.4,48,43,True,True,False
+73-942-0508,Kale,Fruits & Vegetables,Backordered,37-057-3553,Brightbean,1034 2nd Point,2024-07-20,2025-01-14,2024-10-04,76,61,100,94,382.4,76,2,False,False,False
+48-461-3742,Kiwi,Fruits & Vegetables,Discontinued,78-381-5054,Zooveo,42719 Milwaukee Avenue,2024-07-06,2024-05-17,2025-01-23,201,37,8,50,573.6,47,62,False,True,False
+82-948-2298,Kiwi,Fruits & Vegetables,Discontinued,53-749-6148,Topdrive,555 Butternut Hill,2024-07-12,2025-02-17,2024-11-21,132,38,91,94,544.92,53,87,False,False,False
+49-311-3063,Kiwi,Fruits & Vegetables,Discontinued,15-947-9718,Talane,71 Bultman Drive,2025-02-06,2024-10-03,2024-07-03,-218,47,75,53,573.6,70,20,True,True,False
+66-854-5736,Kiwi,Fruits & Vegetables,Discontinued,98-591-1051,Vitz,50880 Nobel Road,2025-01-11,2024-12-23,2024-05-10,-246,63,57,11,554.48,20,100,True,True,False
+52-481-5224,Kiwi,Fruits & Vegetables,Backordered,46-382-2024,Fiveclub,80 Old Shore Plaza,2025-01-21,2025-02-07,2025-02-15,25,45,24,61,573.6,44,34,False,False,False
+85-561-4694,Kiwi,Fruits & Vegetables,Discontinued,57-486-8971,Tazz,1 Lake View Trail,2024-05-15,2024-08-15,2024-05-11,-4,28,27,22,573.6,70,30,True,False,False
+70-145-2550,Lemon,Fruits & Vegetables,Backordered,75-849-4524,Yata,5141 Anniversary Crossing,2024-05-01,2024-08-07,2024-08-06,97,91,6,37,229.44,38,70,False,False,False
+56-054-8664,Lemon,Fruits & Vegetables,Discontinued,53-247-1844,Centimia,01 Straubel Hill,2024-05-04,2024-03-25,2024-03-03,-62,59,82,69,234.22,30,34,True,True,False
+64-478-4745,Lemon,Fruits & Vegetables,Active,36-780-8625,Mydo,208 Miller Court,2024-06-04,2024-04-20,2024-11-19,168,63,81,94,239.0,56,2,False,True,False
+78-362-8578,Lemon,Fruits & Vegetables,Backordered,57-633-6273,Vimbo,86 Corben Crossing,2024-07-06,2024-11-17,2024-04-10,-87,72,32,80,234.22,25,9,True,False,False
+06-731-2162,Lemon,Fruits & Vegetables,Discontinued,17-546-8875,Meejo,30968 Anzinger Court,2024-04-07,2024-10-07,2024-07-19,103,87,1,98,239.0,61,84,False,False,False
+99-543-5039,Lemon,Fruits & Vegetables,Backordered,63-683-7396,Livetube,71796 Waubesa Terrace,2025-01-28,2024-11-20,2024-07-29,-183,65,88,20,239.0,89,37,True,True,False
+28-608-0039,Lemon,Fruits & Vegetables,Backordered,26-796-0872,Avavee,31057 Roth Place,2024-12-26,2024-05-21,2024-04-15,-255,63,60,54,239.0,33,31,True,True,False
+34-086-3222,Lemon,Fruits & Vegetables,Discontinued,34-017-9457,Layo,867 Merrick Place,2024-06-24,2024-12-25,2024-06-05,-19,12,7,48,219.88,66,4,True,False,False
+44-476-0390,Lemon,Fruits & Vegetables,Active,48-562-3582,Flashspan,022 Pierstorff Point,2024-07-28,2024-04-27,2024-03-14,-136,90,92,56,239.0,71,13,True,True,False
+26-690-3784,Lettuce,Fruits & Vegetables,Active,70-463-6597,Fadeo,19069 Cordelia Drive,2024-10-02,2024-10-14,2024-04-06,-179,58,5,1,191.2,53,80,True,False,False
+19-112-1616,Lettuce,Fruits & Vegetables,Active,55-251-3001,Quamba,7698 Logan Drive,2025-01-12,2024-04-12,2024-06-28,-198,88,56,72,191.2,25,36,True,True,False
+77-959-1018,Lettuce,Fruits & Vegetables,Backordered,00-912-3545,Gigabox,03 Ryan Circle,2025-01-15,2024-04-30,2024-06-12,-217,22,22,65,191.2,62,78,True,True,False
+08-637-9335,Lettuce,Fruits & Vegetables,Backordered,99-178-0951,Meemm,9 Cardinal Alley,2024-12-16,2024-03-06,2024-07-25,-144,100,7,14,191.2,26,33,True,True,False
+49-377-9731,Lime,Fruits & Vegetables,Backordered,56-823-5908,Livefish,3 Meadow Valley Court,2024-06-02,2024-10-03,2024-04-19,-44,18,8,68,191.2,54,45,True,False,False
+93-682-2069,Lime,Fruits & Vegetables,Backordered,60-038-7810,Roomm,2718 Londonderry Plaza,2024-12-06,2024-06-23,2024-08-16,-112,76,39,15,191.2,77,70,True,True,False
+51-462-0747,Lime,Fruits & Vegetables,Backordered,40-417-9838,Vinder,453 Dryden Park,2025-01-22,2025-02-07,2024-03-10,-318,21,30,32,191.2,43,54,True,False,False
+29-344-3658,Lime,Fruits & Vegetables,Discontinued,33-546-5056,Yata,7 Talmadge Street,2024-10-27,2024-10-25,2024-09-19,-38,75,56,57,181.64,63,64,True,True,False
+15-762-1058,Lime,Fruits & Vegetables,Backordered,32-914-1424,Tazz,083 Mccormick Park,2024-11-29,2025-02-07,2025-01-04,36,29,83,91,191.2,81,53,False,False,False
+43-851-9440,Lime,Fruits & Vegetables,Backordered,67-674-0287,Camido,4033 Sloan Hill,2024-12-24,2024-05-11,2024-03-04,-295,14,75,19,181.64,100,84,True,True,False
+13-888-0149,Lime,Fruits & Vegetables,Active,09-902-6272,Shufflebeat,1 Logan Road,2025-02-17,2024-12-30,2024-03-15,-339,75,18,65,191.2,32,92,True,True,False
+10-002-6494,Mango,Fruits & Vegetables,Backordered,47-509-7282,Meevee,48 Vahlen Place,2024-03-02,2024-07-08,2024-11-11,254,89,92,62,458.88,46,11,False,False,False
+93-198-5984,Mango,Fruits & Vegetables,Active,86-441-7850,Skalith,54706 Prairieview Point,2024-11-05,2024-05-14,2024-09-17,-49,73,69,1,478.0,50,67,True,True,False
+80-658-6456,Mango,Fruits & Vegetables,Backordered,42-080-6579,Wordtune,44051 Old Shore Junction,2024-06-08,2024-05-19,2024-12-10,185,84,9,46,478.0,30,68,False,True,False
+02-559-8196,Mango,Fruits & Vegetables,Discontinued,44-495-6660,Jaxnation,545 Linden Alley,2024-06-10,2024-12-12,2024-07-25,45,61,14,49,497.12,74,35,False,False,False
+20-031-0532,Mango,Fruits & Vegetables,Discontinued,35-835-8848,Oyoloo,8239 Laurel Way,2024-11-17,2024-07-25,2024-11-09,-8,32,63,92,468.44,84,34,True,True,False
+63-918-8253,Mango,Fruits & Vegetables,Backordered,94-157-1762,Devpulse,917 Westerfield Terrace,2025-02-24,2024-07-04,2024-09-29,-148,53,98,23,478.0,41,84,True,True,False
+71-999-2404,Mango,Fruits & Vegetables,Active,01-285-0018,Meezzy,18 Warrior Circle,2024-03-18,2024-08-05,2025-01-29,317,58,58,28,449.32,85,63,False,False,False
+11-316-8405,Mango,Fruits & Vegetables,Discontinued,50-918-1373,Twitternation,108 Morning Center,2024-04-26,2025-02-24,2024-11-25,213,24,55,51,478.0,39,15,False,False,False
+74-548-9313,Mango,Fruits & Vegetables,Backordered,69-832-7009,Meevee,1 Judy Street,2024-06-24,2024-09-20,2025-02-12,233,99,59,12,478.0,52,57,False,False,False
+03-276-3931,Mango,Fruits & Vegetables,Active,42-224-8186,Oyoloo,081 Bellgrove Place,2024-06-30,2024-09-18,2024-12-20,173,60,36,28,430.2,26,29,False,False,False
+11-325-7396,Mango,Fruits & Vegetables,Discontinued,98-940-7545,Skipfire,387 Jay Point,2024-07-28,2024-10-18,2024-03-26,-124,92,46,13,478.0,24,75,True,False,False
+72-989-2512,Mushrooms,Fruits & Vegetables,Backordered,03-117-6217,Yakijo,61 Waubesa Court,2024-04-05,2024-06-27,2024-10-28,206,24,21,4,573.6,85,17,False,False,False
+60-285-3783,Mushrooms,Fruits & Vegetables,Active,58-827-9061,Youfeed,37973 Parkside Junction,2024-04-07,2024-03-28,2025-01-15,283,51,62,95,573.6,52,21,False,True,False
+22-849-2551,Mushrooms,Fruits & Vegetables,Discontinued,14-231-9135,Izio,81533 John Wall Court,2024-06-12,2024-12-20,2024-09-08,88,34,1,79,592.72,58,36,False,False,False
+67-027-7269,Mushrooms,Fruits & Vegetables,Backordered,50-050-5707,Twitterbeat,615 Mayer Drive,2025-01-06,2024-11-30,2024-11-09,-58,35,19,30,621.4,88,6,True,True,False
+38-617-7226,Mushrooms,Fruits & Vegetables,Active,91-215-9838,Bluezoom,33145 Butterfield Avenue,2024-10-24,2024-06-19,2024-07-13,-103,65,42,62,602.28,54,2,True,True,False
+37-709-3532,Mushrooms,Fruits & Vegetables,Backordered,08-439-3820,Demivee,524 Saint Paul Park,2024-10-29,2024-11-07,2024-05-11,-171,79,45,39,573.6,55,20,True,False,False
+79-920-2395,Mushrooms,Fruits & Vegetables,Active,70-825-7341,Chatterpoint,911 Merry Junction,2024-05-26,2024-05-08,2024-07-16,51,81,23,17,597.5,92,78,False,True,False
+79-741-0770,Mushrooms,Fruits & Vegetables,Active,67-771-7656,Photospace,91 Kinsman Terrace,2024-06-24,2025-02-24,2024-03-17,-99,72,87,39,573.6,94,57,True,False,False
+08-940-8578,Onion,Fruits & Vegetables,Discontinued,37-686-1726,Oba,74 Menomonie Point,2024-05-03,2024-10-04,2024-11-22,203,34,29,65,191.2,90,23,False,False,False
+07-679-1199,Onion,Fruits & Vegetables,Active,75-406-6250,Wikizz,1991 Kropf Way,2024-07-04,2024-07-10,2024-10-15,103,20,65,61,191.2,51,78,False,False,False
+91-848-0606,Onion,Fruits & Vegetables,Active,68-836-0350,Skyble,13 Corscot Hill,2024-06-11,2024-07-23,2024-10-28,139,39,22,73,191.2,60,2,False,False,False
+05-425-0746,Onion,Fruits & Vegetables,Discontinued,23-450-0301,Gabspot,49884 Brickson Park Plaza,2024-12-12,2024-05-09,2024-06-05,-190,50,68,90,191.2,40,13,True,True,False
+46-911-1159,Onion,Fruits & Vegetables,Active,30-820-2883,Voolia,9171 Norway Maple Trail,2025-02-03,2024-10-30,2024-12-19,-46,98,40,100,191.2,46,9,True,True,False
+47-548-6500,Onion,Fruits & Vegetables,Discontinued,27-061-4764,Devpulse,06 Shopko Pass,2024-10-20,2024-03-07,2024-12-25,66,20,93,37,191.2,23,2,False,True,False
+73-751-4393,Onion,Fruits & Vegetables,Discontinued,14-486-5626,Skyndu,03 Roth Court,2024-10-31,2024-06-07,2024-03-23,-222,68,10,29,191.2,37,11,True,True,False
+88-746-9468,Onion,Fruits & Vegetables,Active,06-159-1957,Skiba,82737 Ryan Place,2024-11-25,2025-02-03,2024-11-14,-11,35,92,74,191.2,76,32,True,False,False
+76-027-4850,Onion,Fruits & Vegetables,Active,75-256-5638,Tavu,425 Shasta Terrace,2024-11-27,2024-08-26,2024-06-24,-156,39,37,48,191.2,25,19,True,True,False
+02-974-8526,Onion,Fruits & Vegetables,Backordered,09-387-1119,Mudo,42 Green Ridge Terrace,2024-12-26,2024-04-05,2024-08-07,-141,74,4,39,191.2,97,24,True,True,False
+90-303-1821,Onion,Fruits & Vegetables,Backordered,96-786-0667,Edgewire,6435 Burning Wood Drive,2025-02-13,2024-08-03,2024-10-05,-131,50,20,74,191.2,30,57,True,True,False
+53-667-4109,Onion,Fruits & Vegetables,Active,40-800-4739,Voolith,992 East Point,2024-07-23,2024-03-21,2024-05-24,-60,16,75,42,191.2,22,46,True,True,False
+36-899-5324,Orange,Fruits & Vegetables,Backordered,02-656-3112,Flashdog,3 Bashford Court,2024-08-01,2024-07-05,2024-12-19,140,94,58,17,277.24,57,74,False,True,False
+63-874-9747,Orange,Fruits & Vegetables,Discontinued,22-506-4911,Oloo,183 Buell Park,2024-07-08,2024-12-09,2024-11-11,126,36,59,90,286.8,25,60,False,False,False
+91-127-7489,Orange,Fruits & Vegetables,Active,86-079-1525,Oyondu,43211 Anzinger Drive,2024-05-11,2024-12-10,2024-08-04,85,44,8,52,282.02,42,66,False,False,False
+25-911-7736,Orange,Fruits & Vegetables,Backordered,40-180-0752,Oba,72090 Northfield Place,2024-12-11,2024-08-17,2024-08-29,-104,75,48,25,286.8,96,65,True,True,False
+27-635-8394,Orange,Fruits & Vegetables,Discontinued,87-893-6089,Twitterwire,812 Shelley Circle,2025-02-03,2024-11-13,2024-03-19,-321,88,37,61,277.24,63,35,True,True,False
+53-446-8243,Orange,Fruits & Vegetables,Discontinued,51-666-7174,Skipfire,757 Grasskamp Drive,2025-02-04,2024-07-26,2024-04-23,-287,41,94,4,286.8,88,92,True,True,False
+76-540-6407,Orange,Fruits & Vegetables,Backordered,78-644-5877,Demimbu,77 Prairie Rose Park,2025-02-07,2025-01-17,2024-12-13,-56,92,54,73,296.36,79,1,True,True,False
+17-265-1899,Orange,Fruits & Vegetables,Backordered,61-793-0279,Demimbu,4826 Drewry Center,2024-12-30,2024-03-25,2025-02-10,42,81,35,82,286.8,86,71,False,True,False
+91-105-7317,Orange,Fruits & Vegetables,Discontinued,84-047-0017,Devshare,44022 Barnett Way,2024-03-20,2024-12-28,2025-02-02,319,85,45,71,286.8,95,72,False,False,False
+43-670-8544,Orange,Fruits & Vegetables,Discontinued,16-656-4821,Camido,3 Logan Trail,2024-06-20,2024-05-14,2024-10-07,109,84,95,22,272.46,48,82,False,True,False
+51-572-5497,Orange,Fruits & Vegetables,Discontinued,43-035-3382,Kanoodle,9516 Burrows Circle,2024-08-31,2025-02-13,2024-04-28,-125,15,44,88,286.8,56,12,True,False,False
+60-747-8704,Papaya,Fruits & Vegetables,Active,93-793-4398,Twitterwire,561 Pennsylvania Way,2024-07-12,2024-09-29,2024-08-22,41,97,97,71,430.2,53,31,False,False,False
+25-353-2067,Papaya,Fruits & Vegetables,Backordered,01-210-3485,Brightbean,59449 Sherman Parkway,2025-01-06,2024-08-04,2024-07-25,-165,81,16,69,411.08,23,96,True,True,False
+31-608-1445,Papaya,Fruits & Vegetables,Discontinued,75-286-4153,Ntag,227 Tennyson Plaza,2025-02-09,2025-02-15,2024-12-14,-57,84,28,29,420.64,54,32,True,False,False
+45-172-7012,Papaya,Fruits & Vegetables,Active,95-721-9228,Brightbean,11 Kedzie Avenue,2024-11-26,2024-12-13,2024-12-01,5,20,91,12,430.2,35,50,False,False,False
+28-044-4102,Papaya,Fruits & Vegetables,Discontinued,93-358-1118,Yakijo,309 Burning Wood Center,2024-11-26,2024-03-01,2024-08-27,-91,19,28,83,430.2,91,73,True,True,False
+29-875-6900,Papaya,Fruits & Vegetables,Discontinued,78-098-4468,Avaveo,2 Sachtjen Park,2024-03-18,2025-01-23,2024-08-22,157,45,28,6,430.2,35,16,False,False,False
+87-199-2743,Papaya,Fruits & Vegetables,Active,54-907-6531,Demivee,38695 Kenwood Circle,2024-03-26,2024-09-15,2024-11-12,231,59,74,100,430.2,63,69,False,False,False
+56-213-0577,Papaya,Fruits & Vegetables,Backordered,72-306-8602,Kwinu,851 Hollow Ridge Center,2024-05-25,2024-05-23,2024-09-17,115,24,25,52,430.2,24,77,False,True,False
+13-673-7016,Peach,Fruits & Vegetables,Backordered,78-726-6352,Youfeed,04 Hagan Crossing,2024-12-04,2024-07-22,2025-02-23,81,47,67,57,382.4,36,48,False,True,False
+65-867-4029,Peach,Fruits & Vegetables,Active,70-591-9841,Livepath,36124 Carberry Junction,2024-06-05,2024-09-03,2024-06-16,11,40,83,50,382.4,92,50,False,False,False
+48-789-9187,Peach,Fruits & Vegetables,Backordered,95-944-5323,Browsetype,41 Stephen Crossing,2024-12-06,2024-06-26,2024-11-15,-21,45,79,95,382.4,84,62,True,True,False
+44-546-5713,Peach,Fruits & Vegetables,Discontinued,61-382-5182,Blogpad,832 Goodland Alley,2024-07-08,2025-01-16,2025-02-13,220,94,69,68,382.4,24,20,False,False,False
+11-745-3025,Peach,Fruits & Vegetables,Backordered,54-711-1582,Oyoloo,3104 Ridge Oak Hill,2024-06-11,2025-02-21,2024-09-03,84,15,27,21,382.4,37,67,False,False,False
+08-703-1382,Peach,Fruits & Vegetables,Backordered,29-975-3449,Wikizz,082 Clove Plaza,2025-02-21,2024-03-06,2024-06-21,-245,40,53,7,382.4,70,20,True,True,False
+74-430-8245,Peach,Fruits & Vegetables,Backordered,51-213-5660,Ainyx,7 Roxbury Circle,2024-02-26,2024-08-15,2024-03-06,9,73,90,77,382.4,75,19,False,False,False
+19-047-4239,Peach,Fruits & Vegetables,Backordered,11-146-9880,Quire,7 West Street,2024-05-21,2024-03-30,2024-04-30,-21,47,72,73,382.4,93,27,True,True,False
+04-293-6969,Peach,Fruits & Vegetables,Active,69-087-6645,Linktype,0 Oak Valley Lane,2024-06-15,2024-09-02,2024-08-20,66,37,38,24,382.4,93,32,False,False,False
+94-071-2261,Pear,Fruits & Vegetables,Discontinued,25-706-2146,Roodel,2004 Cody Plaza,2024-09-01,2024-03-02,2024-03-30,-155,79,37,98,430.2,33,20,True,True,False
+19-214-5762,Pear,Fruits & Vegetables,Backordered,88-108-3774,Gigashots,7 Bonner Terrace,2024-04-06,2024-04-24,2024-10-13,190,41,52,75,430.2,57,62,False,False,False
+44-552-3909,Pear,Fruits & Vegetables,Active,80-863-1186,Riffwire,6 Charing Cross Circle,2024-10-08,2024-02-26,2025-01-19,103,61,50,9,430.2,24,92,False,True,False
+75-152-8731,Pear,Fruits & Vegetables,Backordered,05-593-1927,Voonix,622 Anthes Lane,2024-04-11,2024-11-12,2024-08-08,119,82,65,69,425.42,30,78,False,False,False
+74-587-2065,Pear,Fruits & Vegetables,Active,33-141-1402,Gigaclub,84642 Clarendon Point,2024-10-27,2025-02-20,2024-03-02,-239,29,20,85,430.2,31,31,True,False,False
+37-248-6266,Pear,Fruits & Vegetables,Backordered,75-553-7424,Youspan,7051 Calypso Place,2024-12-24,2024-10-17,2024-05-24,-214,84,74,48,430.2,64,32,True,True,False
+20-283-0111,Pear,Fruits & Vegetables,Active,60-394-8955,Cogidoo,0 Ruskin Way,2024-12-31,2024-04-17,2025-01-06,6,58,55,5,425.42,62,89,False,True,False
+65-644-1394,Pear,Fruits & Vegetables,Active,23-280-1300,Lazz,582 Dahle Center,2024-07-29,2025-01-06,2025-02-10,196,26,95,36,430.2,92,14,False,False,False
+16-499-5059,Pear,Fruits & Vegetables,Discontinued,09-090-6360,Centizu,3 Hooker Way,2024-08-18,2024-11-19,2024-12-20,124,77,20,5,430.2,61,62,False,False,False
+08-196-2703,Peas,Fruits & Vegetables,Backordered,34-315-1199,Youbridge,56 Esker Park,2024-03-08,2024-11-29,2024-10-17,223,100,52,2,286.8,86,70,False,False,False
+38-296-6634,Peas,Fruits & Vegetables,Discontinued,41-083-3955,Skipfire,160 Kings Street,2024-10-22,2024-03-31,2024-12-10,49,49,46,8,286.8,82,21,False,True,False
+50-942-2409,Peas,Fruits & Vegetables,Backordered,69-472-4067,Meedoo,7182 Summit Court,2024-10-31,2024-04-23,2024-12-10,40,75,91,68,286.8,96,73,False,True,False
+11-032-9778,Peas,Fruits & Vegetables,Backordered,42-380-8881,Edgepulse,553 Mayfield Crossing,2024-12-13,2025-01-27,2024-08-19,-116,99,1,4,286.8,50,53,True,False,False
+38-924-3007,Peas,Fruits & Vegetables,Backordered,83-936-5065,Photolist,6 Anthes Court,2024-05-18,2025-01-05,2024-04-17,-31,12,28,11,286.8,46,88,True,False,False
+30-964-2694,Peas,Fruits & Vegetables,Active,42-976-2737,Edgeclub,39 Dovetail Terrace,2024-09-18,2024-05-12,2024-06-30,-80,48,72,55,286.8,51,41,True,True,False
+88-304-2855,Pineapple,Fruits & Vegetables,Active,59-570-2020,Brainverse,0 Delladonna Place,2024-04-03,2025-01-24,2025-02-12,315,20,51,33,334.6,80,41,False,False,False
+33-507-9886,Pineapple,Fruits & Vegetables,Active,11-445-3951,Quinu,0584 Lindbergh Alley,2024-04-04,2024-08-19,2024-06-27,84,68,25,16,334.6,25,83,False,False,False
+43-703-9939,Pineapple,Fruits & Vegetables,Active,69-928-4929,Bubblemix,4 Sundown Place,2024-05-08,2024-05-22,2025-02-17,285,55,91,35,334.6,81,19,False,False,False
+93-966-7754,Pineapple,Fruits & Vegetables,Active,78-787-7171,Quinu,4 4th Place,2024-08-11,2025-01-18,2024-09-27,47,65,35,3,334.6,25,13,False,False,False
+27-269-5260,Pineapple,Fruits & Vegetables,Active,54-724-8610,Rhyloo,1661 Springview Terrace,2024-11-17,2024-03-15,2024-10-22,-26,14,81,65,334.6,74,84,True,True,False
+93-015-0811,Pineapple,Fruits & Vegetables,Discontinued,07-055-5188,Gigashots,1 Pleasure Hill,2024-11-26,2024-08-05,2024-06-26,-153,18,7,58,334.6,88,96,True,True,False
+70-612-2531,Pineapple,Fruits & Vegetables,Discontinued,94-217-4781,Flipbug,4 Raven Drive,2024-03-17,2025-01-25,2024-10-30,227,48,48,39,329.82,51,50,False,False,False
+97-772-2336,Pineapple,Fruits & Vegetables,Discontinued,19-704-4404,Rooxo,9 Bartillon Trail,2024-08-13,2025-02-03,2024-07-14,-30,70,30,69,334.6,44,42,True,False,False
+38-732-7667,Pineapple,Fruits & Vegetables,Backordered,88-663-3393,Photojam,3645 Ridge Oak Drive,2024-08-23,2024-10-13,2024-09-28,36,18,52,22,334.6,42,32,False,False,False
+40-751-8635,Pineapple,Fruits & Vegetables,Discontinued,48-878-3021,Yamia,3 Ronald Regan Center,2024-08-30,2024-10-17,2024-03-05,-178,44,80,84,325.04,96,68,True,False,False
+57-437-1828,Plum,Fruits & Vegetables,Backordered,54-226-4308,Topicstorm,15068 Scoville Court,2024-07-03,2024-10-11,2024-10-05,94,37,30,74,382.4,62,25,False,False,False
+48-242-8445,Plum,Fruits & Vegetables,Discontinued,84-941-3034,Mybuzz,29 Vera Drive,2024-03-04,2024-06-15,2024-06-24,112,40,3,5,382.4,45,69,False,False,False
+11-073-0189,Plum,Fruits & Vegetables,Active,75-190-3627,Voomm,5104 Jana Court,2024-04-05,2024-09-21,2024-05-06,31,95,50,76,382.4,69,5,False,False,False
+63-936-0145,Plum,Fruits & Vegetables,Discontinued,69-415-3675,Thoughtbeat,95 Kingsford Terrace,2024-04-09,2024-06-08,2024-12-03,238,22,56,72,382.4,70,39,False,False,False
+45-194-4094,Plum,Fruits & Vegetables,Active,65-611-4749,Devcast,2 Scofield Street,2024-10-10,2024-06-14,2024-10-10,0,64,71,69,372.84,60,67,False,True,False
+43-910-2342,Plum,Fruits & Vegetables,Active,06-569-4690,Feedspan,46758 Hallows Center,2024-12-12,2024-06-08,2024-07-19,-146,26,69,90,382.4,47,35,True,True,False
+17-395-1121,Plum,Fruits & Vegetables,Backordered,67-252-3923,Lajo,8 Oriole Terrace,2024-11-18,2024-10-08,2024-12-03,15,85,16,74,368.06,58,36,False,True,False
+15-907-3681,Plum,Fruits & Vegetables,Discontinued,72-931-9828,Brainsphere,21633 Sycamore Center,2024-11-28,2025-01-27,2025-02-20,84,20,42,21,368.06,61,25,False,False,False
+02-575-1980,Plum,Fruits & Vegetables,Active,61-100-8296,Yambee,34832 Autumn Leaf Terrace,2024-02-28,2024-07-09,2024-11-24,270,11,58,32,382.4,99,94,False,False,False
+07-074-1196,Plum,Fruits & Vegetables,Backordered,69-112-6969,Skajo,27 New Castle Avenue,2024-04-14,2025-01-10,2024-10-10,179,11,56,62,372.84,40,5,False,False,False
+76-401-7083,Pomegranate,Fruits & Vegetables,Active,29-156-0691,Meeveo,31892 Pennsylvania Street,2024-09-03,2024-10-03,2024-07-31,-34,59,79,87,573.6,47,18,True,False,False
+73-874-7534,Pomegranate,Fruits & Vegetables,Backordered,12-566-2563,Twitterwire,901 Norway Maple Crossing,2024-11-05,2024-11-08,2024-12-18,43,88,24,44,573.6,72,88,False,False,False
+28-840-6096,Pomegranate,Fruits & Vegetables,Discontinued,15-444-8224,Flipopia,92655 Pond Park,2024-09-09,2025-02-14,2024-09-12,3,19,65,48,573.6,59,53,False,False,False
+42-175-1648,Pomegranate,Fruits & Vegetables,Backordered,67-272-8844,Browsetype,72778 Loftsgordon Center,2025-01-08,2025-01-25,2024-09-09,-121,81,87,15,573.6,94,10,True,False,False
+08-573-9997,Pomegranate,Fruits & Vegetables,Backordered,95-734-4024,Meevee,03 Little Fleur Pass,2025-02-10,2024-04-05,2024-12-02,-70,26,1,9,573.6,82,8,True,True,False
+90-492-0564,Pomegranate,Fruits & Vegetables,Discontinued,18-085-1667,Shuffledrive,54 Pawling Crossing,2024-11-18,2024-06-25,2024-07-20,-121,92,96,56,573.6,32,22,True,True,False
+52-123-8039,Pomegranate,Fruits & Vegetables,Backordered,24-087-5935,Browsebug,7 Schiller Court,2024-12-21,2024-09-03,2025-01-16,26,43,65,66,573.6,78,73,False,True,False
+46-496-2930,Pomegranate,Fruits & Vegetables,Backordered,29-295-9755,Eare,156 Golf Course Alley,2024-04-27,2024-10-26,2024-08-14,109,66,28,7,573.6,85,6,False,False,False
+98-556-5323,Pomegranate,Fruits & Vegetables,Active,21-490-8051,Dynabox,005 Tomscot Hill,2024-05-13,2024-08-12,2024-08-27,106,60,61,2,573.6,96,50,False,False,False
+75-672-4378,Pomegranate,Fruits & Vegetables,Backordered,20-103-9525,Eare,4 Esch Point,2024-07-15,2024-11-16,2024-06-05,-40,62,40,86,573.6,45,86,True,False,False
+47-221-2470,Pomegranate,Fruits & Vegetables,Active,30-780-7583,Teklist,60 Messerschmidt Pass,2024-07-25,2024-04-03,2024-10-10,77,17,45,44,573.6,37,16,False,True,False
+63-822-5278,Pomegranate,Fruits & Vegetables,Backordered,27-636-1606,Kamba,5900 Vahlen Avenue,2024-08-13,2024-12-13,2024-02-27,-168,14,66,1,573.6,86,15,True,False,False
+28-986-8001,Pomegranate,Fruits & Vegetables,Active,37-281-2537,Kwideo,4 Old Shore Avenue,2024-08-14,2024-06-15,2024-10-13,60,65,69,4,573.6,80,26,False,True,False
+71-015-9181,Pomegranate,Fruits & Vegetables,Active,56-196-9896,Tagopia,62238 Mallory Place,2024-08-30,2024-08-27,2024-10-26,57,22,35,55,573.6,41,27,False,True,False
+06-797-4963,Pomegranate,Fruits & Vegetables,Active,41-821-0197,Innojam,1008 Welch Street,2024-08-31,2024-08-15,2024-08-16,-15,52,8,37,573.6,38,81,True,True,False
+27-495-1912,Potato,Fruits & Vegetables,Active,34-667-8907,Thoughtbridge,12710 Gulseth Circle,2024-05-09,2024-02-29,2024-05-24,15,26,63,88,114.72,84,70,False,True,False
+38-390-2115,Potato,Fruits & Vegetables,Active,12-433-6490,Rhyzio,3 Del Mar Point,2025-01-19,2024-03-06,2024-03-01,-324,42,69,54,114.72,43,96,True,True,False
+11-338-4598,Potato,Fruits & Vegetables,Backordered,72-360-6358,Centimia,9067 Valley Edge Park,2024-10-16,2025-02-03,2025-02-23,130,72,58,69,114.72,96,23,False,False,False
+12-239-9399,Potato,Fruits & Vegetables,Active,53-584-1853,Tagtune,924 La Follette Alley,2024-12-14,2024-07-29,2024-10-27,-48,28,40,27,114.72,30,56,True,True,False
+02-275-6061,Potato,Fruits & Vegetables,Discontinued,21-829-0398,Edgewire,6891 Mandrake Park,2024-06-30,2024-03-26,2024-08-19,50,26,16,69,114.72,64,79,False,True,False
+82-977-7752,Spinach,Fruits & Vegetables,Active,57-473-8672,Shuffledrive,58 Corscot Terrace,2024-09-06,2024-12-28,2024-11-04,59,88,78,17,239.0,58,21,False,False,False
+25-349-7974,Spinach,Fruits & Vegetables,Discontinued,82-737-6019,Devshare,42 Bunker Hill Junction,2024-10-07,2024-05-28,2024-06-22,-107,72,70,99,239.0,82,32,True,True,False
+74-818-3306,Spinach,Fruits & Vegetables,Backordered,75-536-2986,Eabox,62 Thackeray Center,2024-08-10,2024-07-27,2024-05-09,-93,45,70,98,234.22,25,39,True,True,False
+77-312-6317,Spinach,Fruits & Vegetables,Discontinued,12-950-4397,Abatz,3616 Carey Pass,2024-02-26,2024-09-13,2024-10-01,218,41,29,76,229.44,59,4,False,False,False
+27-474-0056,Spinach,Fruits & Vegetables,Backordered,56-969-3705,Feedfish,538 Bayside Parkway,2024-03-20,2024-12-19,2024-06-19,91,23,6,40,239.0,95,24,False,False,False
+29-092-3453,Spinach,Fruits & Vegetables,Active,41-867-9911,Youbridge,676 Redwing Trail,2024-05-22,2024-05-07,2024-06-17,26,61,17,69,240.91,31,29,False,True,False
+15-144-9413,Strawberries,Fruits & Vegetables,Backordered,08-912-0895,Meevee,3 Buhler Place,2024-07-10,2024-06-30,2024-07-29,19,58,15,87,564.04,52,81,False,True,False
+22-621-2774,Strawberries,Fruits & Vegetables,Active,70-901-6191,Babblestorm,00 Drewry Court,2024-03-11,2024-06-30,2024-06-14,95,54,26,16,573.6,63,97,False,False,False
+03-043-9933,Strawberries,Fruits & Vegetables,Backordered,48-450-4126,Yombu,884 Fieldstone Plaza,2024-07-21,2025-02-09,2025-02-08,202,16,23,76,583.16,50,27,False,False,False
+87-675-1506,Strawberries,Fruits & Vegetables,Discontinued,21-697-8128,Skalith,60241 Portage Point,2024-08-26,2024-12-07,2024-05-21,-97,31,89,7,564.04,46,54,True,False,False
+80-039-1261,Strawberries,Fruits & Vegetables,Discontinued,37-994-7932,Skimia,1 Havey Park,2024-09-25,2024-11-28,2024-06-12,-105,26,97,12,573.6,94,58,True,False,False
+01-903-5373,Strawberries,Fruits & Vegetables,Discontinued,37-902-0286,Lazz,32525 Marquette Park,2024-09-30,2024-06-20,2024-06-21,-101,94,77,89,573.6,40,84,True,True,False
+13-962-6263,Sweet Potato,Fruits & Vegetables,Active,26-061-5253,Trupe,7015 Ramsey Lane,2024-12-01,2024-12-23,2024-11-18,-13,49,1,28,191.2,97,95,True,False,False
+17-504-3699,Sweet Potato,Fruits & Vegetables,Active,81-276-8218,Jaxworks,18 Daystar Parkway,2024-10-08,2024-06-15,2024-08-17,-52,80,60,71,191.2,98,13,True,True,False
+17-236-0566,Sweet Potato,Fruits & Vegetables,Backordered,32-402-9679,Einti,803 5th Alley,2024-10-12,2024-03-02,2024-08-04,-69,95,87,13,191.2,61,4,True,True,False
+68-973-8812,Sweet Potato,Fruits & Vegetables,Discontinued,31-955-7362,Yodo,55 Cherokee Circle,2024-07-27,2024-06-22,2024-05-24,-64,44,77,45,191.2,89,64,True,True,False
+13-980-8804,Sweet Potato,Fruits & Vegetables,Backordered,20-608-1290,Photospace,41 Nelson Center,2024-08-19,2024-10-01,2025-02-10,175,100,3,32,191.2,98,91,False,False,False
+94-658-4945,Sweet Potato,Fruits & Vegetables,Backordered,09-153-0763,Skibox,15 Veith Circle,2024-08-27,2025-02-12,2024-05-08,-111,65,10,81,191.2,71,61,True,False,False
+99-048-8310,Tomato,Fruits & Vegetables,Discontinued,70-453-8646,Demimbu,43 Lakewood Junction,2024-07-06,2024-04-22,2024-05-27,-40,32,49,73,239.0,80,36,True,True,False
+04-453-5485,Tomato,Fruits & Vegetables,Backordered,43-880-2879,Quatz,2 Sunbrook Lane,2024-04-08,2025-01-10,2024-04-02,-6,84,20,58,239.0,86,64,True,False,False
+92-362-3567,Tomato,Fruits & Vegetables,Discontinued,40-056-7748,Fivebridge,826 Melvin Pass,2024-10-10,2024-05-06,2024-12-25,76,11,10,60,239.0,93,53,False,True,False
+49-199-6836,Tomato,Fruits & Vegetables,Discontinued,81-999-7392,Thoughtbeat,77 Brown Circle,2024-12-15,2024-12-30,2024-08-24,-113,100,64,62,239.0,84,44,True,False,False
+57-903-6434,Tomato,Fruits & Vegetables,Active,30-460-3122,Shuffledrive,34 Linden Court,2024-03-13,2024-03-10,2024-03-23,10,44,67,15,239.0,82,51,False,True,False
+34-075-0371,Watermelon,Fruits & Vegetables,Active,32-771-2617,Latz,0039 Shelley Place,2024-09-11,2025-01-10,2024-12-03,83,75,10,68,286.8,90,42,False,False,False
+28-505-8317,Watermelon,Fruits & Vegetables,Backordered,61-755-4469,Digitube,848 Old Gate Parkway,2024-10-12,2024-07-23,2025-01-28,108,23,85,94,286.8,92,72,False,True,False
+44-637-5512,Watermelon,Fruits & Vegetables,Active,27-541-2645,Jaxspan,00064 Mosinee Circle,2025-01-22,2025-01-12,2024-05-26,-241,58,12,99,286.8,71,30,True,True,False
+11-766-8738,Watermelon,Fruits & Vegetables,Discontinued,96-393-1428,Jabbersphere,20 Nelson Way,2024-11-14,2024-11-30,2024-03-22,-237,27,64,43,286.8,70,58,True,False,False
+19-854-3663,Watermelon,Fruits & Vegetables,Backordered,72-509-7548,Dabjam,4 Dakota Avenue,2024-11-19,2024-05-05,2024-12-14,25,13,88,11,286.8,100,52,False,True,False
+22-329-7791,Watermelon,Fruits & Vegetables,Discontinued,72-013-2438,Eidel,50687 Porter Park,2024-03-16,2025-01-13,2024-09-19,187,53,41,30,286.8,24,77,False,False,False
+21-993-5632,Watermelon,Fruits & Vegetables,Active,26-860-4618,Innotype,16730 Luster Alley,2024-03-23,2024-04-14,2024-10-23,214,51,72,85,286.8,23,17,False,False,False
+10-137-9759,Watermelon,Fruits & Vegetables,Backordered,23-688-6256,Trupe,402 Kings Road,2024-03-31,2024-09-03,2024-03-10,-21,90,17,17,286.8,82,84,True,False,False
+87-997-0228,Watermelon,Fruits & Vegetables,Discontinued,55-156-6528,Topicblab,26240 Maple Wood Place,2024-09-15,2024-10-24,2024-12-27,103,71,4,37,286.8,81,25,False,False,False
+92-652-3737,Zucchini,Fruits & Vegetables,Backordered,42-361-6981,Quimm,66330 Northridge Street,2024-11-10,2024-07-30,2024-10-01,-40,89,56,74,239.0,27,51,True,True,False
+29-823-6004,Zucchini,Fruits & Vegetables,Discontinued,10-295-7996,Trudeo,3 Lawn Park,2024-06-11,2024-04-04,2024-03-10,-93,52,79,87,239.0,36,100,True,True,False
+63-897-8088,Zucchini,Fruits & Vegetables,Backordered,82-313-4469,Skibox,7944 Elgar Alley,2025-01-09,2024-06-07,2024-10-16,-85,63,56,33,239.0,35,16,True,True,False
+40-021-2400,Zucchini,Fruits & Vegetables,Active,62-648-2577,Katz,265 Columbus Way,2024-10-24,2024-11-16,2024-05-11,-166,29,18,86,239.0,53,69,True,False,False
+69-287-9113,Zucchini,Fruits & Vegetables,Active,20-952-0731,Jaxspan,11 Golden Leaf Alley,2024-10-27,2024-06-29,2024-12-16,50,59,91,24,239.0,54,87,False,True,False
+26-161-6692,Zucchini,Fruits & Vegetables,Discontinued,61-796-7912,Kare,70001 Vahlen Lane,2024-12-22,2024-09-07,2024-09-19,-94,61,90,26,239.0,79,84,True,True,False
+70-534-7796,Zucchini,Fruits & Vegetables,Backordered,62-044-8874,Babblestorm,76106 Anthes Junction,2025-02-19,2024-06-25,2025-01-17,-33,43,21,31,239.0,22,25,True,True,False
+15-846-7959,Zucchini,Fruits & Vegetables,Discontinued,47-026-0505,Vidoo,6251 Eliot Hill,2024-04-17,2024-12-01,2024-03-20,-28,98,14,11,239.0,48,38,True,False,False
+80-988-4653,Zucchini,Fruits & Vegetables,Discontinued,02-272-0535,Livetube,8 Russell Pass,2024-04-20,2024-09-14,2024-04-19,-1,43,66,85,239.0,66,65,True,False,False
+68-761-6907,Zucchini,Fruits & Vegetables,Discontinued,31-199-3683,Brainverse,9695 Alpine Trail,2024-07-28,2024-07-21,2025-02-02,189,26,18,62,239.0,57,86,False,True,False
+21-120-6238,All-Purpose Flour,Grains & Pulses,Discontinued,86-292-4587,Dabjam,050 Mcbride Avenue,2024-12-03,2024-05-26,2024-09-05,-89,55,33,14,167.3,34,62,True,True,False
+52-392-5312,All-Purpose Flour,Grains & Pulses,Active,78-092-4768,Pixonyx,336 Old Shore Lane,2024-11-06,2025-02-19,2024-07-24,-105,50,42,20,167.3,87,59,True,False,False
+14-489-8669,All-Purpose Flour,Grains & Pulses,Discontinued,28-436-5158,Wikibox,21629 Burrows Pass,2024-07-24,2024-11-05,2024-05-13,-72,54,69,68,167.3,77,56,True,False,False
+17-493-4579,Almond Flour,Grains & Pulses,Active,67-541-7091,Trudoo,4627 Amoth Circle,2024-10-04,2024-11-08,2024-05-28,-129,76,8,2,908.2,24,53,True,False,True
+74-234-0628,Almond Flour,Grains & Pulses,Active,49-559-7092,Shuffledrive,2 Veith Crossing,2024-05-08,2024-12-15,2024-05-13,5,12,56,92,908.2,56,6,False,False,True
+72-404-5581,Almond Flour,Grains & Pulses,Active,18-065-8014,Pixonyx,879 Amoth Terrace,2025-01-23,2024-08-07,2025-02-08,16,54,17,90,908.2,60,20,False,True,True
+41-131-3841,Almond Flour,Grains & Pulses,Backordered,55-269-1746,Camido,16 Fair Oaks Pass,2024-10-29,2025-01-23,2024-03-20,-223,77,19,31,908.2,27,25,True,False,True
+36-531-4087,Almond Flour,Grains & Pulses,Discontinued,83-172-5527,Skaboo,2 Columbus Drive,2024-03-24,2024-10-25,2024-03-14,-10,85,12,94,908.2,26,32,True,False,True
+28-003-8065,Almond Flour,Grains & Pulses,Discontinued,42-579-7177,Voonte,65 Merry Circle,2024-07-19,2025-02-16,2025-01-28,193,79,47,51,908.2,83,69,False,False,True
+62-509-0666,Almond Flour,Grains & Pulses,Backordered,16-419-1419,Brainverse,1468 Meadow Vale Court,2024-07-28,2024-05-15,2024-07-03,-25,13,88,7,908.2,24,21,True,True,True
+37-567-3218,Almond Flour,Grains & Pulses,Backordered,03-257-4437,Trilia,153 Caliangt Plaza,2024-07-30,2024-10-31,2024-07-20,-10,37,47,34,908.2,38,89,True,False,True
+77-377-1659,Almond Flour,Grains & Pulses,Active,64-674-3902,Thoughtblab,6 Acker Street,2024-08-25,2025-01-22,2024-06-19,-67,74,22,91,908.2,24,12,True,False,True
+77-224-2227,Almond Flour,Grains & Pulses,Backordered,89-226-5813,Eimbee,5426 Fordem Pass,2024-08-26,2024-09-30,2024-10-26,61,75,46,75,908.2,43,77,False,False,True
+95-640-0293,Arborio Rice,Grains & Pulses,Active,43-575-2151,Geba,31 Sullivan Hill,2024-05-02,2024-11-02,2025-02-07,281,34,32,22,430.2,42,27,False,False,False
+12-093-9863,Arborio Rice,Grains & Pulses,Active,21-416-3796,Feednation,6748 Mitchell Road,2024-11-23,2025-02-09,2024-06-26,-150,51,19,96,430.2,73,42,True,False,False
+41-316-8427,Arborio Rice,Grains & Pulses,Active,75-867-3635,Realcube,03416 Valley Edge Circle,2024-11-26,2024-09-06,2024-09-21,-66,95,93,16,430.2,60,19,True,True,False
+29-592-7315,Arborio Rice,Grains & Pulses,Active,61-867-3019,Dabtype,21625 Schlimgen Park,2024-03-15,2024-07-04,2024-09-22,191,56,4,74,430.2,61,73,False,False,False
+95-357-2870,Arborio Rice,Grains & Pulses,Discontinued,75-365-7696,Talane,87 Corben Street,2024-03-18,2024-05-13,2024-05-20,63,86,80,80,430.2,22,67,False,False,False
+39-232-5341,Arborio Rice,Grains & Pulses,Discontinued,23-319-2681,Feedmix,05433 Towne Terrace,2024-09-21,2024-10-24,2025-02-15,147,20,34,74,430.2,50,83,False,False,False
+47-663-5703,Basmati Rice,Grains & Pulses,Discontinued,52-062-2916,Kanoodle,6500 Raven Drive,2024-12-06,2024-06-14,2024-09-14,-83,15,49,40,430.2,68,74,True,True,False
+77-777-4536,Basmati Rice,Grains & Pulses,Backordered,64-396-5538,Skidoo,4784 Farmco Alley,2024-12-08,2024-09-12,2024-04-04,-248,26,67,46,420.64,54,46,True,True,False
+10-255-8579,Basmati Rice,Grains & Pulses,Active,29-112-1577,Trilia,1959 Marcy Center,2024-07-12,2024-07-24,2025-01-28,200,56,53,77,430.2,69,69,False,False,False
+36-372-2295,Basmati Rice,Grains & Pulses,Backordered,85-823-7428,Skimia,98 Bartillon Trail,2024-04-26,2024-10-22,2024-04-14,-12,55,13,71,425.42,37,4,True,False,False
+39-358-3340,Basmati Rice,Grains & Pulses,Discontinued,86-841-4440,Yamia,308 Doe Crossing Pass,2024-08-27,2024-03-25,2024-03-14,-166,71,60,62,430.2,60,63,True,True,False
+83-727-0814,Basmati Rice,Grains & Pulses,Active,79-656-1990,Yodo,28 Boyd Pass,2024-08-30,2024-06-08,2024-06-05,-86,11,87,64,430.2,29,6,True,True,False
+06-955-3428,Black Rice,Grains & Pulses,Backordered,54-031-2945,Vinder,3296 Walton Court,2024-08-03,2024-06-10,2024-09-22,50,30,38,83,573.6,31,34,False,True,False
+30-429-2162,Black Rice,Grains & Pulses,Discontinued,05-100-7102,Npath,6382 Anniversary Pass,2024-10-03,2024-12-06,2025-01-15,104,34,96,76,587.94,90,34,False,False,False
+65-854-9364,Black Rice,Grains & Pulses,Backordered,64-800-4141,BlogXS,752 Mccormick Way,2024-11-04,2024-12-19,2024-04-22,-196,30,34,96,602.28,61,13,True,False,False
+80-020-8041,Black Rice,Grains & Pulses,Active,66-684-1941,Wordware,662 Vernon Point,2024-06-06,2024-12-03,2024-07-08,32,11,58,26,592.72,49,34,False,False,False
+70-587-1204,Black Rice,Grains & Pulses,Discontinued,41-399-9203,Reallinks,2446 Anhalt Way,2024-07-08,2024-07-15,2024-06-23,-15,68,68,97,573.6,37,31,True,False,False
+90-737-0044,Black Rice,Grains & Pulses,Backordered,39-339-3869,Bubblemix,92321 Nelson Trail,2024-12-10,2025-01-17,2024-05-17,-207,79,98,97,573.6,26,21,True,False,False
+45-050-4720,Black Rice,Grains & Pulses,Active,98-791-5014,Voonder,7 Ridge Oak Pass,2025-01-04,2024-07-05,2024-03-13,-297,18,78,43,573.6,85,97,True,True,False
+60-911-3745,Black Rice,Grains & Pulses,Backordered,87-570-0273,Blognation,75054 Ramsey Parkway,2025-01-05,2024-08-31,2025-01-18,13,98,41,98,607.06,70,75,False,True,False
+57-779-4955,Black Rice,Grains & Pulses,Backordered,84-869-9980,Zazio,38436 Anthes Way,2024-11-29,2024-12-01,2025-01-20,52,92,48,22,597.5,38,61,False,False,False
+36-636-4873,Black Rice,Grains & Pulses,Active,11-098-3982,Wikivu,451 Grim Hill,2024-03-25,2025-01-17,2024-05-30,66,86,100,74,583.16,80,94,False,False,False
+10-249-7928,Black Rice,Grains & Pulses,Backordered,69-861-0313,Voomm,57598 Russell Center,2024-08-18,2024-04-03,2024-11-03,77,85,4,75,621.4,95,70,False,True,False
+90-128-7973,Black Rice,Grains & Pulses,Backordered,91-417-6283,Shuffletag,46989 Crescent Oaks Junction,2024-09-19,2024-10-31,2024-03-13,-190,49,3,7,597.5,75,46,True,False,False
+45-250-4679,Bread Flour,Grains & Pulses,Backordered,80-328-4990,Dazzlesphere,49148 Meadow Ridge Way,2024-05-02,2024-11-23,2024-07-05,64,54,78,81,143.4,41,63,False,False,False
+51-069-0489,Bread Flour,Grains & Pulses,Discontinued,19-978-0708,Oloo,3 Anthes Place,2024-10-04,2024-03-30,2024-05-30,-127,96,83,50,143.4,81,89,True,True,False
+20-022-3173,Bread Flour,Grains & Pulses,Discontinued,54-188-1006,Mydeo,81878 Nobel Point,2024-10-08,2024-11-10,2025-02-22,137,21,63,65,143.4,38,73,False,False,False
+04-542-3863,Bread Flour,Grains & Pulses,Backordered,55-952-9832,Eidel,403 Loomis Way,2024-10-09,2024-12-11,2024-12-22,74,34,46,45,143.4,49,25,False,False,False
+15-169-8058,Bread Flour,Grains & Pulses,Active,14-009-8505,Feedfire,26160 Independence Alley,2024-06-12,2024-09-23,2024-04-18,-55,87,97,28,143.4,58,21,True,False,False
+93-342-8794,Bread Flour,Grains & Pulses,Backordered,93-688-1260,Realblab,39102 Division Trail,2025-01-08,2024-12-07,2024-11-22,-47,84,91,86,143.4,83,95,True,True,False
+56-191-6497,Bread Flour,Grains & Pulses,Discontinued,65-395-5947,Bubblebox,844 Schurz Point,2025-01-14,2024-10-04,2025-01-07,-7,97,41,68,143.4,35,16,True,True,False
+69-743-0161,Bread Flour,Grains & Pulses,Discontinued,29-774-6779,Twitterwire,583 Loftsgordon Road,2024-10-22,2024-08-14,2024-11-21,30,99,54,71,143.4,80,10,False,True,False
+58-946-5152,Bread Flour,Grains & Pulses,Backordered,42-201-4328,Avaveo,06 Lake View Trail,2024-10-26,2024-11-05,2024-07-10,-108,11,77,7,143.4,77,46,True,False,False
+67-710-5120,Bread Flour,Grains & Pulses,Active,00-131-9278,Skynoodle,978 Shasta Lane,2024-10-29,2024-12-29,2024-02-25,-247,84,92,18,143.4,92,69,True,False,False
+55-936-2406,Bread Flour,Grains & Pulses,Active,29-689-5014,Mynte,52691 8th Drive,2024-11-16,2024-03-09,2024-04-05,-225,27,93,88,143.4,66,13,True,True,False
+35-353-4068,Bread Flour,Grains & Pulses,Discontinued,44-199-6832,Jetpulse,8583 Northwestern Terrace,2024-12-26,2024-12-18,2024-07-05,-174,64,11,97,143.4,33,83,True,True,False
+55-803-3964,Bread Flour,Grains & Pulses,Backordered,75-906-1086,Demizz,149 Valley Edge Point,2025-02-16,2024-08-26,2024-10-30,-109,25,60,36,143.4,31,41,True,True,False
+10-034-7654,Bread Flour,Grains & Pulses,Backordered,27-292-4656,Zava,21 Esker Way,2024-04-18,2024-10-25,2024-05-28,40,70,96,92,143.4,27,58,False,False,False
+84-624-0201,Bread Flour,Grains & Pulses,Backordered,25-769-3792,Skaboo,9 Eastlawn Crossing,2024-07-17,2024-11-09,2025-01-20,187,71,77,30,143.4,34,57,False,False,False
+99-137-1730,Bread Flour,Grains & Pulses,Active,65-797-3468,Skyndu,4105 Fair Oaks Parkway,2024-07-22,2024-02-28,2024-10-18,88,62,79,23,143.4,32,80,False,True,False
+05-334-2923,Bread Flour,Grains & Pulses,Discontinued,41-772-6271,Browsezoom,8 Surrey Pass,2024-08-18,2024-11-22,2024-05-16,-94,14,74,71,143.4,37,22,True,False,False
+89-328-9019,Bread Flour,Grains & Pulses,Active,63-057-0462,Jazzy,33774 Carberry Circle,2024-08-20,2024-04-20,2024-12-08,110,63,43,8,143.4,55,72,False,True,False
+57-394-1587,Bread Flour,Grains & Pulses,Discontinued,59-595-7531,Roomm,561 Blue Bill Park Road,2024-08-25,2025-02-17,2024-10-30,66,57,63,41,143.4,53,94,False,False,False
+94-598-3383,Brown Rice,Grains & Pulses,Discontinued,39-488-0039,Viva,7403 Fuller Hill,2024-07-05,2024-10-08,2024-09-01,58,79,38,67,239.0,43,93,False,False,False
+89-335-0155,Brown Rice,Grains & Pulses,Active,83-780-4531,Fivebridge,9 Kipling Road,2024-09-05,2024-09-11,2025-01-16,133,46,81,47,239.0,48,48,False,False,False
+84-151-2114,Brown Rice,Grains & Pulses,Active,79-704-1471,Avamm,12 Rigney Street,2024-12-06,2024-03-06,2024-08-11,-117,39,57,54,239.0,77,32,True,True,False
+56-875-3717,Brown Rice,Grains & Pulses,Active,39-257-6162,Youtags,32 Cottonwood Pass,2024-10-09,2024-08-01,2024-05-03,-159,89,54,15,239.0,64,63,True,True,False
+30-591-7275,Brown Rice,Grains & Pulses,Backordered,12-431-9207,Oyondu,7020 Porter Trail,2024-10-21,2025-02-19,2025-01-18,89,17,88,41,239.0,45,29,False,False,False
+69-171-1305,Brown Rice,Grains & Pulses,Active,33-733-7313,Livetube,9951 Petterle Alley,2024-10-26,2024-06-18,2024-10-11,-15,31,29,57,239.0,25,22,True,True,False
+67-725-6830,Brown Rice,Grains & Pulses,Backordered,05-727-0033,Quinu,9 Victoria Point,2024-11-23,2024-08-11,2024-06-18,-158,51,47,6,239.0,53,4,True,True,False
+69-578-7930,Brown Rice,Grains & Pulses,Discontinued,37-728-5274,Flipbug,83291 Hansons Crossing,2024-07-14,2024-03-18,2024-06-05,-39,44,67,31,239.0,44,72,True,True,False
+73-117-6105,Brown Rice,Grains & Pulses,Discontinued,74-729-7466,Skipfire,955 4th Road,2024-08-23,2024-09-17,2025-01-23,153,44,48,77,239.0,67,79,False,False,False
+54-822-9009,Cauliflower,Grains & Pulses,Backordered,23-197-9965,Shufflester,64389 Arkansas Alley,2024-10-25,2024-06-08,2025-01-03,70,40,38,32,305.92,21,45,False,True,False
+10-626-8536,Coconut Sugar,Grains & Pulses,Active,23-274-3305,Lazz,38583 2nd Pass,2024-05-01,2025-01-29,2024-03-30,-32,17,85,74,478.0,76,89,True,False,False
+02-895-7781,Coconut Sugar,Grains & Pulses,Discontinued,23-109-2205,Tagchat,2582 Autumn Leaf Park,2025-02-19,2024-09-26,2025-01-24,-26,51,55,76,478.0,21,13,True,True,False
+04-277-5245,Coconut Sugar,Grains & Pulses,Backordered,90-175-7764,Bubblebox,911 Ridgeway Way,2024-03-19,2024-07-28,2024-06-18,91,20,51,21,478.0,71,26,False,False,False
+07-617-6934,Coconut Sugar,Grains & Pulses,Active,48-700-8059,Feedfire,9262 Sullivan Crossing,2024-03-31,2024-12-21,2024-11-16,230,91,39,48,478.0,48,18,False,False,False
+21-633-8696,Coconut Sugar,Grains & Pulses,Discontinued,89-468-2696,Topiclounge,08492 Gateway Terrace,2024-04-18,2024-04-06,2024-05-26,38,49,59,73,478.0,93,45,False,True,False
+30-806-3823,Jasmine Rice,Grains & Pulses,Active,36-451-3173,Topicware,07 Pankratz Point,2024-03-02,2024-07-04,2024-03-06,4,53,26,3,454.1,100,94,False,False,False
+53-008-2419,Jasmine Rice,Grains & Pulses,Discontinued,86-841-6074,Skyba,63 Debra Park,2024-04-03,2024-04-10,2024-05-27,54,62,36,96,454.1,31,25,False,False,False
+46-622-3434,Jasmine Rice,Grains & Pulses,Discontinued,85-473-1534,Topdrive,2 Miller Lane,2024-10-04,2024-12-08,2024-07-23,-73,17,19,74,454.1,58,27,True,False,False
+07-846-4804,Jasmine Rice,Grains & Pulses,Discontinued,30-605-2164,Tagcat,2 Fair Oaks Pass,2024-10-08,2024-07-02,2024-09-25,-13,20,25,73,454.1,78,1,True,True,False
+96-961-2193,Jasmine Rice,Grains & Pulses,Active,71-467-4910,Babbleset,63578 Butternut Hill,2024-10-10,2024-08-16,2024-11-10,31,46,39,11,454.1,36,54,False,True,False
+67-270-7464,Jasmine Rice,Grains & Pulses,Discontinued,83-960-5274,Yadel,7242 Claremont Avenue,2025-02-01,2024-08-24,2024-12-07,-56,91,73,77,454.1,51,49,True,True,False
+68-732-5919,Jasmine Rice,Grains & Pulses,Backordered,07-500-2023,Eimbee,56 Bonner Point,2025-02-07,2024-10-29,2024-05-17,-266,26,83,24,454.1,75,12,True,True,False
+54-708-7327,Jasmine Rice,Grains & Pulses,Active,46-316-6919,Linktype,8182 Hazelcrest Place,2025-01-09,2024-03-28,2024-04-15,-269,50,14,99,454.1,52,75,True,True,False
+29-135-0791,Jasmine Rice,Grains & Pulses,Backordered,05-050-4384,Babblestorm,97 Utah Lane,2024-10-18,2024-12-21,2025-01-11,85,56,48,82,454.1,71,65,False,False,False
+06-690-2335,Jasmine Rice,Grains & Pulses,Discontinued,66-317-4895,Jabbertype,5 Linden Terrace,2025-02-22,2024-06-16,2024-05-07,-291,24,15,6,454.1,35,4,True,True,False
+86-257-4613,Jasmine Rice,Grains & Pulses,Discontinued,70-402-4816,Kwilith,5 Prentice Pass,2024-03-15,2024-08-23,2024-08-05,143,44,26,60,454.1,63,59,False,False,False
+79-350-5841,Jasmine Rice,Grains & Pulses,Discontinued,81-676-3345,Gabvine,75 Cascade Avenue,2024-03-15,2024-09-05,2024-04-17,33,33,44,89,454.1,93,19,False,False,False
+44-128-2185,Jasmine Rice,Grains & Pulses,Backordered,79-091-7381,Katz,012 Mockingbird Court,2024-08-14,2024-07-10,2024-12-30,138,98,20,81,454.1,51,23,False,True,False
+84-269-9130,Long Grain Rice,Grains & Pulses,Discontinued,88-615-2915,Flashspan,49263 Graceland Pass,2024-06-05,2024-09-27,2024-08-02,58,11,10,80,143.4,48,65,False,False,False
+90-230-9767,Long Grain Rice,Grains & Pulses,Discontinued,70-515-9048,Voonyx,00397 Bay Terrace,2024-04-06,2024-05-01,2024-11-17,225,67,88,32,143.4,66,42,False,False,False
+22-083-3347,Long Grain Rice,Grains & Pulses,Discontinued,01-431-7544,Yodoo,38 Superior Road,2024-07-07,2024-04-29,2024-04-30,-68,69,82,58,143.4,34,22,True,True,False
+71-594-6552,Long Grain Rice,Grains & Pulses,Active,63-492-7603,Brightbean,3 Westerfield Crossing,2024-12-08,2025-02-19,2024-04-17,-235,12,59,62,143.4,95,99,True,False,False
+65-145-9672,Long Grain Rice,Grains & Pulses,Active,65-068-1200,Gigashots,8 Dovetail Junction,2024-08-11,2024-03-16,2024-05-26,-77,71,10,49,143.4,66,43,True,True,False
+51-469-4611,Long Grain Rice,Grains & Pulses,Discontinued,62-029-0827,Fivebridge,04776 Saint Paul Park,2024-12-18,2024-05-24,2025-01-07,20,62,81,91,152.96,100,42,False,True,False
+95-354-8583,Long Grain Rice,Grains & Pulses,Active,02-057-9401,Meevee,848 Mariners Cove Junction,2025-02-19,2025-02-11,2024-10-20,-122,98,40,93,143.4,30,53,True,True,False
+35-328-8392,Long Grain Rice,Grains & Pulses,Backordered,52-340-4509,Ainyx,09 Londonderry Hill,2024-04-29,2024-03-18,2024-04-21,-8,39,2,71,138.62,20,70,True,True,False
+42-887-6557,Long Grain Rice,Grains & Pulses,Active,49-092-2735,Geba,61224 Northridge Avenue,2024-09-23,2024-07-10,2024-03-30,-177,26,82,19,143.4,76,88,True,True,False
+47-749-3277,Powdered Sugar,Grains & Pulses,Backordered,96-551-3929,Devbug,502 Sachs Circle,2024-03-06,2024-02-29,2024-09-13,191,46,20,30,239.0,54,24,False,True,False
+23-070-2433,Powdered Sugar,Grains & Pulses,Discontinued,82-235-9317,Meeveo,836 Brown Alley,2024-08-08,2024-04-11,2024-12-28,142,68,7,37,239.0,69,1,False,True,False
+28-197-9246,Powdered Sugar,Grains & Pulses,Active,31-281-2352,Riffwire,8499 Hanover Terrace,2024-03-10,2024-07-11,2024-05-23,74,47,30,16,239.0,22,81,False,False,False
+53-146-9979,Powdered Sugar,Grains & Pulses,Active,44-388-2451,Skidoo,42 Mandrake Alley,2025-02-05,2024-10-11,2024-08-08,-181,21,15,27,239.0,37,41,True,True,False
+20-387-7746,Powdered Sugar,Grains & Pulses,Active,08-218-9429,Aivee,9050 Dorton Pass,2024-10-14,2024-06-05,2024-10-27,13,64,10,100,239.0,97,52,False,True,False
+83-556-0996,Powdered Sugar,Grains & Pulses,Active,81-234-0741,Jabberstorm,53 Forest Run Plaza,2024-12-27,2025-02-20,2024-10-30,-58,88,34,94,229.44,95,63,True,False,False
+87-423-8486,Powdered Sugar,Grains & Pulses,Discontinued,12-947-4739,Mybuzz,5 Homewood Street,2024-08-17,2024-03-21,2024-03-09,-161,63,4,46,239.0,40,69,True,True,False
+09-335-7793,Powdered Sugar,Grains & Pulses,Active,96-918-7047,Topicshots,5649 Vidon Plaza,2024-09-18,2024-09-07,2024-06-01,-109,66,19,20,229.44,30,49,True,True,False
+90-865-9150,Powdered Sugar,Grains & Pulses,Discontinued,58-053-4926,Kazu,00029 Fisk Point,2024-09-22,2024-05-12,2024-07-09,-75,28,24,97,239.0,82,5,True,True,False
+01-703-8441,Raw Sugar,Grains & Pulses,Backordered,91-216-7668,Cogilith,4029 Lotheville Pass,2024-04-23,2025-01-01,2024-06-21,59,100,10,89,143.4,76,38,False,False,False
+40-795-0753,Raw Sugar,Grains & Pulses,Backordered,47-183-4911,Mydo,66879 Susan Place,2024-05-28,2025-02-22,2024-05-30,2,31,43,80,143.4,46,78,False,False,False
+02-170-5225,Raw Sugar,Grains & Pulses,Discontinued,90-940-9550,Eabox,36 Bobwhite Parkway,2024-05-28,2024-09-18,2025-02-23,271,90,75,43,143.4,80,57,False,False,False
+92-551-8504,Raw Sugar,Grains & Pulses,Backordered,22-836-5101,Livepath,461 Bluejay Circle,2024-06-29,2025-02-22,2024-12-24,178,19,81,33,143.4,39,85,False,False,False
+44-782-1395,Raw Sugar,Grains & Pulses,Active,54-132-9762,Flipopia,365 Vera Terrace,2024-09-29,2024-06-26,2024-11-17,49,72,72,68,143.4,39,78,False,True,False
+39-810-2042,Rice Flour,Grains & Pulses,Active,65-620-9866,Quatz,47817 Oneill Park,2024-06-02,2025-01-25,2024-09-05,95,24,2,49,191.2,98,82,False,False,False
+02-655-3240,Rice Flour,Grains & Pulses,Discontinued,95-200-1972,Jabberstorm,6738 Tennyson Road,2024-10-25,2024-05-21,2024-06-20,-127,99,44,52,191.2,36,2,True,True,False
+62-816-8794,Rice Flour,Grains & Pulses,Backordered,56-110-5754,Photobug,04 Blaine Lane,2024-11-16,2024-06-17,2025-02-06,82,15,76,81,191.2,90,26,False,True,False
+22-895-6595,Rice Flour,Grains & Pulses,Active,18-445-5057,Topicblab,34642 Carpenter Place,2024-02-29,2024-06-04,2024-11-21,266,31,32,69,191.2,38,23,False,False,False
+53-710-7630,Rice Flour,Grains & Pulses,Backordered,46-171-9624,Livetube,996 Thierer Center,2024-06-25,2024-07-09,2025-01-14,203,25,95,71,191.2,24,76,False,False,False
+11-733-1756,Rice Flour,Grains & Pulses,Backordered,27-970-8649,Mynte,127 Eliot Road,2024-08-28,2024-11-27,2025-02-24,180,52,81,53,191.2,95,88,False,False,False
+99-033-5661,Rice Flour,Grains & Pulses,Active,32-458-6452,Zava,289 Longview Point,2024-09-19,2025-01-27,2024-09-25,6,42,3,21,191.2,35,22,False,False,False
+46-520-1819,Short Grain Rice,Grains & Pulses,Backordered,10-762-7936,Katz,805 Nancy Crossing,2024-07-04,2024-10-04,2024-05-15,-50,41,36,78,430.2,38,75,True,False,False
+29-377-7040,Short Grain Rice,Grains & Pulses,Active,59-979-6740,Brightdog,9431 Clarendon Pass,2024-04-11,2024-05-29,2024-07-29,109,22,77,15,286.8,68,46,False,False,False
+43-893-5408,Short Grain Rice,Grains & Pulses,Discontinued,25-414-2945,Snaptags,6 Orin Place,2025-01-21,2024-03-20,2024-08-24,-150,60,90,85,286.8,47,9,True,True,False
+01-839-6534,Short Grain Rice,Grains & Pulses,Active,51-519-4588,Tanoodle,8 Hazelcrest Street,2024-10-25,2025-02-04,2024-09-02,-53,56,28,76,286.8,93,69,True,False,False
+02-484-0206,Short Grain Rice,Grains & Pulses,Active,62-011-9357,Quatz,60 Main Pass,2024-11-25,2024-08-20,2024-08-02,-115,64,97,91,286.8,48,100,True,True,False
+92-791-0606,Short Grain Rice,Grains & Pulses,Discontinued,56-050-1773,Photobean,739 Grayhawk Trail,2024-03-26,2024-04-28,2024-09-06,164,18,62,2,286.8,61,78,False,False,False
+19-967-0632,Short Grain Rice,Grains & Pulses,Discontinued,90-445-1753,Yombu,6990 Kings Place,2024-08-14,2025-02-04,2024-11-06,84,53,86,54,286.8,44,3,False,False,False
+62-777-6010,Sushi Rice,Grains & Pulses,Backordered,40-914-7156,Katz,5743 Superior Place,2024-07-03,2024-03-06,2024-11-05,125,77,20,37,406.3,42,19,False,True,False
+93-571-7294,Sushi Rice,Grains & Pulses,Backordered,77-842-0920,Quire,76 Fisk Park,2024-09-06,2024-11-03,2024-05-22,-107,78,94,7,415.86,69,40,True,False,False
+09-101-1740,Sushi Rice,Grains & Pulses,Discontinued,63-836-1262,Talane,96629 Nova Plaza,2024-07-07,2024-12-20,2024-08-31,55,36,81,54,454.1,73,60,False,False,False
+87-013-6488,Sushi Rice,Grains & Pulses,Active,77-471-0792,Tekfly,07855 Goodland Lane,2024-08-08,2024-10-26,2024-04-14,-116,22,10,53,406.3,64,7,True,False,False
+54-109-8062,Sushi Rice,Grains & Pulses,Backordered,04-726-3363,Linklinks,67 Little Fleur Road,2024-07-11,2025-01-19,2025-02-16,220,75,69,100,430.2,43,18,False,False,False
+74-711-7160,Sushi Rice,Grains & Pulses,Backordered,40-662-8853,Meembee,44296 Kropf Avenue,2025-01-22,2024-12-28,2024-06-01,-235,84,69,77,430.2,39,69,True,True,False
+78-956-4737,Sushi Rice,Grains & Pulses,Discontinued,76-712-0418,Photobug,9 Burrows Junction,2025-01-29,2024-05-19,2024-04-18,-286,47,1,60,401.52,32,87,True,True,False
+42-495-7698,Sushi Rice,Grains & Pulses,Backordered,93-625-4768,Latz,91 Gateway Pass,2025-02-13,2024-10-08,2024-07-22,-206,10,11,29,411.08,29,72,True,True,False
+29-205-1132,Sushi Rice,Grains & Pulses,Discontinued,38-037-1699,Jaxnation,48 Del Sol Trail,2024-08-16,2024-06-29,2024-09-19,34,22,72,70,430.2,32,19,False,True,False
+14-305-9690,Sushi Rice,Grains & Pulses,Active,13-457-9946,Dabshots,43107 Schlimgen Circle,2024-08-30,2024-06-29,2024-03-10,-173,19,17,14,411.08,58,23,True,True,False
+21-809-7115,White Rice,Grains & Pulses,Discontinued,57-774-4116,Tagcat,3053 Sachs Center,2024-05-05,2024-07-22,2025-02-24,295,80,86,50,172.08,46,69,False,False,False
+34-547-0827,White Rice,Grains & Pulses,Backordered,30-853-8580,Wikibox,18 Comanche Junction,2024-04-07,2025-01-17,2024-07-05,89,54,53,33,172.08,94,82,False,False,False
+29-896-7926,White Rice,Grains & Pulses,Backordered,86-400-4155,Centidel,80930 Briar Crest Point,2025-01-06,2024-06-01,2024-05-06,-245,20,20,56,172.08,62,69,True,True,False
+86-273-9377,White Rice,Grains & Pulses,Discontinued,38-330-5543,Eimbee,1 Hollow Ridge Park,2024-12-26,2024-12-04,2024-11-29,-27,18,86,20,172.08,64,34,True,True,False
+38-417-4656,White Sugar,Grains & Pulses,Backordered,57-202-5756,Dazzlesphere,1309 Elka Junction,2024-10-05,2024-04-13,2024-12-23,79,24,69,2,191.2,20,20,False,True,False
+40-003-7322,White Sugar,Grains & Pulses,Discontinued,41-644-3129,Wordtune,2693 6th Court,2024-05-07,2025-02-16,2024-10-11,157,13,32,79,191.2,38,61,False,False,False
+08-396-2704,White Sugar,Grains & Pulses,Discontinued,94-186-9620,Cogibox,160 Crowley Center,2024-03-10,2024-04-01,2024-05-10,61,42,12,28,191.2,80,8,False,False,False
+42-220-9305,White Sugar,Grains & Pulses,Backordered,56-092-7992,Zooxo,61932 Cascade Crossing,2024-10-19,2024-12-11,2024-10-14,-5,91,98,6,191.2,100,20,True,False,False
+99-894-4351,White Sugar,Grains & Pulses,Backordered,45-602-6533,Devpoint,185 Saint Paul Road,2024-10-27,2025-02-24,2024-12-25,59,29,54,54,191.2,58,63,False,False,False
+09-618-2842,White Sugar,Grains & Pulses,Discontinued,68-415-1025,Yambee,642 Arizona Point,2024-12-29,2024-03-21,2024-08-06,-145,38,82,17,191.2,52,47,True,True,False
+77-937-1108,White Sugar,Grains & Pulses,Active,41-007-0132,Twimm,01 Hansons Crossing,2024-12-31,2024-04-23,2024-04-12,-263,39,83,21,191.2,73,88,True,True,False
+22-141-9798,White Sugar,Grains & Pulses,Backordered,59-849-9942,Photobean,6 Nobel Junction,2024-05-18,2024-09-20,2024-04-30,-18,47,7,63,191.2,29,20,True,False,False
+76-854-0095,White Sugar,Grains & Pulses,Backordered,38-883-3382,Mydeo,7834 Cordelia Alley,2024-05-31,2025-02-08,2024-12-28,211,65,61,82,191.2,29,11,False,False,False
+22-319-1377,White Sugar,Grains & Pulses,Active,82-266-1796,Skyba,083 Gulseth Pass,2024-07-23,2024-03-03,2024-06-21,-32,14,16,93,191.2,39,30,True,True,False
+40-683-0283,White Sugar,Grains & Pulses,Active,27-060-9944,Topicshots,322 Birchwood Center,2024-08-17,2024-05-04,2024-05-23,-86,27,64,78,191.2,57,4,True,True,False
+86-978-6666,Whole Wheat Flour,Grains & Pulses,Backordered,43-979-2253,Dabjam,21343 Brentwood Circle,2024-10-01,2024-07-26,2024-09-15,-16,38,43,28,258.12,34,54,True,True,False
+31-746-4951,Whole Wheat Flour,Grains & Pulses,Active,70-212-0990,Gigaclub,759 Waywood Court,2024-04-03,2024-05-20,2024-09-06,156,67,60,21,262.9,30,6,False,False,False
+87-104-0187,Whole Wheat Flour,Grains & Pulses,Backordered,41-881-1166,Rhyloo,0 Moose Lane,2024-04-06,2024-05-28,2025-02-05,305,86,100,78,262.9,52,91,False,False,False
+57-101-0060,Whole Wheat Flour,Grains & Pulses,Backordered,40-070-5881,Topicstorm,78919 East Crossing,2025-02-13,2025-01-01,2024-09-11,-155,59,73,86,262.9,32,56,True,True,False
+44-634-8292,Whole Wheat Flour,Grains & Pulses,Active,48-557-5036,Quatz,46 Orin Drive,2025-02-23,2024-03-09,2025-01-02,-52,60,69,64,262.9,51,6,True,True,False
+45-992-5653,Whole Wheat Flour,Grains & Pulses,Backordered,22-050-5775,Jaxworks,5 Fisk Point,2024-03-25,2024-07-07,2024-10-19,208,82,67,67,262.9,26,1,False,False,False
+89-922-4773,Whole Wheat Flour,Grains & Pulses,Active,99-455-0707,Mudo,11 Thackeray Hill,2024-06-22,2024-07-02,2024-12-27,188,39,53,64,262.9,92,8,False,False,False
+42-674-3917,Whole Wheat Flour,Grains & Pulses,Backordered,26-080-4944,Pixonyx,78 Forest Dale Road,2024-09-15,2024-04-20,2024-06-06,-101,41,76,47,253.34,50,50,True,True,False
+04-758-0410,Wild Rice,Grains & Pulses,Discontinued,56-231-2524,Wordpedia,5 Toban Circle,2024-08-03,2024-08-16,2024-05-02,-93,26,21,47,956.0,40,59,True,False,True
+06-655-5498,Wild Rice,Grains & Pulses,Backordered,89-574-3430,Kayveo,8569 Bashford Court,2024-08-03,2024-07-09,2024-09-28,56,72,82,52,932.1,51,95,False,True,True
+06-340-6856,Wild Rice,Grains & Pulses,Active,11-005-7835,Podcat,84 Rusk Terrace,2024-05-06,2024-11-25,2024-02-29,-67,41,56,12,932.1,93,88,True,False,True
+50-329-3360,Wild Rice,Grains & Pulses,Active,85-594-2570,Topdrive,72 Crownhardt Circle,2024-11-07,2025-02-16,2024-08-25,-74,19,77,66,956.0,62,100,True,False,True
+82-231-4245,Wild Rice,Grains & Pulses,Discontinued,96-177-4040,Kayveo,77 Monument Court,2024-10-18,2024-08-28,2025-01-16,90,32,91,80,956.0,69,80,False,True,True
+80-441-7249,Wild Rice,Grains & Pulses,Active,35-979-6839,Yoveo,652 High Crossing Lane,2024-11-25,2024-04-14,2024-08-10,-107,98,30,39,956.0,31,26,True,True,True
+89-181-4523,Wild Rice,Grains & Pulses,Discontinued,54-749-3622,Devbug,022 Prairie Rose Drive,2024-07-23,2024-06-23,2024-12-22,152,46,6,64,956.0,63,29,False,True,True
+56-303-5256,Wild Rice,Grains & Pulses,Active,29-821-5359,Babbleopia,3 Hermina Circle,2024-08-24,2024-11-17,2024-03-21,-156,58,24,25,956.0,75,26,True,False,True
+90-343-9640,Avocado Oil,Oils & Fats,Backordered,54-919-9424,Dabtype,3622 Anhalt Lane,2024-07-01,2024-04-06,2024-10-06,97,53,89,100,956.0,22,83,False,True,False
+05-899-1428,Avocado Oil,Oils & Fats,Active,17-494-5505,Dabjam,591 Maple Junction,2024-10-04,2025-01-25,2024-07-01,-95,14,75,10,956.0,65,62,True,False,False
+14-331-3739,Avocado Oil,Oils & Fats,Discontinued,87-159-6467,Voolith,8 Thackeray Drive,2024-04-10,2024-10-15,2024-03-28,-13,24,89,27,956.0,99,1,True,False,False
+86-692-2312,Avocado Oil,Oils & Fats,Active,77-783-4107,Dazzlesphere,00616 Manitowish Parkway,2024-06-11,2024-12-07,2024-04-30,-42,30,48,52,956.0,22,78,True,False,False
+88-602-8210,Avocado Oil,Oils & Fats,Backordered,26-411-9126,Skajo,042 Di Loreto Court,2024-06-22,2024-06-19,2024-09-28,98,99,96,39,956.0,94,89,False,True,False
+00-357-2313,Avocado Oil,Oils & Fats,Backordered,93-619-6639,Quamba,0 Oxford Crossing,2024-06-29,2024-11-26,2024-12-13,167,10,86,23,956.0,24,52,False,False,False
+58-219-0241,Avocado Oil,Oils & Fats,Discontinued,42-523-1857,Twitterwire,938 Garrison Court,2024-09-26,2024-05-12,2024-06-04,-114,50,36,81,956.0,27,6,True,True,False
+50-679-2072,Canola Oil,Oils & Fats,Active,81-588-5701,Thoughtmix,20 Butterfield Lane,2024-10-06,2024-05-03,2024-05-30,-129,97,32,43,219.88,82,98,True,True,False
+48-193-1199,Canola Oil,Oils & Fats,Discontinued,63-924-5144,Omba,339 Paget Place,2024-05-07,2024-12-24,2024-06-09,33,46,51,92,219.88,47,25,False,False,False
+77-013-1553,Canola Oil,Oils & Fats,Discontinued,42-252-5861,Yodo,48788 Chinook Place,2024-04-10,2024-10-13,2024-08-20,132,79,31,66,219.88,92,13,False,False,False
+42-134-9798,Canola Oil,Oils & Fats,Backordered,16-869-7328,Omba,0087 Bluejay Plaza,2024-10-11,2024-10-23,2024-12-30,80,19,80,87,219.88,33,38,False,False,False
+78-953-2073,Canola Oil,Oils & Fats,Backordered,28-465-9141,Tagopia,085 Reinke Pass,2024-06-12,2024-10-01,2025-01-04,206,53,20,75,219.88,83,77,False,False,False
+11-604-6002,Canola Oil,Oils & Fats,Backordered,50-862-4552,Kimia,17640 Cottonwood Place,2025-01-14,2024-06-18,2024-05-29,-230,69,17,27,219.88,79,75,True,True,False
+24-143-4957,Canola Oil,Oils & Fats,Discontinued,29-968-4976,Katz,685 Independence Junction,2024-10-22,2024-06-22,2024-08-15,-68,25,97,63,219.88,72,23,True,True,False
+10-854-5467,Canola Oil,Oils & Fats,Discontinued,40-443-3362,Realcube,3 Oakridge Parkway,2024-03-16,2024-05-04,2024-11-26,255,96,51,40,219.88,61,4,False,False,False
+84-075-7647,Canola Oil,Oils & Fats,Discontinued,95-889-8592,Mydeo,51 7th Court,2024-04-27,2024-10-21,2025-02-22,301,91,82,58,219.88,43,45,False,False,False
+35-299-0889,Coconut Oil,Oils & Fats,Discontinued,16-776-9987,Gevee,95 Packers Lane,2024-11-05,2024-07-11,2024-04-21,-198,33,78,79,478.0,60,25,True,True,False
+42-907-6946,Coconut Oil,Oils & Fats,Active,32-386-9832,Bluejam,093 Anhalt Crossing,2024-07-06,2025-01-01,2024-08-31,56,90,75,6,478.0,55,64,False,False,False
+52-029-2382,Coconut Oil,Oils & Fats,Discontinued,16-474-4516,Brightdog,08896 Evergreen Avenue,2024-11-26,2024-08-15,2024-04-08,-232,54,86,69,478.0,29,8,True,True,False
+96-164-0607,Coconut Oil,Oils & Fats,Discontinued,15-655-3923,Browsezoom,1275 Lawn Center,2024-07-31,2024-12-20,2024-10-17,78,89,79,66,478.0,91,31,False,False,False
+75-080-4909,Corn Oil,Oils & Fats,Backordered,34-726-5887,Tagopia,7 Gateway Center,2024-12-09,2024-04-12,2024-09-09,-91,20,55,15,239.0,86,61,True,True,False
+12-046-2988,Corn Oil,Oils & Fats,Backordered,37-630-2250,Youbridge,931 Browning Center,2025-01-25,2025-01-24,2024-11-21,-65,17,63,66,239.0,23,46,True,True,False
+87-391-9658,Corn Oil,Oils & Fats,Discontinued,51-054-1226,Centizu,92486 Laurel Alley,2024-11-23,2024-09-18,2025-01-07,45,26,100,13,239.0,45,45,False,True,False
+44-368-7112,Corn Oil,Oils & Fats,Discontinued,85-978-7855,Devbug,82 Hintze Court,2024-12-22,2024-05-02,2024-12-06,-16,28,32,71,239.0,32,49,True,True,False
+21-693-8216,Corn Oil,Oils & Fats,Active,62-599-8388,Twinte,32468 Utah Pass,2024-02-26,2024-09-03,2024-10-27,244,70,96,85,239.0,34,3,False,False,False
+71-516-1996,Corn Oil,Oils & Fats,Active,04-391-7610,Tagfeed,12 Truax Court,2024-03-18,2024-05-07,2024-06-20,94,96,52,16,239.0,67,13,False,False,False
+36-383-3677,Corn Oil,Oils & Fats,Discontinued,88-020-6814,Centizu,7 Anzinger Lane,2024-06-16,2024-05-29,2025-02-02,231,32,38,23,239.0,52,11,False,True,False
+21-252-1360,Corn Oil,Oils & Fats,Backordered,28-314-1189,Shuffletag,32 Charing Cross Pass,2024-06-22,2024-09-04,2024-07-04,12,75,23,34,239.0,100,54,False,False,False
+88-408-0310,Corn Oil,Oils & Fats,Active,91-002-3027,Flipopia,5 Mesta Center,2024-06-30,2024-03-31,2024-08-26,57,50,40,69,239.0,28,98,False,True,False
+82-811-7988,Olive Oil,Oils & Fats,Discontinued,41-772-9238,Realmix,65 Chinook Circle,2024-03-03,2024-06-13,2024-12-13,285,36,3,54,573.6,74,8,False,False,False
+65-718-0492,Olive Oil,Oils & Fats,Active,91-492-8216,Midel,8626 Chinook Parkway,2024-05-05,2025-01-23,2025-02-16,287,100,92,26,573.6,84,9,False,False,False
+09-536-2626,Olive Oil,Oils & Fats,Active,14-483-5712,Fliptune,205 Straubel Court,2024-10-17,2024-08-26,2024-03-21,-210,83,52,32,573.6,47,7,True,True,False
+33-335-9140,Olive Oil,Oils & Fats,Active,08-209-1598,Blogspan,76928 Tennyson Parkway,2024-10-24,2024-08-20,2024-08-27,-58,28,17,28,573.6,38,25,True,True,False
+73-118-1117,Olive Oil,Oils & Fats,Discontinued,55-557-8544,Layo,482 Green Center,2024-05-27,2024-05-05,2024-11-13,170,52,88,55,573.6,100,46,False,True,False
+04-240-2226,Olive Oil,Oils & Fats,Discontinued,65-842-6819,Kamba,504 Green Park,2024-08-13,2024-06-28,2024-03-05,-161,47,48,73,573.6,42,51,True,True,False
+66-327-2821,Palm Oil,Oils & Fats,Active,82-525-7224,Skipstorm,703 Hermina Center,2024-08-02,2024-04-10,2024-05-27,-67,67,57,36,172.08,78,60,True,True,False
+45-317-9731,Palm Oil,Oils & Fats,Discontinued,05-779-0378,Wordware,70156 7th Junction,2024-07-08,2025-01-07,2024-08-20,43,44,83,78,172.08,46,4,False,False,False
+64-493-5270,Palm Oil,Oils & Fats,Active,36-964-9838,Dynabox,4571 Fremont Way,2024-10-30,2024-05-23,2024-05-22,-161,69,59,29,172.08,63,91,True,True,False
+07-219-8017,Palm Oil,Oils & Fats,Active,95-148-9287,Skibox,357 High Crossing Parkway,2024-10-31,2024-08-13,2024-11-08,8,40,2,58,172.08,71,10,False,True,False
+76-459-2392,Palm Oil,Oils & Fats,Backordered,91-030-6609,Fivebridge,2005 Mccormick Road,2024-03-26,2024-04-13,2024-05-24,59,74,4,67,172.08,31,34,False,False,False
+97-283-4840,Palm Oil,Oils & Fats,Backordered,64-604-1679,Browsetype,7232 Ridgeway Center,2024-04-29,2024-05-12,2025-02-24,301,58,23,66,172.08,82,61,False,False,False
+82-243-3180,Palm Oil,Oils & Fats,Discontinued,18-631-1458,Zooxo,97 Sunnyside Court,2024-06-23,2024-07-31,2025-02-11,233,43,63,80,172.08,33,96,False,False,False
+62-795-7801,Palm Oil,Oils & Fats,Backordered,08-312-0872,Buzzshare,94451 Arkansas Park,2024-08-17,2024-07-28,2024-11-23,98,35,41,84,172.08,62,14,False,True,False
+11-891-8213,Peanut Oil,Oils & Fats,Discontinued,25-741-5987,Tagopia,13 Westport Hill,2024-12-02,2024-12-12,2024-11-13,-19,38,62,47,382.4,41,34,True,False,False
+76-584-4790,Peanut Oil,Oils & Fats,Backordered,58-213-1146,Twitterwire,1170 Shasta Circle,2024-06-03,2024-11-04,2025-01-01,212,21,52,80,382.4,49,37,False,False,False
+67-546-1568,Peanut Oil,Oils & Fats,Backordered,10-038-3988,Edgeify,203 Mariners Cove Junction,2024-06-04,2024-06-16,2024-03-28,-68,57,36,53,382.4,56,32,True,False,False
+06-611-5454,Peanut Oil,Oils & Fats,Backordered,43-786-9229,Bluezoom,16 Autumn Leaf Way,2025-01-30,2024-10-11,2024-11-16,-75,64,21,13,382.4,51,26,True,True,False
+10-617-7581,Peanut Oil,Oils & Fats,Active,86-995-7254,Devpulse,0 Lawn Parkway,2024-06-20,2024-03-30,2024-06-17,-3,24,14,5,382.4,98,9,True,True,False
+87-903-3486,Peanut Oil,Oils & Fats,Active,90-378-8463,Twitterbeat,99 Twin Pines Alley,2024-07-30,2024-09-10,2024-02-29,-152,21,25,39,382.4,79,30,True,False,False
+64-854-8664,Peanut Oil,Oils & Fats,Discontinued,19-893-7698,Pixoboo,76 Independence Drive,2024-08-16,2025-01-25,2024-08-30,14,79,3,36,382.4,46,29,False,False,False
+84-198-7276,Peanut Oil,Oils & Fats,Active,34-158-6684,Eidel,6 Harbort Hill,2024-08-29,2025-01-16,2024-06-15,-75,60,88,65,382.4,94,15,True,False,False
+74-294-3760,Peanut Oil,Oils & Fats,Discontinued,81-233-6894,Babblestorm,0109 Stang Terrace,2024-09-23,2024-11-30,2024-11-27,65,49,17,54,382.4,45,96,False,False,False
+95-090-2788,Sesame Oil,Oils & Fats,Discontinued,95-715-6047,Dabtype,0313 Rockefeller Street,2024-09-02,2024-04-05,2024-08-26,-7,45,7,58,621.4,86,77,True,True,False
+27-216-9671,Sesame Oil,Oils & Fats,Active,40-773-7065,Skilith,4 Browning Terrace,2024-08-11,2024-04-12,2024-06-04,-68,100,86,94,621.4,77,57,True,True,False
+93-815-0565,Sesame Oil,Oils & Fats,Backordered,56-422-1480,Jaxworks,8868 Armistice Place,2024-12-12,2024-08-12,2024-07-01,-164,50,36,96,621.4,53,73,True,True,False
+89-713-6071,Sesame Oil,Oils & Fats,Active,84-123-7159,Tazz,60 Dottie Hill,2025-01-13,2024-11-19,2024-11-25,-49,89,66,28,621.4,39,25,True,True,False
+72-810-9753,Sesame Oil,Oils & Fats,Active,17-359-2527,Yotz,545 Farwell Lane,2025-01-28,2025-02-07,2024-12-12,-47,14,84,15,621.4,51,73,True,False,False
+60-311-5701,Sesame Oil,Oils & Fats,Backordered,07-578-7055,Shuffledrive,9 Meadow Vale Drive,2024-10-29,2024-10-19,2024-07-17,-104,39,78,97,621.4,54,89,True,True,False
+83-573-4586,Sesame Oil,Oils & Fats,Backordered,91-191-2324,Thoughtbeat,84575 Randy Point,2024-04-17,2024-10-19,2024-07-18,92,77,95,82,621.4,29,46,False,False,False
+76-325-9093,Sesame Oil,Oils & Fats,Discontinued,67-922-3399,Feedbug,01471 Burrows Lane,2024-04-18,2024-10-19,2024-12-18,244,27,92,56,621.4,29,32,False,False,False
+06-849-4869,Sesame Oil,Oils & Fats,Discontinued,39-464-7300,Rhycero,041 Paget Alley,2024-05-13,2025-02-19,2024-07-15,63,85,15,16,621.4,46,24,False,False,False
+77-827-0820,Sesame Oil,Oils & Fats,Active,46-590-7639,Youopia,8851 Superior Park,2024-06-16,2024-11-06,2024-11-09,146,97,20,8,621.4,51,51,False,False,False
+72-970-0239,Sesame Oil,Oils & Fats,Backordered,64-752-3122,Divanoodle,73966 Pond Trail,2024-06-30,2024-07-24,2024-07-18,18,85,86,21,621.4,78,53,False,False,False
+06-858-5680,Sesame Oil,Oils & Fats,Discontinued,63-231-2829,Miboo,49476 Tony Hill,2024-08-22,2025-01-12,2025-01-16,147,15,34,57,621.4,49,96,False,False,False
+36-296-9609,Sunflower Oil,Oils & Fats,Backordered,46-041-1131,Photofeed,7 Rutledge Pass,2024-05-04,2024-06-24,2024-12-01,211,24,35,14,239.0,91,71,False,False,False
+03-940-0630,Sunflower Oil,Oils & Fats,Discontinued,49-762-8263,Skibox,27408 Burning Wood Street,2024-11-08,2024-10-31,2024-04-03,-219,23,43,75,239.0,91,86,True,True,False
+72-780-6006,Sunflower Oil,Oils & Fats,Discontinued,81-292-4650,Voolith,88721 Dawn Crossing,2024-05-11,2024-12-13,2024-04-17,-24,87,24,19,239.0,83,3,True,False,False
+01-439-6231,Sunflower Oil,Oils & Fats,Discontinued,08-490-1714,Skidoo,8 Spaight Circle,2024-12-11,2024-10-28,2024-12-09,-2,88,100,17,239.0,25,28,True,True,False
+64-418-8356,Sunflower Oil,Oils & Fats,Active,91-451-2016,Ooba,1 Green Hill,2025-01-21,2024-11-13,2024-04-28,-268,80,24,60,239.0,98,38,True,True,False
+44-480-9446,Sunflower Oil,Oils & Fats,Active,35-000-6015,Aibox,43591 East Road,2024-09-13,2025-02-19,2024-03-14,-183,39,13,13,239.0,84,93,True,False,False
+79-569-8856,Vegetable Oil,Oils & Fats,Backordered,04-854-7165,Digitube,03643 Oakridge Lane,2024-04-01,2024-05-19,2024-06-11,71,51,87,86,191.2,24,83,False,False,False
+48-289-0604,Vegetable Oil,Oils & Fats,Active,94-261-1193,Browseblab,5 Colorado Park,2024-05-05,2024-08-12,2024-06-20,46,18,72,71,191.2,25,81,False,False,False
+56-668-5370,Vegetable Oil,Oils & Fats,Discontinued,13-526-1392,Vimbo,05686 Golden Leaf Point,2024-11-26,2024-09-10,2024-08-03,-115,70,96,21,191.2,100,15,True,True,False
+23-395-3157,Vegetable Oil,Oils & Fats,Backordered,48-538-8538,Tagtune,74 Sugar Plaza,2025-02-18,2024-07-30,2024-03-16,-339,41,66,50,191.2,55,74,True,True,False
+43-153-8268,Vegetable Oil,Oils & Fats,Backordered,19-809-5654,Abata,29815 Bonner Trail,2025-02-23,2025-01-29,2024-10-02,-144,75,61,19,191.2,79,69,True,True,False
+92-837-8839,Vegetable Oil,Oils & Fats,Discontinued,95-484-3134,Yoveo,95 Lerdahl Park,2024-04-14,2025-01-16,2024-08-18,126,23,71,32,191.2,63,23,False,False,False
+26-031-8070,Vegetable Oil,Oils & Fats,Backordered,11-096-4003,Trudeo,5414 Linden Point,2024-07-25,2024-05-25,2024-04-19,-97,57,99,23,191.2,89,21,True,True,False
+42-879-9478,Anchovies,Seafood,Discontinued,00-900-0119,Zoonder,86 Porter Junction,2024-06-01,2025-02-23,2024-08-22,82,81,22,20,956.0,95,77,False,False,False
+08-114-3922,Anchovies,Seafood,Discontinued,19-418-7213,Camido,709 Vidon Avenue,2024-09-02,2024-02-25,2025-02-15,166,60,64,36,956.0,34,48,False,True,False
+10-445-0741,Anchovies,Seafood,Active,82-470-7146,Mybuzz,31 Loomis Park,2024-06-03,2024-07-11,2024-03-31,-64,83,17,39,956.0,33,20,True,False,False
+28-275-5901,Anchovies,Seafood,Active,44-760-4337,Jatri,4 Doe Crossing Avenue,2024-04-05,2024-04-23,2025-01-24,294,64,1,92,956.0,49,15,False,False,False
+47-578-4161,Anchovies,Seafood,Discontinued,96-001-5429,Jaxspan,5 Forest Run Way,2024-05-10,2024-03-10,2024-09-14,127,88,56,81,956.0,98,86,False,True,False
+71-067-3278,Anchovies,Seafood,Backordered,76-797-9430,Twitterbridge,5521 Wayridge Center,2024-10-22,2024-05-08,2024-08-16,-67,51,35,95,956.0,80,89,True,True,False
+64-109-7362,Anchovies,Seafood,Backordered,38-603-6412,Voolia,7 Harper Drive,2024-12-19,2024-07-09,2024-09-29,-81,86,55,96,956.0,37,53,True,True,False
+27-681-5588,Anchovies,Seafood,Discontinued,89-959-2254,Flipopia,498 Delladonna Drive,2025-02-19,2024-10-26,2024-12-07,-74,100,99,8,956.0,54,92,True,True,False
+24-579-6500,Anchovies,Seafood,Active,60-309-5783,Zoovu,4 Stang Place,2024-04-22,2024-06-12,2024-09-04,135,93,51,70,956.0,81,18,False,False,False
+66-312-5511,Anchovies,Seafood,Discontinued,99-553-6838,Skipfire,959 Dorton Pass,2024-05-27,2024-04-10,2024-12-15,202,44,97,76,956.0,80,33,False,True,False
+71-954-4501,Anchovies,Seafood,Discontinued,26-135-6134,Quatz,290 Rusk Avenue,2024-06-27,2024-10-08,2024-07-26,29,66,49,41,956.0,27,37,False,False,False
+57-763-5501,Cod,Seafood,Discontinued,25-790-1641,Kwimbee,46 Colorado Place,2024-03-06,2024-04-07,2024-03-24,18,72,29,10,764.8,54,38,False,False,False
+17-647-0503,Cod,Seafood,Active,69-416-9493,Katz,0 Village Green Street,2024-05-11,2024-05-24,2024-08-20,101,96,12,8,764.8,97,92,False,False,False
+98-445-7372,Cod,Seafood,Discontinued,71-676-6562,Roombo,8531 Manley Court,2024-05-12,2024-10-03,2024-05-30,18,65,79,52,764.8,56,94,False,False,False
+61-827-4098,Cod,Seafood,Backordered,34-850-0377,Devbug,29992 Warrior Center,2025-02-01,2024-07-15,2024-03-24,-314,23,42,87,764.8,63,5,True,True,False
+96-774-0457,Cod,Seafood,Discontinued,71-991-5737,Izio,7369 Thackeray Drive,2025-02-24,2024-03-12,2024-10-22,-125,56,50,80,764.8,99,5,True,True,False
+47-802-5023,Cod,Seafood,Active,51-010-8144,Buzzster,7096 Mcguire Park,2024-04-30,2024-10-18,2024-06-07,38,16,20,45,764.8,81,62,False,False,False
+88-069-5486,Cod,Seafood,Active,95-878-1614,Buzzshare,01330 Sheridan Way,2024-05-23,2024-07-13,2024-05-01,-22,31,87,19,764.8,41,10,True,False,False
+60-550-4771,Haddock,Seafood,Backordered,24-568-9517,Kwimbee,1 Monica Lane,2024-07-06,2024-10-03,2024-08-24,49,75,80,87,860.4,49,40,False,False,False
+47-554-5780,Haddock,Seafood,Active,62-979-5038,Babbleopia,1 Westport Crossing,2024-06-09,2024-06-22,2024-04-17,-53,93,62,65,860.4,78,87,True,False,False
+88-807-8431,Haddock,Seafood,Active,66-563-9462,Eire,2 Russell Alley,2025-01-02,2024-06-06,2025-02-09,38,11,87,43,860.4,86,91,False,True,False
+46-083-7058,Haddock,Seafood,Active,26-730-0925,Devshare,21530 Prentice Place,2025-01-08,2024-08-27,2024-06-09,-213,61,91,40,860.4,34,76,True,True,False
+27-389-3529,Haddock,Seafood,Active,73-201-2803,Feedfish,234 Eagle Crest Avenue,2025-01-14,2024-04-23,2024-03-09,-311,84,8,54,860.4,60,38,True,True,False
+45-634-0679,Haddock,Seafood,Active,29-542-9338,Rhybox,9 Anhalt Trail,2024-10-13,2024-02-28,2024-08-27,-47,98,100,34,860.4,53,20,True,True,False
+57-167-0669,Haddock,Seafood,Discontinued,30-934-3251,Rhybox,1005 Lyons Junction,2024-11-21,2025-02-17,2024-12-30,39,19,99,78,860.4,29,54,False,False,False
+91-426-3204,Haddock,Seafood,Backordered,86-184-4829,Geba,269 Dakota Trail,2024-12-19,2024-04-14,2024-07-08,-164,67,71,4,860.4,76,34,True,True,False
+99-561-4871,Haddock,Seafood,Active,04-786-5408,Buzzdog,952 Rowland Junction,2025-02-14,2024-08-20,2024-07-28,-201,17,38,93,860.4,100,63,True,True,False
+73-401-5721,Haddock,Seafood,Discontinued,38-622-5251,Midel,582 Sauthoff Crossing,2024-05-28,2024-10-28,2024-12-26,212,46,28,73,860.4,65,57,False,False,False
+81-354-4203,Haddock,Seafood,Discontinued,15-466-5131,Yabox,12 Luster Terrace,2024-06-18,2024-06-27,2024-04-28,-51,76,57,78,860.4,52,86,True,False,False
+09-622-7119,Haddock,Seafood,Backordered,59-781-3399,Youtags,665 Sommers Circle,2024-07-22,2025-01-30,2024-06-15,-37,30,81,99,860.4,99,3,True,False,False
+41-240-8856,Haddock,Seafood,Discontinued,28-162-7486,Snaptags,8 Autumn Leaf Drive,2024-08-18,2024-05-29,2025-01-10,145,79,53,12,860.4,45,95,False,True,False
+94-528-8088,Haddock,Seafood,Active,68-885-5553,Zoovu,21379 Stoughton Junction,2024-09-26,2024-07-24,2024-03-08,-202,43,7,63,860.4,66,71,True,True,False
+03-919-9890,Halibut,Seafood,Active,69-289-8783,Wikibox,7 Riverside Road,2024-08-09,2024-12-07,2024-07-25,-15,47,29,70,1912.0,61,44,True,False,False
+83-716-2177,Halibut,Seafood,Backordered,79-518-8344,Linktype,26266 Esker Point,2024-04-10,2024-10-10,2024-09-13,156,18,46,26,1912.0,57,95,False,False,False
+55-164-7723,Halibut,Seafood,Active,85-454-9252,Gevee,6410 Northwestern Pass,2024-04-10,2024-05-17,2025-01-08,273,82,31,86,1912.0,66,74,False,False,False
+19-323-0506,Halibut,Seafood,Backordered,28-977-3789,Skidoo,5 Ohio Lane,2024-11-17,2024-04-28,2024-10-15,-33,68,43,96,1912.0,75,35,True,True,False
+00-119-8780,Halibut,Seafood,Backordered,14-703-2550,Jaxspan,21 Sunbrook Court,2025-02-17,2024-07-16,2024-03-04,-350,40,81,78,1912.0,39,65,True,True,False
+37-610-1999,Halibut,Seafood,Discontinued,19-985-9694,Wikizz,3 John Wall Point,2024-03-14,2024-10-19,2024-10-19,219,14,67,65,1912.0,71,94,False,False,False
+83-568-3475,Halibut,Seafood,Backordered,10-950-0546,Camimbo,29150 Farmco Crossing,2024-04-17,2024-04-04,2025-02-10,299,35,72,70,1912.0,74,15,False,True,False
+27-387-0428,Halibut,Seafood,Active,62-312-2748,Camido,1715 Dottie Pass,2024-06-23,2024-11-29,2024-04-09,-75,88,42,68,1912.0,92,29,True,False,False
+36-840-2728,Mackerel,Seafood,Discontinued,26-454-7297,Dabfeed,08545 Lillian Street,2025-01-21,2024-08-10,2024-03-14,-313,76,21,3,717.0,31,47,True,True,False
+81-268-5905,Mackerel,Seafood,Active,36-138-9045,Kazio,85953 Clyde Gallagher Drive,2024-10-24,2024-07-30,2024-06-14,-132,89,26,36,717.0,48,94,True,True,False
+19-377-5021,Mackerel,Seafood,Backordered,34-014-5873,Skynoodle,884 Sloan Drive,2025-02-14,2024-08-11,2024-12-24,-52,91,96,90,717.0,90,75,True,True,False
+53-050-8242,Mackerel,Seafood,Backordered,31-163-5871,Yodoo,9 Cordelia Trail,2024-03-30,2024-03-16,2025-02-15,322,82,25,94,717.0,66,14,False,True,False
+83-966-3280,Mackerel,Seafood,Backordered,50-305-3936,Twitterworks,0743 4th Place,2024-06-22,2024-10-13,2024-09-20,90,30,29,70,717.0,80,43,False,False,False
+33-670-6797,Mackerel,Seafood,Discontinued,74-032-7560,Wikido,2869 Hudson Drive,2024-07-14,2024-08-26,2024-07-05,-9,45,56,64,717.0,35,82,True,False,False
+56-810-0550,Mackerel,Seafood,Backordered,94-145-9423,Janyx,376 Reinke Court,2024-08-29,2024-12-02,2024-09-04,6,71,7,6,717.0,52,68,False,False,False
+61-293-6327,Salmon,Seafood,Active,00-023-7719,Kamba,4353 Dixon Circle,2024-08-09,2024-12-29,2024-04-04,-127,98,67,49,1434.0,21,61,True,False,False
+36-330-5036,Salmon,Seafood,Active,52-359-1255,Mycat,21 Golden Leaf Hill,2025-02-01,2024-09-20,2024-05-17,-260,79,28,4,1434.0,42,46,True,True,False
+32-676-1026,Salmon,Seafood,Backordered,98-155-9583,Buzzshare,9433 Jenna Lane,2024-12-18,2024-06-04,2024-04-16,-246,52,46,12,1434.0,43,34,True,True,False
+50-930-4751,Salmon,Seafood,Discontinued,40-260-8547,Abata,80380 Valley Edge Road,2025-02-24,2024-06-24,2024-02-25,-365,88,40,29,1434.0,96,87,True,True,False
+85-781-5386,Salmon,Seafood,Discontinued,89-439-6947,Avavee,10577 Thierer Plaza,2024-03-25,2024-03-20,2024-12-28,278,78,68,86,1434.0,47,95,False,True,False
+71-631-5875,Salmon,Seafood,Discontinued,91-859-1733,Feedfish,13 Loomis Alley,2024-05-29,2024-09-09,2024-10-25,149,88,83,42,1434.0,61,59,False,False,False
+45-852-2446,Salmon,Seafood,Active,37-567-5710,Fanoodle,56 Petterle Circle,2024-09-15,2024-06-08,2024-11-29,75,73,12,28,1434.0,89,92,False,True,False
+56-831-6199,Salmon,Seafood,Active,99-680-2351,Innojam,1247 Hoard Hill,2024-09-16,2024-02-25,2024-08-14,-33,49,48,62,1434.0,96,37,True,True,False
+67-625-9704,Sardines,Seafood,Discontinued,13-475-1009,Eayo,7819 Fallview Park,2024-06-03,2024-09-26,2024-07-18,45,33,18,92,573.6,98,56,False,False,False
+13-844-2178,Sardines,Seafood,Active,66-832-1802,Browsetype,86207 Tennyson Parkway,2024-09-05,2024-09-21,2024-03-24,-165,44,67,48,573.6,90,11,True,False,False
+81-605-6246,Sardines,Seafood,Discontinued,62-086-0407,Shufflester,65721 Caliangt Crossing,2025-01-26,2024-03-02,2024-03-06,-326,73,31,49,573.6,22,47,True,True,False
+41-729-5410,Sardines,Seafood,Active,71-727-8611,Ntag,7193 Crownhardt Drive,2024-10-23,2024-04-05,2024-06-26,-119,91,59,49,573.6,30,63,True,True,False
+06-336-5482,Sardines,Seafood,Discontinued,99-784-4391,Voolia,7 Mockingbird Hill,2024-12-31,2024-03-08,2024-08-24,-129,89,34,15,573.6,60,2,True,True,False
+22-266-9291,Sardines,Seafood,Backordered,15-550-0171,Vinder,111 David Hill,2024-07-20,2024-03-27,2024-04-08,-103,11,17,59,573.6,69,100,True,True,False
+51-934-9117,Sardines,Seafood,Active,34-389-9922,Linklinks,05944 Scott Parkway,2024-08-25,2024-07-28,2025-01-31,159,30,55,4,573.6,56,31,False,True,False
+46-255-3073,Tilapia,Seafood,Active,68-230-9130,Vinder,57 Eastwood Junction,2024-05-02,2025-01-06,2024-07-11,70,30,42,8,669.2,48,23,False,False,False
+91-257-3672,Tilapia,Seafood,Active,30-438-6295,InnoZ,10997 Dexter Parkway,2024-08-08,2024-12-18,2024-07-05,-34,78,75,3,669.2,63,100,True,False,False
+26-456-1992,Tilapia,Seafood,Active,60-159-3514,Geba,1792 Crownhardt Street,2025-01-26,2024-12-23,2024-07-29,-181,56,59,87,669.2,65,45,True,True,False
+35-835-5591,Tilapia,Seafood,Backordered,54-876-4296,Fiveclub,509 Carpenter Trail,2024-11-17,2024-06-05,2024-03-08,-254,95,63,73,669.2,61,38,True,True,False
+60-343-3288,Tilapia,Seafood,Backordered,22-940-6543,Vipe,6 Hanover Terrace,2024-03-28,2025-01-01,2024-05-03,36,85,92,66,640.52,54,85,False,False,False
+26-535-4727,Tilapia,Seafood,Backordered,17-939-1338,Jamia,4 Darwin Circle,2024-06-21,2024-08-17,2024-04-29,-53,93,25,23,669.2,72,83,True,False,False
+94-355-3070,Tilapia,Seafood,Discontinued,73-393-9432,Jabbercube,116 Spaight Park,2024-07-26,2024-07-13,2024-07-23,-3,14,52,80,650.08,64,17,True,True,False
+08-725-8156,Tilapia,Seafood,Active,32-196-4714,Flipopia,73397 Steensland Circle,2024-08-18,2024-11-10,2024-03-15,-156,59,59,10,669.2,57,50,True,False,False
+52-797-6961,Tilapia,Seafood,Discontinued,75-793-8978,Plajo,13799 Quincy Park,2024-09-19,2024-06-07,2024-06-17,-94,46,80,88,669.2,62,22,True,True,False
+54-830-6971,Tilapia,Seafood,Backordered,94-006-6480,Dynava,674 Ryan Alley,2024-09-21,2024-12-25,2024-05-18,-126,100,61,21,669.2,85,79,True,False,False
+26-010-9519,Trout,Seafood,Active,28-837-4164,Blogtag,4508 Shopko Trail,2024-05-03,2024-11-26,2025-01-09,251,29,72,96,1147.2,85,52,False,False,False
+40-462-2952,Trout,Seafood,Backordered,57-323-8059,Browsezoom,0258 Shoshone Center,2024-08-12,2024-10-14,2024-11-19,99,91,68,80,1099.4,81,85,False,False,False
+01-144-5960,Trout,Seafood,Active,80-848-7493,Zazio,52105 Mandrake Place,2024-10-20,2024-05-29,2024-07-13,-99,75,25,99,1147.2,89,42,True,True,False
+12-342-4482,Trout,Seafood,Active,71-300-8176,Topicblab,374 Blue Bill Park Point,2024-10-27,2024-09-30,2024-08-29,-59,67,83,90,1108.96,66,77,True,True,False
+60-644-6596,Trout,Seafood,Discontinued,32-745-8366,Rhynoodle,22 Hudson Pass,2025-02-14,2025-01-05,2024-11-10,-96,89,67,89,1147.2,96,42,True,True,False
+66-627-9752,Trout,Seafood,Active,87-839-6400,Jabbertype,08 Randy Junction,2024-08-17,2024-10-01,2024-09-03,17,49,73,48,1147.2,52,62,False,False,False
+28-824-9017,Trout,Seafood,Discontinued,93-712-3934,Flipbug,4 Jay Terrace,2024-08-22,2024-06-08,2024-06-14,-69,19,94,17,1099.4,96,74,True,True,False
+03-061-1344,Trout,Seafood,Active,85-211-5357,Izio,96420 Briar Crest Lane,2024-09-27,2024-07-19,2024-06-27,-92,98,65,76,1147.2,62,47,True,True,False
+87-791-5803,Tuna,Seafood,Active,89-843-0880,Meemm,8 Fremont Circle,2024-07-04,2024-03-09,2024-09-01,59,25,44,96,1720.8,36,16,False,True,False
+44-112-3331,Tuna,Seafood,Discontinued,90-453-4096,Realmix,63787 Arkansas Street,2024-11-05,2024-07-02,2024-04-08,-211,85,17,96,1720.8,92,34,True,True,False
+44-538-3366,Tuna,Seafood,Discontinued,33-898-6242,Realbridge,46 Cardinal Way,2024-09-11,2024-04-17,2024-03-30,-165,58,77,96,1720.8,25,17,True,True,False
+94-020-6982,Tuna,Seafood,Active,72-649-3163,Thoughtstorm,381 Rutledge Place,2025-01-02,2024-10-05,2024-05-04,-243,25,75,27,1720.8,31,36,True,True,False
+74-666-5671,Tuna,Seafood,Backordered,58-657-7257,Youspan,11263 Kipling Hill,2024-12-21,2024-05-10,2024-05-04,-231,37,33,80,1720.8,27,73,True,True,False
+39-479-5147,Tuna,Seafood,Discontinued,02-156-7270,Meedoo,14 Talmadge Park,2024-12-24,2024-08-18,2024-04-04,-264,92,68,79,1720.8,40,57,True,True,False
+73-010-8323,Tuna,Seafood,Backordered,80-622-6587,Tagcat,811 Dapin Center,2024-12-26,2024-02-27,2024-04-29,-241,16,34,89,1720.8,35,52,True,True,False
+31-255-9616,Tuna,Seafood,Backordered,11-031-9939,Centimia,9440 Coleman Drive,2024-03-14,2024-12-28,2024-03-16,2,88,71,9,1720.8,28,14,False,False,False
+31-403-6234,Tuna,Seafood,Active,00-258-2525,Thoughtbeat,35 Waxwing Center,2024-05-20,2024-11-24,2024-05-04,-16,87,24,66,1720.8,22,34,True,False,False
+80-072-8774,Tuna,Seafood,Discontinued,61-222-8413,Viva,239 Anderson Court,2024-09-24,2024-07-06,2024-10-15,21,89,95,41,1720.8,76,96,False,True,False

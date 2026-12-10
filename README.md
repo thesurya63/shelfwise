@@ -1,0 +1,63 @@
+# Grocery Inventory Data Pack
+
+Sample and learning data for building inventory agents for supermarkets, kirana stores and food shops.
+**All money is in Indian rupees (₹).**
+Full guide: https://claude.ai/artifact/2hcEqCJDcJDMc3GerpBWDb
+
+## Set up and run (Windows PowerShell)
+
+```powershell
+python -m venv .venv                  # make the project's private Python folder (once)
+.venv\Scripts\Activate.ps1            # switch it on (every new terminal)
+pip install -r requirements.txt       # install the packages
+copy .env.example .env                # then put your real values in .env
+python -m app.db.load_demo            # build app/db/shop.db from data/demo_kirana/
+python -m pytest                      # run the tests (plain "pytest" can't find the app/ folder)
+python -m app.channels.console        # chat with the shop (needs OPENROUTER_API_KEY); add --debug to see tools + cost
+python -m evals.run_owner_questions   # score the AI on the 7 owner questions (costs about $0.004)
+```
+
+Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases in `docs/BUILD_PLAN.md`.
+
+## Datasets
+
+| # | Workbook | Shape | Clean rows | Real? |
+|---|---|---|---|---|
+| DS1 | spreadsheets/DS1_Store_Daily_Inventory.xlsx | Daily store x SKU time series | 14,611 | Synthetic |
+| DS2 | spreadsheets/DS2_SKU_Stock_Snapshot.xlsx | One-table stock snapshot with reorder + expiry | 990 | Synthetic |
+| DS3 | spreadsheets/DS3_Grocery_Ops_Relational.xlsx | Products, suppliers, stock movements, sales + Reorder Planner | 10k / 2k / 20k / 20k | Synthetic |
+| DS4 | spreadsheets/DS4_India_Product_Master.xlsx | BigBasket food catalogue | 12,207 | Real (scraped, ~2021) |
+| **DS5** | **spreadsheets/DS5_Demo_Kirana_Store.xlsx** | **Demo kirana: 142 real products, 90 days of bills, stock, deliveries, expiry, counts** | **18k bill lines** | **Real products, simulated shop** |
+
+**Use DS5 to build and demo the agents.** DS1–DS4 are for extra testing.
+
+## DS5 — Demo Kirana Store (`data/demo_kirana/`)
+
+- Sri Balaji Kirana Stores (fictional): 142 BigBasket products, 6 suppliers, 1 Sep – 29 Nov 2026, Diwali spike (8 Nov).
+- "Today" for the agents is **30 Nov 2026**.
+- Tables: products, suppliers, sales_lines, daily_stock, purchase_orders, goods_received, stock_batches, wastage_log, stock_counts.
+- Test material: `test_scenarios.csv` (10 planted problems), `owner_questions.csv` (expected answers), `voice_note_samples.csv` (EN/HI/TA/TE), `bill_images/` (6 supplier invoices + JSON answer keys).
+- `sim_unmet_demand.csv` is simulation-only (lost sales a real shop can't see).
+
+## Currency
+
+- DS2 was in US$; converted at ₹95.6 per US$ (mid-market rate, late Nov 2026).
+- DS1 and DS3 stated no currency; their price columns are labelled ₹.
+- DS4 and DS5 are natively ₹.
+
+## Folders
+
+- `data/raw/` - untouched source files
+- `data/clean/` - cleaned CSVs for DS1–DS4 + `cleaning_log.csv`
+- `data/demo_kirana/` - DS5 CSVs, shop profile, bill images
+- `app/` - the agents' code (layout in `docs/ARCHITECTURE.md`); `app/config.py` holds "today" and the rule numbers
+- `scripts/clean_pipeline.py` - raw -> clean: `python scripts/clean_pipeline.py data/raw data/clean`
+- `scripts/build_workbooks.py` - clean -> DS1–DS4 Excel
+- `scripts/build_demo_kirana.py` - builds DS5: `python scripts/build_demo_kirana.py data/raw data/demo_kirana`
+- `scripts/make_bill_images.py`, `scripts/build_demo_workbook.py` - DS5 bill images and workbook
+
+## Warnings
+
+- DS1–DS3 and the DS5 shop activity are generated: good for structure, logic and agent testing, not real-world numbers.
+- Bad rows are flagged in columns (DS2, DS3) or planted on purpose (DS5), not deleted.
+- DS1–DS4 come from Kaggle datasets via public GitHub mirrors; check the Kaggle licence before commercial reuse.

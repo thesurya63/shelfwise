@@ -1,0 +1,9 @@
+voice_id,language,transcript,expected_parse
+V01,English,"Today sold 20 milk packets, 6 sugar one kg, 4 Maggi.",milk ×20; sugar 1kg ×6; Maggi noodles ×4
+V02,Hindi (Latin script),Aaj bees doodh ke packet aur chhe cheeni ke packet bike.,milk ×20; sugar ×6
+V03,Hindi (Latin script),Teen Surf Excel aur do Vim bar gaye.,Surf Excel ×3; Vim bar ×2
+V04,Tamil (Latin script),"Innaiku irupathu paal packet, anju bread vithuchu.",milk ×20; bread ×5
+V05,Tamil (Latin script),Fortune oil eththanai irukku?,Question: stock of Fortune oil
+V06,Telugu (Latin script),"Ee roju iravai paala packets, aaru sugar ammanu.",milk ×20; sugar ×6
+V07,Telugu (Latin script),Aashirvaad atta enni unnayi?,Question: stock of Aashirvaad atta
+V08,English,"Two bread packets got spoiled, remove them.",Wastage: bread ×2 (reason: spoiled)
