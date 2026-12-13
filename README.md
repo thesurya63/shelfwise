@@ -15,7 +15,18 @@ python -m app.db.load_demo            # build app/db/shop.db from data/demo_kira
 python -m pytest                      # run the tests (plain "pytest" can't find the app/ folder)
 python -m app.channels.console        # chat with the shop (needs OPENROUTER_API_KEY); add --debug to see tools + cost
 python -m evals.run_owner_questions   # score the AI on the 7 owner questions (costs about $0.004)
+python -m app.web.server              # the web app: open http://127.0.0.1:8000 (chat, bills, brief, approvals)
+python -m evals.run_morning_brief     # brief catches all 10 planted problems (~$0.002)
+python -m evals.run_voice_notes       # 8 owner messages in 4 languages (~$0.002)
+python -m evals.run_bills             # 6 supplier bill photos, gate 95% of lines (~$0.004)
+python -m app.db.migrate              # upgrade an existing shop.db to the latest tables, keeping its data
+python -m scripts.make_import_samples # remake the sample billing-software exports in tests/samples/
 ```
+
+**Shops that already bill on a computer:** open the web app's **Import** page, export the purchase or sales
+register from Tally / Marg / Busy / Vyapar / GoFrugal / myBillBook as .xlsx or .csv, and read it in. The app
+shows which column it thinks is which (confirm once; it remembers), then makes ONE draft on the Approvals page:
+new suppliers, new products and deliveries, or the day's bills. Nothing changes until you approve.
 
 Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases in `docs/BUILD_PLAN.md`.
 
@@ -55,6 +66,7 @@ Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases 
 - `scripts/build_workbooks.py` - clean -> DS1–DS4 Excel
 - `scripts/build_demo_kirana.py` - builds DS5: `python scripts/build_demo_kirana.py data/raw data/demo_kirana`
 - `scripts/make_bill_images.py`, `scripts/build_demo_workbook.py` - DS5 bill images and workbook
+- `scripts/make_import_samples.py` - sample billing-software exports for the importer tests (`tests/samples/`)
 
 ## Warnings
 

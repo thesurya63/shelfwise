@@ -28,28 +28,53 @@ Each phase ends with a check that must pass before moving on. Week counts are es
 **Passed 2026-12-10:** 7/7 on two runs in a row, no invented numbers, about $0.004 per full run. 94 pytest tests green.
 Known gap for phase 4: a Telugu question after a Tamil one got a Tamil-style reply.
 
-**Next (owner's choice):** WhatsApp comes straight after phase 2, before phase 3.
+**Owner's change (2026-12-11):** WhatsApp waits until a Meta developer account exists. The whole agent chain
+was built next instead (phase 3 plus phase 4's bill and voice-note agents), shown in a local web app.
 
 ## Phase 3 — Morning brief, reorder and approval (week 3)
 
-- [ ] `agents/reorder.py`, `expiry_waste.py`, `data_checker.py`: nightly run → one morning brief
-- [ ] `orchestrator/graph.py`: LangGraph routing + approval gate (Approve / Edit / Skip)
-- [ ] Approving a draft creates the purchase order through `engine/orders.py`
+- [x] `engine/drafts.py` + `drafts` table: every agent action waits as a draft (Approve / change qty / Skip)
+- [x] `agents/reorder.py`, `expiry_waste.py`, `data_checker.py`, `insights.py`: nightly run
+- [x] `agents/morning_brief.py`: one short message from all four (plain version if the AI is unreachable)
+- [x] `orchestrator/graph.py`: LangGraph routing + approval gate
+- [x] Approving a draft creates the purchase order through `engine/orders.py`
+- [x] `web/server.py` + `web/static/index.html`: chat, bill photos, brief and approvals in the browser
+- [x] `evals/run_morning_brief.py`
 
 **Gate:** the brief for 2026-11-30 mentions SC01, SC03, SC05, SC06, SC07, SC08; dead stock is never reordered.
+**Passed 2026-12-11:** all 10 scenarios (SC01–SC10) in the brief, no invented numbers, ~$0.0015 per brief.
+Dead stock KS103/KS104 is never drafted. 145 pytest tests green.
 
 ## Phase 4 — WhatsApp and less typing (weeks 4–5)
 
-- [ ] WhatsApp Cloud API webhook (FastAPI) + message templates
-- [ ] Replies in Telugu, Tamil, Hindi, English
-- [ ] `agents/stock_in.py`: read `bill_images/`, match to products, compare with the JSON answer keys
-- [ ] Voice notes: transcribe, then parse like `voice_note_samples.csv`
+- [ ] WhatsApp Cloud API webhook (FastAPI) + message templates (waiting for the Meta developer account)
+- [ ] Replies in Telugu, Tamil, Hindi, English (chat works; a Telugu question after a Tamil one got a Tamil reply)
+- [x] `agents/stock_in.py`: read `bill_images/`, match to products, compare with the JSON answer keys
+- [x] `agents/sales_sync.py`: parse text like `voice_note_samples.csv` into sale / wastage drafts
+- [ ] Voice notes: turn the audio into text first (WhatsApp sends audio; the samples are already text)
 
 **Gate:** bill reading ≥ 95% of lines correct on the 6 sample bills; all 8 voice samples parsed.
+**Passed 2026-12-11 (the agent part):** bills 34/35 lines = 97% (the miss, an expiry year, is now flagged by a
+date check); voice samples 8/8.
 
 ## Phase 5 — Dashboard (week 6)
 
-- [ ] Live dashboard: stock, expiry, reorder list, fast/slow movers, wastage ₹, orders
+- [x] Live dashboard: stock value, out / low, expiry, sales, approvals, orders; "what to order" list (2026-12-11)
+- [x] Stock page refreshing every 3 s; counter Billing page (stock drops at once); Supplier bills page
+- [ ] Fast / slow movers chart, wastage ₹ trend
+
+## Owner's list (2026-12-12): reorder blind spot, units, less typing
+
+- [x] 1. Open-order blind spot: alert even with an order on the way; chase overdue deliveries by supplier
+- [x] 2. Units and prices: purchase unit, sale unit, conversion, cost / selling / MRP checked before saving
+- [x] 2b. Read the shop's own billing software (2026-12-13): `app/importers/` + Import page. Purchase register ->
+      new suppliers, new products and deliveries in one draft; sales register -> bills; closing stock -> report.
+      Products page to add / edit products and supplier phones. `app/db/migrate.py` upgrades shop.db in place.
+      **Check:** 251 pytest tests green; bills eval 35/35; morning brief 10/10 on three runs in a row.
+- [ ] 3. Confirm before any stock change, with undo and a who-changed-what view
+- [ ] 4. Slow-mover status (no sales in 28 days, or more than 60 days of cover)
+- [ ] 5. Less typing: WhatsApp / voice in Telugu, Tamil, Hindi, English; bill photos into purchase entries
+- [ ] Then two weeks in one real shop. Ask it for one real export from its billing software first.
 
 ## First prompt for Claude Code
 

@@ -1,0 +1,5 @@
+Date,Invoice No,Party Name,Item Name,Item Code,Quantity,Unit,Price/Unit,Amount,Payment Type
+30/11/2026,S-1001,Walk-in Customer,Amul Homogenised Toned Milk,V-007,2,Nos,64.00,128.00,UPI
+30/11/2026,S-1001,Walk-in Customer,bb Royal Misri / Sugar/Sakkare Diamond,V-050,1,Nos,30.00,30.00,UPI
+30/11/2026,S-1002,Walk-in Customer,Aashirvaad Select Atta/Godihittu,V-022,1,Nos,300.00,300.00,Cash
+30/11/2026,S-1003,Walk-in Customer,Paan Masala Sweet,V-900,1,Nos,10.00,10.00,Cash

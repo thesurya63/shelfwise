@@ -11,6 +11,10 @@
 -- database always matches this file exactly. Tables are dropped child-first and created
 -- parent-first, because a table can only point at a table that already exists.
 
+DROP TABLE IF EXISTS imported_lines;
+DROP TABLE IF EXISTS external_items;
+DROP TABLE IF EXISTS import_profiles;
+DROP TABLE IF EXISTS drafts;
 DROP TABLE IF EXISTS event_log;
 DROP TABLE IF EXISTS stock_counts;
 DROP TABLE IF EXISTS wastage_log;
@@ -32,7 +36,9 @@ CREATE TABLE suppliers (
     lead_time_days  INTEGER NOT NULL,         -- days from order to delivery
     delivery_days   TEXT,                     -- e.g. 'Mon / Wed / Fri'
     payment_terms   TEXT,
-    rating          REAL                      -- out of 5
+    rating          REAL,                     -- out of 5
+    phone           TEXT,                     -- for chasing late orders; empty until the owner adds it
+    gstin           TEXT                      -- 15-character GST number; matches imported bills exactly
 );
 
 -- The shop's 142 products.
@@ -42,10 +48,15 @@ CREATE TABLE products (
     brand              TEXT,
     category           TEXT,
     sub_category       TEXT,
-    unit               TEXT NOT NULL,         -- pcs, kg or pack
-    mrp_inr            REAL NOT NULL,         -- legal maximum price
-    selling_price_inr  REAL NOT NULL,
-    cost_price_inr     REAL NOT NULL,
+    -- Units: stock is ALWAYS counted in the sale unit. A delivery in purchase units is
+    -- multiplied by units_per_purchase on arrival (1 bag of atta = 25 kg -> +25).
+    sale_unit          TEXT NOT NULL,         -- what the customer buys: pcs, kg, pack
+    purchase_unit      TEXT NOT NULL,         -- what the supplier sells us: bag, carton, crate, or the same as sale_unit
+    units_per_purchase INTEGER NOT NULL DEFAULT 1 CHECK (units_per_purchase >= 1),
+    -- Prices must be real numbers above 0, and never above the legal maximum (MRP).
+    mrp_inr            REAL NOT NULL CHECK (mrp_inr > 0),
+    selling_price_inr  REAL NOT NULL CHECK (selling_price_inr > 0 AND selling_price_inr <= mrp_inr),
+    cost_price_inr     REAL NOT NULL CHECK (cost_price_inr > 0),
     supplier_id        TEXT NOT NULL REFERENCES suppliers(supplier_id),
     shelf_life_days    INTEGER,               -- empty for 30 non-perishables
     is_perishable      INTEGER NOT NULL,      -- 1 = yes, 0 = no (SQLite has no true/false)
@@ -66,7 +77,7 @@ CREATE TABLE sales_lines (
     qty              INTEGER NOT NULL,
     unit_price_inr   REAL NOT NULL,
     line_amount_inr  REAL NOT NULL,
-    payment_mode     TEXT                     -- UPI or Cash
+    payment_mode     TEXT                     -- Cash, UPI, Card or Credit
 );
 
 -- The stock record: one row per product per day.
@@ -156,6 +167,47 @@ CREATE TABLE event_log (
     qty          INTEGER,
     actor        TEXT NOT NULL,               -- who caused it: owner, an agent's name, or loader
     details      TEXT                         -- extra facts as JSON text
+);
+
+-- ------------------------------------------------------------ waiting for the owner (phase 3)
+
+-- Everything an agent wants to DO waits here until the owner says Approve or Skip (ground rule 3).
+-- One draft can hold several lines, e.g. one order per supplier with 8 products in it.
+CREATE TABLE drafts (
+    draft_id    TEXT PRIMARY KEY,             -- e.g. D0001
+    shop_date   TEXT NOT NULL,                -- the AS_OF date it was made
+    kind        TEXT NOT NULL CHECK (kind IN ('purchase_order', 'sale', 'wastage', 'receipt', 'import')),
+    agent       TEXT NOT NULL,                -- which agent made it, e.g. reorder, stock_in
+    title       TEXT NOT NULL,                -- one line for the owner, e.g. 'Order 8 items from SUP01'
+    details     TEXT NOT NULL,                -- JSON: lines, warnings, and why it is blocked (if it is)
+    status      TEXT NOT NULL CHECK (status IN ('Pending', 'Approved', 'Skipped')),
+    decided_by  TEXT,                         -- who approved or skipped it
+    result      TEXT                          -- JSON: what the engine did for each line
+);
+
+-- ------------------------------------------------------------ importing from the shop's own software
+
+-- Which column of a shop's export means what. Saved once per file layout, then reused automatically.
+CREATE TABLE import_profiles (
+    fingerprint TEXT PRIMARY KEY,             -- the export's column names, so the same layout is recognised
+    kind        TEXT NOT NULL CHECK (kind IN ('purchases', 'sales', 'stock')),
+    mapping     TEXT NOT NULL,                -- JSON: {our field: their column name}
+    saved_by    TEXT NOT NULL,
+    shop_date   TEXT NOT NULL
+);
+
+-- "Their item = our product": learned on the first approved import, exact from then on.
+CREATE TABLE external_items (
+    ext_key     TEXT PRIMARY KEY,             -- 'code:V-022' (their item code) or 'name:select atta godihittu'
+    sku_id      TEXT NOT NULL REFERENCES products(sku_id),
+    learned_on  TEXT NOT NULL
+);
+
+-- Every line ever put into an import draft, so the same export imported twice adds nothing.
+CREATE TABLE imported_lines (
+    line_key    TEXT PRIMARY KEY,             -- e.g. 'purchase|annapurna wholesale traders|02/2611/0501|3'
+    draft_id    TEXT NOT NULL REFERENCES drafts(draft_id),
+    shop_date   TEXT NOT NULL
 );
 
 -- Indexes = a book's index for a table: they make common lookups fast.

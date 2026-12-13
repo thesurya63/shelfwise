@@ -29,14 +29,24 @@ def _get_client() -> OpenAI:
     return _client
 
 
-def chat(messages: list[dict], tools: list[dict]) -> dict:
-    """Send the conversation and the tool menu to the model; return its reply as a plain dict."""
+def chat(messages: list[dict], tools: list[dict] | None = None, force_tool: str | None = None) -> dict:
+    """Send the conversation and the tool menu to the model; return its reply as a plain dict.
+
+    tools:       the tool menu; None = plain text answer (e.g. writing the morning brief).
+    force_tool:  make the model answer by calling this one tool. Used to get tidy, structured
+                 answers (e.g. the items in a voice note) instead of free text we'd have to pick apart.
+    """
+    options: dict = {}
+    if tools:
+        options["tools"] = tools
+    if force_tool:
+        options["tool_choice"] = {"type": "function", "function": {"name": force_tool}}
     response = _get_client().chat.completions.create(
         model=config.LLM_MODEL,
         messages=messages,
-        tools=tools,
         temperature=0,                          # same question -> same answer, as far as possible
         extra_body={"usage": {"include": True}},  # ask OpenRouter to report the cost of this call
+        **options,
     )
     message = response.choices[0].message
     usage = response.usage

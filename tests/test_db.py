@@ -97,3 +97,37 @@ def test_loading_twice_gives_the_same_counts(tmp_path):
     load_demo(db_path)
     assert load_demo(db_path) == EXPECTED_ROWS
     assert query_one(db_path, "SELECT COUNT(*) FROM event_log")[0] == 1
+
+
+# ------------------------------------------------------------ units and prices (item 2a)
+
+def test_every_product_has_sale_and_purchase_units(db):
+    db_path, _ = db
+    row = query_one(db_path, """SELECT COUNT(*) AS n, SUM(sale_unit = purchase_unit) AS same,
+                                       MIN(units_per_purchase) AS lo, MAX(units_per_purchase) AS hi FROM products""")
+    assert (row["n"], row["same"], row["lo"], row["hi"]) == (142, 142, 1, 1)   # demo: buy and sell 1 to 1
+    kinds = query_one(db_path, "SELECT GROUP_CONCAT(DISTINCT sale_unit) AS u FROM products")["u"]
+    assert set(kinds.split(",")) == {"pcs", "kg", "pack"}
+
+
+def test_suppliers_have_an_empty_phone_until_added(db):
+    db_path, _ = db
+    assert query_one(db_path, "SELECT COUNT(*) AS n FROM suppliers WHERE phone IS NULL")["n"] == 6
+
+
+@pytest.mark.parametrize("change", [
+    "selling_price_inr = mrp_inr + 1",      # above MRP is illegal
+    "cost_price_inr = 0",                   # a price must be filled in
+    "selling_price_inr = 0",
+    "units_per_purchase = 0",               # 1 bag can't hold 0 kg
+])
+def test_database_refuses_bad_units_and_prices(db, tmp_path, change):
+    import shutil
+    db_path = tmp_path / "copy.db"
+    shutil.copy(db[0], db_path)
+    conn = connect(db_path)
+    try:
+        with pytest.raises(sqlite3.IntegrityError):
+            conn.execute(f"UPDATE products SET {change} WHERE sku_id = 'KS022'")
+    finally:
+        conn.close()

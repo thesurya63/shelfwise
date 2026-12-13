@@ -32,9 +32,22 @@ LOAD_ORDER: list[tuple[str, str]] = [
     ("stock_counts.csv", "stock_counts"),
 ]
 
+# The demo CSVs (read-only) still use the old column name and have no purchase units.
+# Rename on the way in, and give every product "buy and sell in the same unit, 1 to 1".
+COLUMN_RENAMES: dict[str, dict[str, str]] = {"products": {"unit": "sale_unit"}}
+
+
+def fill_defaults(df: pd.DataFrame, table: str) -> pd.DataFrame:
+    """Rename old CSV columns and fill new columns the CSV doesn't have (see COLUMN_RENAMES)."""
+    df = df.rename(columns=COLUMN_RENAMES.get(table, {}))
+    if table == "products":
+        df["purchase_unit"] = df["sale_unit"]          # until the owner says otherwise
+        df["units_per_purchase"] = 1
+    return df
+
 
 def create_schema(conn: sqlite3.Connection) -> None:
-    """Run schema.sql: drop any old tables and create all 10 empty ones."""
+    """Run schema.sql: drop any old tables and create all 14 empty ones."""
     conn.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
 
 
@@ -49,7 +62,7 @@ def load_table(conn: sqlite3.Connection, csv_name: str, table: str, data_dir: Pa
     Only columns the table has are kept, so extra CSV columns (like days_to_expiry)
     are dropped, and columns the CSV lacks (like wastage_id) are filled in by SQLite.
     """
-    df = pd.read_csv(data_dir / csv_name)
+    df = fill_defaults(pd.read_csv(data_dir / csv_name), table)
     columns = [c for c in table_columns(conn, table) if c in df.columns]
     df = df[columns]
 

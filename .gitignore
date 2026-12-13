@@ -8,6 +8,7 @@
 
 # Generated files: rebuilt from data/ by app/db/load_demo.py
 app/db/shop.db
+app/db/shop.db.bak
 logs/
 
 # Python and pytest caches

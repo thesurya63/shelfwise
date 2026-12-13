@@ -75,3 +75,29 @@ FESTIVAL_DAYS_BEFORE: int = 9
 OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
 LLM_MODEL: str = os.getenv("OPENROUTER_MODEL") or "anthropic/claude-haiku-5.5"
 SHOP_NAME: str = "Sri Balaji Kirana Stores"
+
+# ---------------------------------------------------------------- agents (phase 3)
+# Expiry alerts: perishables (milk, bread) are warned 3 days ahead, because they normally live
+# only a few days. Packaged goods are warned 7 days ahead: a packet that close to its date is
+# unusual and sells slowly, so it needs moving to the front or a discount.
+EXPIRY_ALERT_DAYS_PERISHABLE: int = 3
+EXPIRY_ALERT_DAYS_OTHER: int = 7
+
+# Festival planning: sales groups that sold at least this many times their normal pace before
+# the last festival are named in the brief as "stock up before the next one".
+FESTIVAL_LIFT_HIGHLIGHT: float = 2.0
+
+# The language the morning brief is written in (the owner can also chat in any language).
+OWNER_LANGUAGE: str = os.getenv("OWNER_LANGUAGE") or "English"
+
+# Bill reading: a line's qty x rate may differ from its printed amount by rounding only.
+BILL_AMOUNT_TOLERANCE_INR: float = 0.5
+
+# ------------------------------------------------------------ importing from the shop's software
+# A new supplier found in an import gets this delivery time until the owner changes it.
+NEW_SUPPLIER_LEAD_DAYS: int = 2
+# A new product whose export has no MRP: suggest selling price = cost x (1 + this margin). Shown as a
+# warning, so the owner checks it before approving.
+IMPORT_SUGGESTED_MARGIN: float = 0.15
+# A new product is marked perishable if its expiry is this many days or fewer after delivery.
+IMPORT_PERISHABLE_DAYS: int = 30

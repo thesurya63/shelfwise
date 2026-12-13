@@ -10,5 +10,12 @@ python-dotenv==1.2.4  # reads secrets and settings from .env
 # Phase 2 — Owner Assistant
 openai==3.66.0        # talks to OpenRouter (which speaks the OpenAI format) to reach Claude
 
-# Added in later phases, when first used:
-# langgraph (phase 3), fastapi (WhatsApp webhook)
+# Phase 3 — agent chain and web app
+langgraph==1.3.2          # the orchestrator graph (app/orchestrator/graph.py)
+fastapi==0.167.0          # the web server (app/web/server.py)
+uvicorn==0.56.0           # runs the web server
+python-multipart==0.0.34  # lets the web server receive uploaded bill photos
+httpx==0.29.0             # used by FastAPI's test client in tests/test_orchestrator.py
+
+# Importing exports from the shop's own billing software
+openpyxl==3.1.5           # reads .xlsx exports (app/importers/read_file.py)

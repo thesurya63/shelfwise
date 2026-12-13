@@ -12,9 +12,11 @@ from app.db.connection import connect
 from app.db.load_demo import load_demo
 from app.engine.orders import (
     approve_purchase_order,
+    chase_list,
     draft_purchase_order,
     overdue_orders,
     reorder_candidates,
+    short_while_on_order,
     skip_purchase_order,
     suggested_order_qty,
     supplier_lateness,
@@ -131,3 +133,37 @@ def test_every_step_is_logged(db):
         conn.close()
     assert [tuple(r) for r in rows] == [("po_drafted", "reorder_agent"), ("po_approved", "owner")]
     assert one(db, "SELECT COUNT(*) FROM event_log")[0] == before + 2
+
+
+# ------------------------------------------------------------ alerts an open order must not hide
+
+def test_out_of_stock_still_alerts_with_an_order_pending(db):
+    """Milk (KS001) is empty and sells 27 a day. Ordering it must not silence the alert."""
+    assert "KS001" not in {r["sku_id"] for r in short_while_on_order(db_path=db)}   # no order yet
+    po = draft_purchase_order("KS001", actor="test", db_path=db)
+    approve_purchase_order(po["po_id"], db_path=db)
+    milk = next(r for r in short_while_on_order(db_path=db) if r["sku_id"] == "KS001")
+    assert (milk["status"], milk["on_hand"], milk["po_id"], milk["po_status"]) == ("out", 0, po["po_id"], "Open")
+    assert milk["sales_per_day"] == 27.0 and not milk["overdue"]
+    # empty shelf, so every day until delivery is lost sales: 27 x days until due
+    assert milk["shortfall_units"] == 27 * milk["days_until_due"] > 0
+
+
+def test_short_list_only_holds_out_or_low_products_with_an_order(loaded_db):
+    rows = short_while_on_order(db_path=loaded_db)
+    assert len(rows) == 18                                    # the 18 "already ordered" on the dashboard
+    assert all(r["status"] in ("out", "low") and r["po_id"] for r in rows)
+    assert [r["on_hand"] for r in rows] == sorted(r["on_hand"] for r in rows)   # emptiest first
+
+
+def test_overdue_order_becomes_a_chase_by_supplier_name(loaded_db):
+    chases = chase_list(db_path=loaded_db)
+    assert [c["supplier_name"] for c in chases] == ["Coastal Beverages"]
+    order = chases[0]["orders"][0]
+    assert (order["po_id"], order["product_name"], order["qty"], order["days_late"]) == ("PO02769", "Thums Up", 12, 3)
+    assert chases[0]["message"] == "Call Coastal Beverages about PO02769 (Thums Up, 12 units, 3 days late)"
+
+
+def test_nothing_to_chase_before_the_due_date(loaded_db):
+    from datetime import date
+    assert chase_list(as_of=date(2026, 11, 27), db_path=loaded_db) == []      # due 27 Nov: not late yet

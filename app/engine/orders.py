@@ -55,7 +55,7 @@ def overdue_orders(as_of: date | None = None, db_path: Path | None = None) -> li
     """Open orders whose expected delivery date is before today (owner question Q05)."""
     today = _today(as_of)
     rows = _rows(
-        """SELECT o.*, s.supplier_name, julianday(?) - julianday(o.expected_date) AS days_late
+        """SELECT o.*, s.supplier_name, s.phone, julianday(?) - julianday(o.expected_date) AS days_late
            FROM purchase_orders o JOIN suppliers s ON s.supplier_id = o.supplier_id
            WHERE o.status IN ('Open', 'Overdue') AND o.expected_date < ?
            ORDER BY o.expected_date, o.po_id""",
@@ -90,6 +90,81 @@ def supplier_lateness(as_of: date | None = None, db_path: Path | None = None) ->
             "unreliable": share >= config.LATE_SUPPLIER_SHARE,
         })
     return result
+
+
+# ------------------------------------------------------------ alerts an open order must not hide
+# A pending order stops us from ordering twice, but it must not silence the alarm: the shelf
+# can be empty today and the delivery can still be days away, or already late.
+
+def short_while_on_order(as_of: date | None = None, db_path: Path | None = None) -> list[dict]:
+    """Products that are out or low AND already have a pending order (Draft, Open or Overdue).
+
+    For each: units left, sales per day, the order, days until it is due, and the units customers
+    will likely ask for and not find before it arrives (shortfall). Emptiest shelf first.
+    """
+    today = _today(as_of)
+    pending: dict[str, list[sqlite3.Row]] = {}
+    for o in _rows(f"""SELECT o.*, s.supplier_name FROM purchase_orders o
+                       JOIN suppliers s ON s.supplier_id = o.supplier_id
+                       WHERE o.status IN {PENDING_STATUSES} ORDER BY o.expected_date, o.po_id""", (), db_path):
+        pending.setdefault(o["sku_id"], []).append(o)
+
+    result = []
+    for item in at_or_below_reorder_point(today, db_path):
+        sku = item["sku_id"]
+        if sku not in pending:
+            continue                       # no order yet: the normal reorder agent handles it
+        first = pending[sku][0]            # the earliest delivery is the one that refills the shelf
+        speed = sales_velocity(sku, as_of=today, db_path=db_path)
+        days_until = (date.fromisoformat(first["expected_date"]) - today).days
+        # Days we keep selling from the shelf before the truck comes: today up to the day before
+        # delivery. If the order is already late we can't count days, so the shortfall is per day.
+        selling_days = max(days_until, 0)
+        shortfall = max(0.0, speed * selling_days - item["stock"])
+        result.append({
+            "sku_id": sku, "product_name": item["product_name"],
+            "on_hand": item["stock"], "reorder_level": item["reorder_level"],
+            "status": "out" if item["stock"] == 0 else "low",
+            "sales_per_day": round(speed, 2),
+            "po_id": first["po_id"], "po_status": first["status"], "order_qty": first["qty"],
+            "supplier_id": first["supplier_id"], "supplier_name": first["supplier_name"],
+            "expected_date": first["expected_date"], "days_until_due": days_until,
+            "overdue": days_until < 0,
+            "shortfall_units": math.ceil(round(shortfall, 6)),
+            "other_pending": [o["po_id"] for o in pending[sku][1:]],
+        })
+    return sorted(result, key=lambda r: (r["on_hand"], -r["sales_per_day"], r["sku_id"]))
+
+
+def chase_list(as_of: date | None = None, db_path: Path | None = None) -> list[dict]:
+    """Overdue orders grouped by supplier, so the owner knows whom to call and about what.
+
+    Each supplier gets its overdue orders (product, qty, days late, units left on the shelf now).
+    The most urgent supplier comes first: an empty shelf before a low one, then most days late.
+    """
+    today = _today(as_of)
+    by_supplier: dict[str, dict] = {}
+    for o in overdue_orders(today, db_path):
+        product = _rows("SELECT product_name FROM products WHERE sku_id = ?", (o["sku_id"],), db_path)[0]
+        line = {
+            "po_id": o["po_id"], "sku_id": o["sku_id"], "product_name": product["product_name"],
+            "qty": o["qty"], "date_ordered": o["date_ordered"], "expected_date": o["expected_date"],
+            "days_late": o["days_late"], "on_hand": stock_on(o["sku_id"], today, db_path),
+        }
+        group = by_supplier.setdefault(o["supplier_id"], {
+            "supplier_id": o["supplier_id"], "supplier_name": o["supplier_name"], "phone": o["phone"],
+            "orders": []})
+        group["orders"].append(line)
+
+    for g in by_supplier.values():
+        g["orders"].sort(key=lambda x: (x["on_hand"], -x["days_late"]))
+        g["most_days_late"] = max(x["days_late"] for x in g["orders"])
+        g["any_shelf_empty"] = any(x["on_hand"] == 0 for x in g["orders"])
+        g["message"] = f"Call {g['supplier_name']} about " + "; ".join(
+            f"{x['po_id']} ({x['product_name']}, {x['qty']} units, {x['days_late']} days late)"
+            for x in g["orders"])
+    return sorted(by_supplier.values(),
+                  key=lambda g: (not g["any_shelf_empty"], -g["most_days_late"], g["supplier_id"]))
 
 
 # ------------------------------------------------------------ how much to order

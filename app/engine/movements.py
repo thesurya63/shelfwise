@@ -1,4 +1,4 @@
-"""The only code allowed to change stock: record a sale, a delivery (receipt) or wastage.
+"""The only code allowed to change stock: record a sale, a counter bill, a delivery (receipt) or wastage.
 
 Ground rule 2: agents never write to the database themselves; they call these functions.
 Each function is one transaction — every table it touches changes together, or none do —
@@ -12,6 +12,7 @@ import sqlite3
 
 from app import config
 from app.db.connection import connect
+from app.engine.reports import format_inr
 
 
 # ------------------------------------------------------------ helpers
@@ -112,6 +113,34 @@ def _check_qty(qty: int) -> None:
 
 # ------------------------------------------------------------ the three changes
 
+def _sell(conn: sqlite3.Connection, sku: str, qty: int, actor: str, bill: str, day: date,
+          unit_price: float | None = None, payment_mode: str | None = None) -> dict:
+    """Sell one line inside an open transaction: stock down, bill line added, change logged.
+
+    Shared by apply_sale (one line) and apply_bill (a counter bill with many lines).
+    """
+    _check_qty(qty)
+    product = _product(conn, sku)
+    row = _day_row(conn, sku, day)
+    if qty > row["closing_qty"]:
+        raise ValueError(f"Can't sell {qty} of {sku}: only {row['closing_qty']} on the shelf")
+
+    price = product["selling_price_inr"] if unit_price is None else unit_price
+    line_id = next_id(conn, "sales_lines", "line_id", "L", 7)
+    conn.execute(
+        "UPDATE daily_stock SET sold_qty = sold_qty + ?, closing_qty = closing_qty - ? "
+        "WHERE date = ? AND sku_id = ?", (qty, qty, day.isoformat(), sku))
+    batches = _take_from_batches(conn, sku, qty)
+    conn.execute(
+        "INSERT INTO sales_lines (line_id, bill_id, date, time, sku_id, qty, unit_price_inr, "
+        "line_amount_inr, payment_mode) VALUES (?, ?, ?, NULL, ?, ?, ?, ?, ?)",
+        (line_id, bill, day.isoformat(), sku, qty, price, round(price * qty, 2), payment_mode))
+    details = {"bill_id": bill, "line_id": line_id, "unit_price_inr": price, "batches": batches}
+    log_event(conn, "sale", sku, qty, actor, details, day)
+    return {"sku_id": sku, "product_name": product["product_name"], "qty": qty,
+            "closing_qty": row["closing_qty"] - qty, **details}
+
+
 def apply_sale(sku: str, qty: int, actor: str, unit_price: float | None = None, bill_id: str | None = None,
                as_of: date | None = None, db_path: Path | None = None) -> dict:
     """Record a sale of `qty` units: stock goes down, a bill line is added, the change is logged.
@@ -125,28 +154,43 @@ def apply_sale(sku: str, qty: int, actor: str, unit_price: float | None = None, 
     conn = connect(db_path or config.DB_PATH)
     try:
         with conn:  # one transaction: commit if everything works, undo everything if anything fails
-            product = _product(conn, sku)
-            row = _day_row(conn, sku, day)
-            if qty > row["closing_qty"]:
-                raise ValueError(f"Can't sell {qty} of {sku}: only {row['closing_qty']} on the shelf")
-
-            price = product["selling_price_inr"] if unit_price is None else unit_price
             bill = bill_id or next_id(conn, "sales_lines", "bill_id", f"VOICE-{day.isoformat()}-", 3)
-            line_id = next_id(conn, "sales_lines", "line_id", "L", 7)
-
-            conn.execute(
-                "UPDATE daily_stock SET sold_qty = sold_qty + ?, closing_qty = closing_qty - ? "
-                "WHERE date = ? AND sku_id = ?", (qty, qty, day.isoformat(), sku))
-            batches = _take_from_batches(conn, sku, qty)
-            conn.execute(
-                "INSERT INTO sales_lines (line_id, bill_id, date, time, sku_id, qty, unit_price_inr, "
-                "line_amount_inr, payment_mode) VALUES (?, ?, ?, NULL, ?, ?, ?, ?, NULL)",
-                (line_id, bill, day.isoformat(), sku, qty, price, round(price * qty, 2)))
-            details = {"bill_id": bill, "line_id": line_id, "unit_price_inr": price, "batches": batches}
-            log_event(conn, "sale", sku, qty, actor, details, day)
+            line = _sell(conn, sku, qty, actor, bill, day, unit_price)
     finally:
         conn.close()
-    return {"sku_id": sku, "qty": qty, **details}
+    return {k: line[k] for k in ("sku_id", "qty", "bill_id", "line_id", "unit_price_inr", "batches")}
+
+
+PAYMENT_MODES = ("Cash", "UPI", "Card", "Credit")   # Credit = the customer pays later (khata)
+
+
+def apply_bill(lines: list[dict], actor: str = "counter", payment_mode: str = "Cash",
+               as_of: date | None = None, db_path: Path | None = None) -> dict:
+    """Bill a customer at the counter: every line sold at the shelf price, all in ONE transaction.
+
+    The shop owner (or cashier) makes this bill themselves, so it isn't an agent draft: it changes
+    stock at once. If any line is refused (e.g. 3 asked, only 2 on the shelf), the WHOLE bill is
+    undone, so a half-saved bill can never happen.
+    lines: [{"sku_id": "KS007", "qty": 2}, ...]; a line may carry its own "unit_price_inr" (a bill
+    imported from the shop's software keeps the price it was really sold at).
+    """
+    if not lines:
+        raise ValueError("A bill needs at least one line")
+    if payment_mode not in PAYMENT_MODES:
+        raise ValueError(f"Payment must be one of {', '.join(PAYMENT_MODES)}, got {payment_mode!r}")
+    day = as_of or config.AS_OF
+    conn = connect(db_path or config.DB_PATH)
+    try:
+        with conn:
+            bill = next_id(conn, "sales_lines", "bill_id", "BL", 6)
+            sold = [_sell(conn, line["sku_id"], line["qty"], actor, bill, day,
+                          unit_price=line.get("unit_price_inr"), payment_mode=payment_mode)
+                    for line in lines]
+    finally:
+        conn.close()
+    total = round(sum(line["qty"] * line["unit_price_inr"] for line in sold), 2)
+    return {"bill_id": bill, "date": day.isoformat(), "payment_mode": payment_mode, "lines": sold,
+            "total_inr": total, "total_text": format_inr(total)}
 
 
 def apply_receipt(sku: str, qty: int, unit_cost: float, supplier_id: str, actor: str,
