@@ -46,6 +46,11 @@ app/
     trends.py          READ ONLY: sales_per_day, sales_lift, festival_lift (festival dates in config)
     reports.py         READ ONLY owner summaries: daily_sales, top_sellers, wastage_for_month,
                        format_inr (₹1,23,456.00), parse_day ('yesterday' -> date)
+    outcomes.py        READ ONLY checker: were the agents right? stock_outs (lost sales ₹), score_warnings
+                       (catch rate, days early, false alarms, ₹ caught) on either list of a scheduler
+                       replay (all flagged / top told), delivery_outcomes
+    risk.py            READ ONLY ₹ at risk per warning: days_until_refill, money_at_risk,
+                       ranked_warnings (5 'empty now' + 10 'running out soon' told, the rest 'watch')
     catalog.py         READ ONLY: find_products('Sun Lite oil') -> KS041 (word matching);
                        best_match() picks ONE product for agents (brand, bill price, stock, best seller)
     products.py        add / edit a product (units, conversion, prices checked first; logged with
@@ -75,12 +80,16 @@ app/
     expiry_waste.py    night: near-expiry alerts, removal draft for expired batches, month's wastage (no AI)
     data_checker.py    night: shelf-count gaps, above-MRP sales, duplicate bill lines (no AI)
     insights.py        night: yesterday's sales, dead stock, festival lesson (no AI)
-    morning_brief.py   collects the four, AI writes one short message (plain version if AI is down)
+    morning_brief.py   opens with 'money at risk' (risk.py: 5 empty + 10 running out, ₹ and next step each),
+                       collects the four, AI writes one short message (plain version if AI is down)
     sales_sync.py      AI reads "bees doodh bike" -> code matches products -> sale / wastage draft
     stock_in.py        AI reads a bill photo -> code matches lines, checks sums & dates -> receipt draft
   orchestrator/
     graph.py           LangGraph: handle(event) -> router -> agent -> reply; approve/skip -> approval gate;
                        counter_bill -> movements.apply_bill (the owner's own sale, no draft needed)
+    scheduler.py       the alarm clock: run_day() runs the night agents + brief and logs 'loop_run';
+                       run_range() replays past mornings on rewound copies (never sees the future,
+                       never touches shop.db) and saves them to logs/replay_<start>_<end>.json
   channels/
     console.py         chat in the terminal (phase 2)
     whatsapp_cloud.py  real WhatsApp Cloud API (later: needs a Meta developer account)
@@ -108,10 +117,16 @@ tests/
   test_tools.py        every owner question's numbers are in a tool result; tools never write
   test_owner_assistant.py  agent loop with a FAKE model (no API cost)
   test_drafts.py       approval gate: nothing changes until approve; change qty; skip; blocked; logged
-  test_night_agents.py every planted scenario reaches the brief through the right agent
+  test_night_agents.py every planted scenario reaches the brief through the right agent; brief opens
+                       with money at risk (₹4,405 on 15 products on 30 Nov, next step per product)
   test_sales_sync.py   product matching and sale / wastage drafts
   test_stock_in.py     all 35 sample bill lines match; duplicate bills blocked; sums and dates checked
   test_orchestrator.py graph routing and the web server (fake model)
+  test_scheduler.py    replay can't see the future or change shop.db; 30 Nov replay = real night; run is logged;
+                       each morning keeps both lists (all warned, top 10 told) with ₹ at risk
+  test_outcomes.py     hand-checked cases: bread warned 16 Nov, out 17 Nov; false alarm; already out; deliveries;
+                       list A vs list B on the same mornings; ₹ caught
+  test_risk.py         30 Nov: milk ₹891 at risk, biscuits ₹0 'watch'; 5 empty + 10 soon = ₹4,405 of ₹4,884
   test_overview.py     counter bill lowers stock at once (8 -> 6), all-or-nothing; stock list; what to order
   test_products.py     product / supplier checks: units, prices, MRP, GSTIN, phone, logging
   test_migrate.py      an old-layout shop.db is upgraded with every row kept; twice = no change

@@ -20,6 +20,9 @@ python -m evals.run_morning_brief     # brief catches all 10 planted problems (~
 python -m evals.run_voice_notes       # 8 owner messages in 4 languages (~$0.002)
 python -m evals.run_bills             # 6 supplier bill photos, gate 95% of lines (~$0.004)
 python -m app.db.migrate              # upgrade an existing shop.db to the latest tables, keeping its data
+python -m app.orchestrator.scheduler  # tonight's run: agents + brief + drafts, logged (schedule it nightly)
+python -m app.orchestrator.scheduler --replay 2026-11-01 2026-11-29   # replay past mornings, free, to logs/
+python -m app.engine.outcomes logs/replay_2026-11-01_2026-11-29.json   # score it: caught, false alarms, lost ₹
 python -m scripts.make_import_samples # remake the sample billing-software exports in tests/samples/
 ```
 

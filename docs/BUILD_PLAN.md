@@ -74,6 +74,22 @@ date check); voice samples 8/8.
 - [ ] 3. Confirm before any stock change, with undo and a who-changed-what view
 - [ ] 4. Slow-mover status (no sales in 28 days, or more than 60 days of cover)
 - [ ] 5. Less typing: WhatsApp / voice in Telugu, Tamil, Hindi, English; bill photos into purchase entries
+- [ ] 6. Close the agent loop (2026-12-14): clock -> sense -> think -> draft -> tell -> owner -> act -> check -> learn
+  - [x] `orchestrator/scheduler.py`: nightly run logged as 'loop_run'; replay of past mornings (time machine)
+  - [x] `engine/outcomes.py`: score the replay against what really happened (stock-outs warned, days early)
+        November result: 201 stock-outs, all warned ahead; 73% false alarms; about ₹84,442 of sales lost.
+  - [x] `engine/risk.py`: ₹ at risk per warning; 30 Nov: 38 of 58 warnings are ₹0, top 10 hold 81% of the ₹
+  - [x] Scheduler keeps both lists each morning: warned_skus (all, ~57) and told_skus (top 10 by ₹ at risk)
+  - [x] Checker scores either list and adds '₹ caught'. November, A (all) vs B (top 10 by ₹):
+        57 vs 10 warnings a morning; false alarms 73% vs 26%; lost ₹ warned 100% vs 76% (₹84,442 vs ₹64,430).
+        B is mostly 'already empty' alarms (170 of 270); it misses ₹20,012, e.g. Sun Lite oil, atta.
+  - [x] Warn before the shelf is empty: separate places for 5 'empty now' + 10 'running out soon'.
+        November: ~14 warnings a morning; 84% of lost ₹ warned (₹70,701); false alarms 32%;
+        175 warnings came true before the shelf emptied (was 74). 'Busy day' sales tried, did worse.
+  - [x] Morning brief opens with 'Money at risk': total ₹, Empty now (5), Running out soon (10), each with
+        its ₹ and next step (draft to approve / order due / supplier to call)
+  - [ ] Dashboard: money-at-risk panel on top, 'watch' products listed below
+  - [ ] After approval: supplier message drafted, sent on a second yes (console first, WhatsApp in phase 4)
 - [ ] Then two weeks in one real shop. Ask it for one real export from its billing software first.
 
 ## First prompt for Claude Code

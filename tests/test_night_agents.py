@@ -4,6 +4,8 @@ Each planted test scenario (SC01-SC10) must reach the brief through the right ag
 Run with:   python -m pytest tests/test_night_agents.py -v
 """
 
+from datetime import date
+
 import pytest
 
 from app.agents import morning_brief
@@ -112,3 +114,36 @@ def test_write_brief_uses_the_model_and_falls_back(night):
 
     fallback = morning_brief.write_brief(list(r.values()), broken, db)
     assert not fallback["used_ai"] and fallback["text"] == fallback["plain"]
+
+
+# ------------------------------------------------------------ money at risk, first in the brief
+
+def test_brief_opens_with_money_at_risk(night):
+    db, r = night
+    plain = morning_brief.plain_brief(list(r.values()), db)
+    lines = plain.splitlines()
+    assert lines[2] == "[Money At Risk]"
+    assert lines[3] == ("- Money at risk today: about ₹4,405.00 of sales on 15 products "
+                        "(43 more low products are on the dashboard).")
+    assert plain.index("[Money At Risk]") < plain.index("[Reorder]")
+
+
+def test_money_at_risk_puts_each_product_in_its_group_with_its_next_step(night):
+    db, _ = night
+    lines = morning_brief.money_at_risk_lines(db_path=db)
+    empty, soon = lines.index("Empty now:"), lines.index("Running out soon:")
+    assert len(lines[empty + 1:soon]) == 5 and len(lines[soon + 1:]) == 10
+    assert lines[empty + 1] == ("- Fresh Toned Milk: 0 left, about ₹891.00 of sales at risk; "
+                                "in draft D0001: approve it")
+    assert "- Fresh Natural Thick Curd: 1 left, about ₹604.00" in "\n".join(lines[soon + 1:])
+    assert any(l.endswith("order PO02712 due today") for l in lines)          # Hand Wash, truck due today
+    assert not any("20-20 Nice Biscuits" in l for l in lines)                 # ₹0 at risk: dashboard only
+
+
+def test_a_late_order_tells_the_owner_whom_to_call():
+    row = {"sku_id": "KS200", "po_id": "PO9", "expected_date": "2026-11-27"}
+    late = {"PO9": {"days_late": 3, "supplier_name": "Coastal Beverages"}}
+    step = morning_brief._next_step(row, {}, late, date(2026, 11, 30))
+    assert step == "order PO9 is 3 days late: call Coastal Beverages"
+    no_order = {"sku_id": "KS200", "po_id": None, "expected_date": None}
+    assert morning_brief._next_step(no_order, {}, {}, date(2026, 11, 30)) == "nothing ordered yet"

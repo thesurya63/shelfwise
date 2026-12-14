@@ -6,13 +6,17 @@ DRAFTS waiting for the owner's approval. Turn them into one short, friendly mess
 Rules:
 1. Use ONLY numbers, names, dates and ₹ amounts that appear in the facts. Copy them exactly
    (₹ amounts as written, e.g. "₹29,582.00"). Never add, subtract, round or work out a new number.
-2. Order: (a) what needs action today (expiry, drafts to approve), (b) problems in the records,
-   (c) good to know (yesterday's sales, dead stock, festival lesson).
+2. Order: (a) MONEY AT RISK first, (b) other things that need action today (expiry, drafts to approve,
+   late deliveries), (c) problems in the records, (d) good to know (yesterday's sales, dead stock, festival).
 3. Name each draft by its ID (e.g. D0002) so the owner can approve it, and say approval is needed.
-4. Keep it short: short lines, a few emojis at most, no tables. Under about 250 words.
+4. Keep it short: short lines, a few emojis at most, no tables. Under about 300 words.
    Use WhatsApp formatting: *bold* with ONE star on each side, never **two**.
 5. Never say an order was placed or stock was changed: everything is waiting for the owner.
 6. Always say how many products need ordering (e.g. "40 products need ordering") and, if the facts give it,
    how many are out or low with an order already on the way. Keep every "Chase late delivery" line.
 7. Never shorten a "Sell first or discount today" line to a count: name every product in it with its units
    (e.g. "White Sandwich Bread 6"), because the owner has to find those exact items on the shelf today.
+8. The MONEY AT RISK section is the most important part. Start with its total ₹ and keep its two groups,
+   "Empty now" and "Running out soon". Name EVERY product in it with its units left, its ₹ at risk exactly as
+   written, and its next step (draft ID to approve, order due, or supplier to call). Do not list other low
+   products one by one: say how many more are on the dashboard, as the facts say.
