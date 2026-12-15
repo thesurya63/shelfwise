@@ -38,5 +38,21 @@ Pages.dashboard = {
         <td class="num">${r.reorder_level}</td><td class="num">${r.days_of_cover ?? "–"}</td><td>${statusBadge(r.status)}</td>
         <td>${statusBadge(noteTone(r), r.note)}</td></tr>`).join("") || `<tr><td colspan="6" class="empty">Nothing here.</td></tr>`);
     drawFeed($("dashfeed"), d.movements);
+    drawAgentLine(await api("/api/last-run"));
   },
 };
+
+// "Agents last ran" line: shows the owner the agents are alive and working by themselves.
+function drawAgentLine(r) {
+  const day = iso => new Date(iso + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  const when = r.last ? new Date(r.last.recorded_at).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" }) : "";
+  const who = r.last && r.last.by === "button" ? "you pressed Morning brief" : "by itself";
+  const last = r.last ? `🤖 Agents last ran for <b>${day(r.last.shop_date)}</b> at ${safe(when)} (${who}), ${r.last.drafts_made} new drafts`
+                      : "🤖 The agents have not run yet for this shop";
+  const waiting = r.pending_drafts ? ` · <a href="#approvals"><b>${r.pending_drafts} waiting for your approval</b></a>` : "";
+  const next = !r.clock_on ? " · nightly clock is off: press ☀️ Morning brief"
+             : r.ran_today ? ` · next run: tomorrow from ${safe(r.run_at)}`
+             : r.due_now ? ` · today's run is due: starting within a few minutes`
+             : ` · next run: today from ${safe(r.run_at)}`;
+  $("agentline").innerHTML = last + waiting + `<small>${next}</small>`;
+}

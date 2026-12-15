@@ -72,6 +72,8 @@ date check); voice samples 8/8.
       Products page to add / edit products and supplier phones. `app/db/migrate.py` upgrades shop.db in place.
       **Check:** 251 pytest tests green; bills eval 35/35; morning brief 10/10 on three runs in a row.
 - [ ] 3. Confirm before any stock change, with undo and a who-changed-what view
+  - [x] `engine/history.py`: who-changed-what list + undo one change (same day, once, never erasing)
+  - [x] History page in the app with an Undo button and a confirm box
 - [ ] 4. Slow-mover status (no sales in 28 days, or more than 60 days of cover)
 - [ ] 5. Less typing: WhatsApp / voice in Telugu, Tamil, Hindi, English; bill photos into purchase entries
 - [ ] 6. Close the agent loop (2026-12-14): clock -> sense -> think -> draft -> tell -> owner -> act -> check -> learn
@@ -89,6 +91,10 @@ date check); voice samples 8/8.
   - [x] Morning brief opens with 'Money at risk': total ₹, Empty now (5), Running out soon (10), each with
         its ₹ and next step (draft to approve / order due / supplier to call)
   - [ ] Dashboard: money-at-risk panel on top, 'watch' products listed below
+  - [x] `orchestrator/clock.py`: runs the night once every real calendar day from 6:00, catches up, never
+        twice a day; the button doesn't block it (owner's change, 2026-12-15)
+  - [x] Clock switched on in the app (CLOCK=off turns it off); the button and the clock share one run path
+        (scheduler.run_day, logged with who started it); dashboard shows 'Agents last ran ... next run'
   - [ ] After approval: supplier message drafted, sent on a second yes (console first, WhatsApp in phase 4)
 - [ ] Then two weeks in one real shop. Ask it for one real export from its billing software first.
 

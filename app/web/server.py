@@ -15,6 +15,7 @@ Addresses ("endpoints") the page uses:
     POST /api/counter-bill          owner bills a customer at the counter -> stock goes down at once
     GET  /api/deliveries            past supplier deliveries (the Supplier bills page)
     GET  /api/brief                 the last morning brief (POST /api/brief makes a new one)
+    GET  /api/last-run              when the agents last ran (clock or button) and what is waiting
     POST /api/message               owner's chat message      -> question / sale / wastage
     POST /api/bill                  uploaded bill photo       -> Stock-In draft
     GET  /api/demo-bills            the 6 sample bills;  GET /api/demo-bills/{name} shows one
@@ -23,13 +24,20 @@ Addresses ("endpoints") the page uses:
     GET  /api/drafts                drafts waiting for approval
     POST /api/drafts/{id}/approve   owner approves (optionally with changed quantities)
     POST /api/drafts/{id}/skip      owner skips
+    GET  /api/history               who changed what, newest first (filters: day, sku, actor)
+    POST /api/history/{id}/undo     undo ONE change of today (a whole bill, a delivery, wastage, an order)
     POST /api/reset                 reload the demo shop (undo everything done in the app)
     /api/import...                  importing the shop's own software exports   (import_routes.py)
     /api/products, /api/suppliers   the Products page                           (product_routes.py)
 
-On start it first brings shop.db up to date with schema.sql, keeping all data (app/db/migrate.py).
+On start it first brings shop.db up to date with schema.sql, keeping all data (app/db/migrate.py),
+then starts the nightly clock (app/orchestrator/clock.py): from 6:00 the night agents run by themselves
+once per shop day. CLOCK=off in .env turns it off. The clock only starts when the app is started as a
+program, never when tests import this file.
 """
 
+import os
+from datetime import date, datetime
 from pathlib import Path
 
 import uvicorn
@@ -42,8 +50,9 @@ from app import config
 from app.agents import stock_in
 from app.db import migrate
 from app.db.load_demo import load_demo
-from app.engine import drafts, overview
+from app.engine import drafts, history, overview
 from app.llm import chat
+from app.orchestrator import clock, scheduler
 from app.orchestrator.graph import handle
 from app.web import import_routes, product_routes
 
@@ -69,7 +78,9 @@ async def always_fresh_page(request, call_next):
     if request.url.path == "/" or request.url.path.startswith("/static/"):
         response.headers["Cache-Control"] = "no-cache"
     return response
-LAST_BRIEF: dict = {}       # the latest morning brief, kept while the server runs so the popup can show it again
+
+
+CLOCK_ON = False            # set to True when the program starts the nightly clock (see the bottom of this file)
 
 
 class Message(BaseModel):
@@ -190,15 +201,39 @@ def read_demo_bill(name: str) -> dict:
 
 @app.get("/api/brief")
 def last_brief() -> dict:
-    return LAST_BRIEF or {"reply": None}
+    """The latest brief, read from the run log, so it is still there after the app restarts."""
+    last = scheduler.last_run(DB_PATH)
+    if last is None:
+        return {"reply": None}
+    return {"reply": last["brief"], "made_for": last["shop_date"], "by": last.get("by", "scheduler")}
 
 
 @app.post("/api/brief")
 def brief() -> dict:
-    result = _run({"type": "nightly"})
-    LAST_BRIEF.clear()
-    LAST_BRIEF.update({"reply": result["reply"], "usage": result["usage"], "made_for": config.AS_OF.isoformat()})
-    return result
+    """The owner presses "Morning brief": the same night run the clock does (scheduler.run_day), logged
+    as "button". It doesn't stop the clock's own morning run; running again makes no duplicate drafts."""
+    night = scheduler.run_day(config.AS_OF, chat_fn=CHAT_FN, db_path=DB_PATH, by="button")
+    return {"reply": night["brief"], "usage": {"cost_usd": night["cost_usd"]}, "used_ai": night["used_ai"],
+            "drafts": [d["draft_id"] for d in night["drafts"]], "made_for": night["day"]}
+
+
+@app.get("/api/last-run")
+def last_run() -> dict:
+    """For the dashboard's "Agents last ran" line."""
+    last = scheduler.last_run(DB_PATH)
+    last_clock = clock.last_clock_run(DB_PATH)
+    today = config.AS_OF.isoformat()
+    return {
+        "clock_on": CLOCK_ON, "run_at": config.NIGHTLY_RUN_AT.strftime("%H:%M"), "shop_day": today,
+        # The clock's own rule: once every real day from the run time (the button doesn't count).
+        "ran_today": bool(last_clock and last_clock.date() == datetime.now().date()),
+        "due_now": clock.run_is_due(datetime.now(), last_clock),
+        "last": None if last is None else {
+            "shop_date": last["shop_date"], "recorded_at": last["recorded_at"],
+            "by": last.get("by", "scheduler"), "drafts_made": len(last.get("drafts", [])),
+            "used_ai": last.get("used_ai", False)},
+        "pending_drafts": len(drafts.list_drafts("Pending", DB_PATH)),
+    }
 
 
 @app.get("/api/drafts")
@@ -216,14 +251,35 @@ def skip(draft_id: str) -> dict:
     return _run({"type": "skip", "draft_id": draft_id})
 
 
+@app.get("/api/history")
+def change_history(day: str | None = None, sku: str | None = None, actor: str | None = None,
+                   limit: int = 100) -> list[dict]:
+    """day: 'today' for the shop's current day, a date like 2026-11-30, or empty for every day."""
+    shop_day = config.AS_OF if day == "today" else (date.fromisoformat(day) if day else None)
+    return history.history(shop_day, sku or None, actor or None, min(limit, 500), db_path=DB_PATH)
+
+
+@app.post("/api/history/{event_id}/undo")
+def undo_change(event_id: int) -> dict:
+    """The owner confirmed an undo on the History page. Refusals come back as a clear 400."""
+    try:
+        return history.undo(event_id, "owner", db_path=DB_PATH)
+    except ValueError as problem:
+        raise HTTPException(status_code=400, detail=str(problem))
+
+
 @app.post("/api/reset")
 def reset() -> dict:
-    counts = load_demo(DB_PATH or config.DB_PATH)
-    LAST_BRIEF.clear()
+    counts = load_demo(DB_PATH or config.DB_PATH)     # also clears the run log: the clock will run again
     return {"reply": "Demo shop reloaded: every change made in the app is undone.", "rows": counts}
 
 
 if __name__ == "__main__":
     for change in migrate.upgrade(actor="server start"):
         print("Database upgraded:", change)
+    if (os.getenv("CLOCK") or "on").lower() != "off":
+        CLOCK_ON = True
+        clock.start(on_result=lambda r: print("Nightly clock:", r.get("error") or f"ran for {r['day']}, "
+                                              f"{len(r['drafts'])} drafts"))
+        print(f"Nightly clock on: the agents run by themselves from {config.NIGHTLY_RUN_AT:%H:%M} every day.")
     uvicorn.run(app, host="127.0.0.1", port=8000)

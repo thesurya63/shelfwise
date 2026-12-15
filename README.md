@@ -16,6 +16,7 @@ python -m pytest                      # run the tests (plain "pytest" can't find
 python -m app.channels.console        # chat with the shop (needs OPENROUTER_API_KEY); add --debug to see tools + cost
 python -m evals.run_owner_questions   # score the AI on the 7 owner questions (costs about $0.004)
 python -m app.web.server              # the web app: open http://127.0.0.1:8000 (chat, bills, brief, approvals)
+                                       # while it is open, the night agents run by themselves from 06:00
 python -m evals.run_morning_brief     # brief catches all 10 planted problems (~$0.002)
 python -m evals.run_voice_notes       # 8 owner messages in 4 languages (~$0.002)
 python -m evals.run_bills             # 6 supplier bill photos, gate 95% of lines (~$0.004)
@@ -30,6 +31,10 @@ python -m scripts.make_import_samples # remake the sample billing-software expor
 register from Tally / Marg / Busy / Vyapar / GoFrugal / myBillBook as .xlsx or .csv, and read it in. The app
 shows which column it thinks is which (confirm once; it remembers), then makes ONE draft on the Approvals page:
 new suppliers, new products and deliveries, or the day's bills. Nothing changes until you approve.
+
+**Fixing a mistake:** the **History** page lists who changed what. A bill, delivery, wastage entry or order
+made today can be undone there (one click, then confirm). Nothing is erased: the undo is added as its own
+entry, so the history always shows the mistake and who fixed it. Older mistakes need a stock count.
 
 Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases in `docs/BUILD_PLAN.md`.
 

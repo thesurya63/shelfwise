@@ -4,7 +4,7 @@ Keep every setting here so a number is changed in one place only.
 Secrets and per-computer values come from the `.env` file (see `.env.example`).
 """
 
-from datetime import date
+from datetime import date, time
 from pathlib import Path
 import os
 
@@ -86,6 +86,13 @@ EXPIRY_ALERT_DAYS_OTHER: int = 7
 # Festival planning: sales groups that sold at least this many times their normal pace before
 # the last festival are named in the brief as "stock up before the next one".
 FESTIVAL_LIFT_HIGHLIGHT: float = 2.0
+
+# The nightly clock (app/orchestrator/clock.py): from this time of the morning, on the computer's clock,
+# the night agents run once for the shop's day. The clock only decides WHEN to wake up; WHICH day the
+# agents work on is still AS_OF above. Change it with NIGHTLY_RUN_AT=05:30 in .env.
+NIGHTLY_RUN_AT: time = time.fromisoformat(os.getenv("NIGHTLY_RUN_AT") or "06:00")
+# How often the clock checks whether the morning run is due.
+CLOCK_CHECK_MINUTES: int = 10
 
 # The language the morning brief is written in (the owner can also chat in any language).
 OWNER_LANGUAGE: str = os.getenv("OWNER_LANGUAGE") or "English"

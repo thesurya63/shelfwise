@@ -140,3 +140,7 @@ details.delivery summary span:first-child { flex:1; }
 .formgrid label { display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:3px; }
 tr.pick { cursor:pointer; } tr.pick:hover td { background:var(--light); }
 input.phone { width:130px; }
+
+/* History page: an undo row is shown greyed, so the eye goes to the real changes */
+tr.undone td { color: var(--muted); }
+td .chg { font-weight:700; } td .chg.minus { color:var(--bad); } td .chg.plus { color:var(--ok); }

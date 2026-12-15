@@ -49,6 +49,8 @@ app/
     outcomes.py        READ ONLY checker: were the agents right? stock_outs (lost sales ₹), score_warnings
                        (catch rate, days early, false alarms, ₹ caught) on either list of a scheduler
                        replay (all flagged / top told), delivery_outcomes
+    history.py         who changed what (history) and undo of ONE change, same shop day only: never erase,
+                       always reverse (a whole bill, a delivery still on the shelf, wastage, an order)
     risk.py            READ ONLY ₹ at risk per warning: days_until_refill, money_at_risk,
                        ranked_warnings (5 'empty now' + 10 'running out soon' told, the rest 'watch')
     catalog.py         READ ONLY: find_products('Sun Lite oil') -> KS041 (word matching);
@@ -90,6 +92,10 @@ app/
     scheduler.py       the alarm clock: run_day() runs the night agents + brief and logs 'loop_run';
                        run_range() replays past mornings on rewound copies (never sees the future,
                        never touches shop.db) and saves them to logs/replay_<start>_<end>.json
+    clock.py           the nightly clock: from 6:00 (config.NIGHTLY_RUN_AT) runs run_day once every real
+                       calendar day for the shop day (AS_OF); catches up if the PC was off, never twice a
+                       day; the button doesn't block it; start() checks every 10 minutes
+                       (started by web/server.py; GET /api/last-run feeds the dashboard's 'agents last ran')
   channels/
     console.py         chat in the terminal (phase 2)
     whatsapp_cloud.py  real WhatsApp Cloud API (later: needs a Meta developer account)
@@ -98,12 +104,13 @@ app/
                        upgrades shop.db on start; tells the browser never to keep a stale page
     import_routes.py   /api/import/... : preview a file, ask the AI about columns, make the import draft
     product_routes.py  /api/products, /api/suppliers : the owner's own edits, straight to engine/products.py
-    static/index.html  page layout: Dashboard, Stock, Billing, Supplier bills, Import, Products, Approvals;
-                       ✦ chat button; brief popup
+    static/index.html  page layout: Dashboard, Stock, Billing, Supplier bills, Import, Products, Approvals,
+                       History; ✦ chat button; brief popup
     static/style.css   looks
     static/app.js      talking to the server, switching pages, live refresh, chat, brief popup
     static/pages/      one file per page: common.js (shared helpers, chase box), dashboard.js, stock.js,
-                       billing.js, bills.js, import.js, products.js, approvals.js (draft cards)
+                       billing.js, bills.js, import.js, products.js, approvals.js (draft cards),
+                       history.js (who changed what + Undo with a confirm, via /api/history)
   prompts/             one .txt per AI job: owner_assistant, morning_brief, sales_sync, stock_in
 tests/
   test_db.py           demo data loads fully: row counts, links, nothing forbidden loaded
@@ -122,10 +129,13 @@ tests/
   test_sales_sync.py   product matching and sale / wastage drafts
   test_stock_in.py     all 35 sample bill lines match; duplicate bills blocked; sums and dates checked
   test_orchestrator.py graph routing and the web server (fake model)
+  test_clock.py        5:59 no / 6:00 yes; once per real day; catch-up at 9:30 runs once; the button never
+                       blocks the clock; a broken night is reported, not crashed
   test_scheduler.py    replay can't see the future or change shop.db; 30 Nov replay = real night; run is logged;
                        each morning keeps both lists (all warned, top 10 told) with ₹ at risk
   test_outcomes.py     hand-checked cases: bread warned 16 Nov, out 17 Nov; false alarm; already out; deliveries;
                        list A vs list B on the same mornings; ₹ caught
+  test_history.py      undo a bill/delivery/wastage/order; refused if already undone, partly sold or yesterday
   test_risk.py         30 Nov: milk ₹891 at risk, biscuits ₹0 'watch'; 5 empty + 10 soon = ₹4,405 of ₹4,884
   test_overview.py     counter bill lowers stock at once (8 -> 6), all-or-nothing; stock list; what to order
   test_products.py     product / supplier checks: units, prices, MRP, GSTIN, phone, logging

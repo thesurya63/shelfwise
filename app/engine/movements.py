@@ -1,4 +1,5 @@
 """The only code allowed to change stock: record a sale, a counter bill, a delivery (receipt) or wastage.
+(The one exception is app/engine/history.py, which can reverse one of these changes the same day.)
 
 Ground rule 2: agents never write to the database themselves; they call these functions.
 Each function is one transaction — every table it touches changes together, or none do —

@@ -129,8 +129,9 @@ def _summary(day: date, results: list[dict], brief: dict, db_path: Path | None) 
 
 
 def run_day(day: date | None = None, use_ai: bool = True, chat_fn: Callable = chat,
-            db_path: Path | None = None, log: bool = True) -> dict:
+            db_path: Path | None = None, log: bool = True, by: str = "scheduler") -> dict:
     """Run the whole night once for one shop day: the four agents, then the brief.
+    by: who started it, kept in the log ("clock" = the nightly clock, "button" = the owner pressed it).
 
     On the real shop this creates drafts for the owner and writes a 'loop_run' line to event_log,
     so anyone can see when the loop last ran and what it found. Returns the night's summary.
@@ -149,7 +150,7 @@ def run_day(day: date | None = None, use_ai: bool = True, chat_fn: Callable = ch
             with conn:
                 log_event(conn, "loop_run", None, None, ACTOR,
                           {"brief": summary["brief"], "drafts": [d["draft_id"] for d in summary["drafts"]],
-                           "used_ai": summary["used_ai"], "cost_usd": summary["cost_usd"]}, day)
+                           "used_ai": summary["used_ai"], "cost_usd": summary["cost_usd"], "by": by}, day)
         finally:
             conn.close()
     return summary

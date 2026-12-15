@@ -123,3 +123,46 @@ def test_web_dashboard_deliveries_and_brief(client):
     assert len(client.get("/api/deliveries?limit=3").json()) == 3
     made = client.post("/api/brief").json()
     assert client.get("/api/brief").json()["reply"] == made["reply"]
+
+
+# ------------------------------------------------------------ the nightly clock in the app
+
+def test_web_last_run_before_and_after_the_button(client):
+    before = client.get("/api/last-run").json()
+    assert before["last"] is None and not before["ran_today"] and before["run_at"] == "06:00"
+    assert isinstance(before["due_now"], bool)
+    assert client.get("/api/brief").json() == {"reply": None}
+
+    made = client.post("/api/brief").json()
+    assert made["made_for"] == "2026-11-30" and made["drafts"]          # the night ran and drafted orders
+    after = client.get("/api/last-run").json()
+    assert after["last"]["by"] == "button" and not after["ran_today"]     # the button doesn't stop the clock
+    assert after["last"]["drafts_made"] == len(made["drafts"]) and after["pending_drafts"] >= len(made["drafts"])
+    assert client.get("/api/brief").json()["reply"] == made["reply"]    # kept in the log, survives a restart
+
+
+def test_tests_never_start_the_clock(client):
+    assert client.get("/api/last-run").json()["clock_on"] is False
+
+
+# ------------------------------------------------------------ history and undo in the app
+
+def test_web_history_and_undo_a_counter_bill(client):
+    client.post("/api/counter-bill", json={"lines": [{"sku_id": "KS007", "qty": 2}], "payment_mode": "Cash"})
+    rows = client.get("/api/history?day=today").json()
+    sale = next(r for r in rows if r["type"] == "sale")
+    assert sale["can_undo"] and sale["shelf_change"] == -2 and sale["product_name"] == "Homogenised Toned Milk"
+
+    done = client.post(f"/api/history/{sale['event_id']}/undo").json()
+    assert done["undone"][0]["stock_now"] == 8 and done["reply"].startswith("Undone:")
+    milk = next(s for s in client.get("/api/stock").json() if s["sku_id"] == "KS007")
+    assert milk["on_hand"] == 8
+
+    again = client.post(f"/api/history/{sale['event_id']}/undo")
+    assert again.status_code == 400 and "Already undone" in again.json()["detail"]
+    assert client.get("/api/history?actor=owner").json()[0]["type"] == "undo"      # who fixed it, on record
+
+
+def test_web_history_filters_by_day(client):
+    assert client.get("/api/history?day=2026-11-01").json() == []                # nothing was changed that day
+    assert client.post("/api/history/999999/undo").status_code == 400

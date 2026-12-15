@@ -22,6 +22,7 @@
     <a href="#import" data-page="import">Import</a>
     <a href="#products" data-page="products">Products</a>
     <a href="#approvals" data-page="approvals">Approvals <b id="badge" class="badge"></b></a>
+    <a href="#history" data-page="history">History</a>
   </nav>
   <div class="tools">
     <span class="live" title="Pages refresh by themselves every few seconds"><i></i> Live</span>
@@ -36,6 +37,7 @@
 <main>
   <!-- Dashboard: how the shop is doing right now -->
   <section class="page" id="page-dashboard">
+    <div class="panel" id="agentline"></div>
     <div class="cards" id="kpis"></div>
     <div class="two">
       <div class="panel">
@@ -155,6 +157,21 @@
       <div id="drafts"></div>
     </div>
   </section>
+
+  <!-- History: who changed what, and undo one change of today -->
+  <section class="page" id="page-history">
+    <div class="panel">
+      <h3>Who changed what <small>nothing is ever erased: an undo adds an entry that cancels the mistake</small></h3>
+      <div class="toolbar">
+        <div class="filters" id="historyday"></div>
+        <input id="historysearch" placeholder="Filter by product…">
+        <select id="historyactor"><option value="">Everyone</option></select>
+        <span class="meta" id="historycount"></span>
+      </div>
+      <div class="panel" id="historymsg" hidden></div>
+      <div class="scroll tall"><table id="historytable"></table></div>
+    </div>
+  </section>
 </main>
 
 <!-- Morning brief popup -->
@@ -185,6 +202,7 @@
 <script src="/static/pages/import.js"></script>
 <script src="/static/pages/products.js"></script>
 <script src="/static/pages/approvals.js"></script>
+<script src="/static/pages/history.js"></script>
 <script src="/static/app.js"></script>
 </body>
 </html>
