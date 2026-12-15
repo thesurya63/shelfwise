@@ -24,13 +24,10 @@ Addresses ("endpoints") the page uses:
     GET  /api/drafts                drafts waiting for approval
     POST /api/drafts/{id}/approve   owner approves (optionally with changed quantities)
     POST /api/drafts/{id}/skip      owner skips
-    GET  /api/history               who changed what, newest first (filters: day, sku, actor)
-    POST /api/history/{id}/undo     undo ONE change of today (a whole bill, a delivery, wastage, an order)
-    GET  /api/supplier-messages     one order message per supplier, for the owner to send themselves
-    POST /api/supplier-messages/sent the owner says it went out: logged, leaves the list
     POST /api/reset                 reload the demo shop (undo everything done in the app)
     /api/import...                  importing the shop's own software exports   (import_routes.py)
     /api/products, /api/suppliers   the Products page                           (product_routes.py)
+    /api/history, /api/supplier-messages  History page, Send to suppliers      (history_routes.py)
 
 On start it first brings shop.db up to date with schema.sql, keeping all data (app/db/migrate.py),
 then starts the nightly clock (app/orchestrator/clock.py): from 6:00 the night agents run by themselves
@@ -39,7 +36,7 @@ program, never when tests import this file.
 """
 
 import os
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 
 import uvicorn
@@ -52,11 +49,11 @@ from app import config
 from app.agents import stock_in
 from app.db import migrate
 from app.db.load_demo import load_demo
-from app.engine import drafts, history, overview, supplier_message
+from app.engine import drafts, overview
 from app.llm import chat
 from app.orchestrator import clock, scheduler
 from app.orchestrator.graph import handle
-from app.web import import_routes, product_routes
+from app.web import history_routes, import_routes, product_routes
 
 STATIC_DIR: Path = Path(__file__).parent / "static"
 DEMO_BILLS_DIR: Path = config.DATA_DIR / "bill_images"
@@ -70,6 +67,7 @@ app = FastAPI(title=f"{config.SHOP_NAME} - inventory agent")
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 app.include_router(import_routes.router)
 app.include_router(product_routes.router)
+app.include_router(history_routes.router)
 
 
 @app.middleware("http")
@@ -251,42 +249,6 @@ def approve(draft_id: str, body: Approval) -> dict:
 @app.post("/api/drafts/{draft_id}/skip")
 def skip(draft_id: str) -> dict:
     return _run({"type": "skip", "draft_id": draft_id})
-
-
-@app.get("/api/history")
-def change_history(day: str | None = None, sku: str | None = None, actor: str | None = None,
-                   limit: int = 100) -> list[dict]:
-    """day: 'today' for the shop's current day, a date like 2026-11-30, or empty for every day."""
-    shop_day = config.AS_OF if day == "today" else (date.fromisoformat(day) if day else None)
-    return history.history(shop_day, sku or None, actor or None, min(limit, 500), db_path=DB_PATH)
-
-
-@app.post("/api/history/{event_id}/undo")
-def undo_change(event_id: int) -> dict:
-    """The owner confirmed an undo on the History page. Refusals come back as a clear 400."""
-    try:
-        return history.undo(event_id, "owner", db_path=DB_PATH)
-    except ValueError as problem:
-        raise HTTPException(status_code=400, detail=str(problem))
-
-
-@app.get("/api/supplier-messages")
-def supplier_messages() -> list[dict]:
-    """Approved orders not yet told to the supplier, as one ready message per supplier. Nothing is sent."""
-    return supplier_message.messages_to_send(db_path=DB_PATH)
-
-
-class SentBody(BaseModel):
-    supplier_id: str
-    po_ids: list[str]
-
-
-@app.post("/api/supplier-messages/sent")
-def supplier_message_sent(body: SentBody) -> dict:
-    try:
-        return supplier_message.mark_sent(body.supplier_id, body.po_ids, "owner", db_path=DB_PATH)
-    except ValueError as problem:
-        raise HTTPException(status_code=400, detail=str(problem))
 
 
 @app.post("/api/reset")

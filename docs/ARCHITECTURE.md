@@ -106,6 +106,7 @@ app/
                        upgrades shop.db on start; tells the browser never to keep a stale page
     import_routes.py   /api/import/... : preview a file, ask the AI about columns, make the import draft
     product_routes.py  /api/products, /api/suppliers : the owner's own edits, straight to engine/products.py
+    history_routes.py  /api/history (+ undo), /api/supplier-messages (+ sent): History page and Send to suppliers
     static/index.html  page layout: Dashboard, Stock, Billing, Supplier bills, Import, Products, Approvals,
                        History; ✦ chat button; brief popup
     static/style.css   looks
