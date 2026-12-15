@@ -74,7 +74,8 @@ FESTIVAL_DAYS_BEFORE: int = 9
 # only when a message is sent, so tests and the engine never need it.
 OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
 LLM_MODEL: str = os.getenv("OPENROUTER_MODEL") or "anthropic/claude-haiku-5.5"
-SHOP_NAME: str = "Sri Balaji Kirana Stores"
+SHOP_NAME: str = "Sri Balaji Kirana Stores"   # the shop: used in supplier messages and the brief
+APP_NAME: str = "ShelfWise"                   # the app: shown big in the top bar; one app, many shops later
 
 # ---------------------------------------------------------------- agents (phase 3)
 # Expiry alerts: perishables (milk, bread) are warned 3 days ahead, because they normally live

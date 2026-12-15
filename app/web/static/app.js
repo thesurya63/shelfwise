@@ -167,8 +167,15 @@ $("reset").onclick = async () => {
 (async function start() {
   try {
     const shop = await api("/api/shop");
+    $("appname").textContent = shop.app_name;
     $("shopname").textContent = shop.shop_name;
-    $("today").textContent = "Today " + shop.today;
+    document.title = `${shop.app_name} · ${shop.shop_name}`;
+    // The DATE is the shop day (all numbers are for it, see AS_OF); the TIME is the real clock.
+    $("today").textContent = new Date(shop.today + "T00:00").toLocaleDateString("en-IN",
+      { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+    const tick = () => $("clock").textContent =
+      new Date().toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", second: "2-digit" });
+    tick(); setInterval(tick, 1000);
   } catch (e) { showError(e.message); }
   greet();
   await openPage();

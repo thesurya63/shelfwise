@@ -1,6 +1,9 @@
-// import.js: Import page. Read an export from the shop's own billing software (Tally, Marg, Busy,
-// Vyapar, ...), confirm which column is which, then make ONE import draft for Approvals
-// (or, for a closing-stock report, a list of differences). The server does all the reading.
+// import.js: Import page. The owner picks what the file is, drops the file, presses Import. That's all.
+// Behind the button (the server does all the reading):
+//   1. read the file and match its columns by known names (Tally, Marg, Busy, Vyapar... and ones seen before)
+//   2. if a needed column wasn't recognised, ask the AI once to match it (a tiny paid call)
+//   3. make ONE import draft for Approvals, or for a closing-stock file, list the differences
+// The owner never sees a column screen; the columns found are remembered for next time.
 
 const LABELS = {
   date: "Date", doc_no: "Invoice / bill no.", party: "Supplier", party_gstin: "Supplier GSTIN",
@@ -8,7 +11,13 @@ const LABELS = {
   rate: "Rate (per unit)", amount: "Amount", mrp: "MRP", gst_rate: "GST %", batch: "Batch", expiry: "Expiry",
   payment: "Payment mode",
 };
-const importState = { file: null, sample: "", preview: null };
+const importState = { file: null, sample: "" };
+
+// The one message line under the Import button (hidden when empty).
+function setResult(text, html = false) {
+  $("importresult").hidden = !text;
+  if (html) $("importresult").innerHTML = text; else $("importresult").textContent = text;
+}
 
 function importForm(extra = {}) {
   const form = new FormData();
@@ -19,66 +28,48 @@ function importForm(extra = {}) {
   return form;
 }
 
-function chosenMapping() {
-  const mapping = {};
-  document.querySelectorAll("#importmap select").forEach(s => { if (s.value) mapping[s.dataset.field] = s.value; });
-  return mapping;
-}
-
-function drawMapping(p) {
-  const options = col => `<option value="">— none —</option>` +
-    p.headers.map(h => `<option ${h === col ? "selected" : ""}>${safe(h)}</option>`).join("");
-  $("importmap").innerHTML = `
-    <div class="meta">${safe(p.file)} · ${p.rows} rows · columns found from <b>${safe(p.source)}</b>
-      ${p.title.length ? "· " + safe(p.title.join(" / ")) : ""}</div>
-    <table><tr><th>We need</th><th>Their column</th></tr>${p.fields.map(f => `<tr>
-      <td>${safe(LABELS[f] || f)}${p.required.includes(f) ? " *" : ""}</td>
-      <td><select data-field="${f}" class="${p.missing.includes(f) ? "missing" : ""}">${options(p.mapping[f])}</select></td></tr>`).join("")}
-    </table>
-    ${p.missing.length ? `<div class="warn">⚠ Not found: ${p.missing.map(f => safe(LABELS[f] || f)).join(", ")}.
-       Pick them above, or <button class="btn-light" id="importai">✦ Ask AI</button></div>` : ""}
-    <details><summary>First ${p.sample_rows.length} rows of the file</summary><div class="scroll"><table>
-      <tr>${p.headers.map(h => `<th>${safe(h)}</th>`).join("")}</tr>
-      ${p.sample_rows.map(r => `<tr>${p.headers.map(h => `<td>${safe(r[h])}</td>`).join("")}</tr>`).join("")}
-    </table></div></details>
-    <div class="actions"><label class="meta"><input type="checkbox" id="importremember" checked>
-      Remember these columns for next time</label>
-      <button class="btn" id="importgo">${$("importkind").value === "stock" ? "Compare with our stock" : "Make the draft"}</button></div>`;
-  if ($("importai")) $("importai").onclick = askAI;
-  $("importgo").onclick = runImport;
-}
-
-async function askAI() {
-  $("importresult").textContent = "Asking the AI which columns fit…";
+async function importAll() {
+  importState.sample = $("importsample").value;
+  importState.file = $("importfile").files[0] || null;
+  if (!importState.sample && !importState.file) { setResult("⚠ Choose a file first (or try a sample export)."); return; }
+  $("importread").disabled = true;
   try {
-    const r = await api("/api/import/suggest", { method: "POST", body: importForm({ mapping: JSON.stringify(chosenMapping()) }) });
-    importState.preview = { ...importState.preview, mapping: r.mapping, missing: r.missing, source: "AI suggestion — check it" };
-    drawMapping(importState.preview);
-    $("importresult").textContent = Object.keys(r.suggested).length ? "The AI filled the highlighted fields. Check them, then continue."
-                                                                     : "The AI couldn't match any more columns. Pick them yourself.";
-  } catch (e) { $("importresult").textContent = "⚠ " + e.message; }
-}
-
-async function runImport() {
-  $("importresult").textContent = "Working…";
-  try {
-    const r = await api("/api/import", { method: "POST", body: importForm({ mapping: JSON.stringify(chosenMapping()),
-                                                                          remember: $("importremember").checked }) });
+    setResult("📖 Reading the file…");
+    const p = await api("/api/import/preview", { method: "POST", body: importForm() });
+    let mapping = p.mapping, missing = p.missing;
+    if (missing.some(f => p.required.includes(f))) {
+      setResult("🤖 Some columns have unusual names. Asking the AI to match them…");
+      const r = await api("/api/import/suggest", { method: "POST", body: importForm({ mapping: JSON.stringify(mapping) }) });
+      mapping = r.mapping; missing = r.missing;
+    }
+    const stillMissing = missing.filter(f => p.required.includes(f));
+    if (stillMissing.length) {
+      setResult(`⚠ Couldn't find ${stillMissing.map(f => LABELS[f] || f).join(", ")} in this file. ` +
+                "Check it is the right kind of report (picked above), or export it again from your software.");
+      return;
+    }
+    setResult("⏳ Importing…");
+    const r = await api("/api/import", { method: "POST", body: importForm({ mapping: JSON.stringify(mapping), remember: true }) });
     if (r.kind === "stock") { drawStockReport(r.report); return; }
     const warn = r.warnings.map(w => `<div class="warn">⚠ ${safe(w)}</div>`).join("");
-    $("importresult").innerHTML = r.draft
-      ? `<div class="receipt">✅ ${safe(r.draft.draft_id)}: ${safe(r.draft.title)}.\nNothing has changed yet. <a href="#approvals">Open Approvals →</a></div>${warn}`
-      : `<div class="receipt">Nothing new to import.</div>${warn}`;
+    setResult(r.draft
+      ? `✅ <b>Done.</b> ${safe(String(p.rows))} rows read into draft ${safe(r.draft.draft_id)}: ${safe(r.draft.title)}. ` +
+        `Nothing changes until you approve it. <a href="#approvals"><b>Open Approvals →</b></a>${warn}`
+      : `✅ Nothing new to import: everything in this file is already in ShelfWise.${warn}`, true);
     updateBadge();
-  } catch (e) { $("importresult").textContent = "⚠ " + e.message; }
+  } catch (e) {
+    setResult("⚠ " + e.message);
+  } finally {
+    $("importread").disabled = false;
+  }
 }
 
 function drawStockReport(rep) {
-  $("importresult").innerHTML = `<div class="receipt">${rep.same} products match. ${rep.differences.length} differ. Nothing was changed.</div>
+  setResult(`✅ <b>${rep.same} products match, ${rep.differences.length} differ.</b> Nothing was changed.
     ${rep.differences.length ? `<table><tr><th>Product</th><th class="num">Their stock</th><th class="num">Ours</th><th class="num">Gap</th></tr>
       ${rep.differences.map(d => `<tr><td>${safe(d.product_name)} <small>${safe(d.sku_id)}</small></td><td class="num">${d.theirs}</td>
         <td class="num">${d.ours}</td><td class="num"><span class="status ${d.gap < 0 ? "out" : "low"}">${d.gap > 0 ? "+" : ""}${d.gap}</span></td></tr>`).join("")}</table>` : ""}
-    ${rep.unknown.length ? `<div class="warn">⚠ Not in our products: ${rep.unknown.map(safe).join(", ")}</div>` : ""}`;
+    ${rep.unknown.length ? `<div class="warn">⚠ Not in our products: ${rep.unknown.map(safe).join(", ")}</div>` : ""}`, true);
 }
 
 Pages.import = {
@@ -87,19 +78,36 @@ Pages.import = {
     const samples = await api("/api/import/samples");
     $("importsample").innerHTML = `<option value="">— or try a sample export —</option>` +
       samples.map(s => `<option>${safe(s)}</option>`).join("");
+    const pickKind = kind => {                       // the three big buttons set the (hidden) kind menu
+      $("importkind").value = kind;
+      document.querySelectorAll("#importkinds .kind").forEach(b => b.classList.toggle("on", b.dataset.kind === kind));
+      setResult("");
+    };
+    document.querySelectorAll("#importkinds .kind").forEach(b => b.onclick = () => pickKind(b.dataset.kind));
+    const showFile = () => {
+      const f = $("importfile").files[0];
+      $("importfilename").textContent = f ? `📄 ${f.name}` : "Drop the file here, or click to choose it";
+      $("importdrop").classList.toggle("has", !!f);
+      if (f) $("importsample").value = "";
+      setResult("");
+    };
+    $("importfile").onchange = showFile;
+    const drop = $("importdrop");
+    drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+    drop.ondragleave = () => drop.classList.remove("over");
+    drop.ondrop = e => {
+      e.preventDefault(); drop.classList.remove("over");
+      if (e.dataTransfer.files.length) { $("importfile").files = e.dataTransfer.files; showFile(); }
+    };
     $("importsample").onchange = () => {
       const s = $("importsample").value;
-      if (s) $("importkind").value = s.includes("sales") ? "sales" : s.includes("stock") ? "stock" : "purchases";
+      if (s) {
+        pickKind(s.includes("sales") ? "sales" : s.includes("stock") ? "stock" : "purchases");
+        $("importfile").value = ""; showFile();
+        $("importfilename").textContent = `🧪 Sample: ${s}`;
+      }
     };
-    $("importread").onclick = async () => {
-      importState.sample = $("importsample").value;
-      importState.file = $("importfile").files[0] || null;
-      $("importresult").textContent = "";
-      try {
-        importState.preview = await api("/api/import/preview", { method: "POST", body: importForm() });
-        drawMapping(importState.preview);
-      } catch (e) { $("importmap").innerHTML = ""; $("importresult").textContent = "⚠ " + e.message; }
-    };
+    $("importread").onclick = importAll;
   },
   async refresh() {},
 };

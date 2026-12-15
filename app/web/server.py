@@ -63,7 +63,7 @@ MAX_PHOTO_BYTES = 5 * 1024 * 1024        # 5 MB is plenty for a phone photo of a
 CHAT_FN = chat
 DB_PATH: Path | None = None
 
-app = FastAPI(title=f"{config.SHOP_NAME} - inventory agent")
+app = FastAPI(title=f"{config.APP_NAME} - {config.SHOP_NAME}")
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 app.include_router(import_routes.router)
 app.include_router(product_routes.router)
@@ -119,7 +119,8 @@ def page() -> FileResponse:
 
 @app.get("/api/shop")
 def shop() -> dict:
-    return {"shop_name": config.SHOP_NAME, "today": config.AS_OF.isoformat(), "model": config.LLM_MODEL}
+    return {"app_name": config.APP_NAME, "shop_name": config.SHOP_NAME, "today": config.AS_OF.isoformat(),
+            "model": config.LLM_MODEL}
 
 
 @app.get("/api/overview")

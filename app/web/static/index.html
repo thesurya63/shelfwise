@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inventory Agent</title>
+<title>ShelfWise</title>
 <link rel="stylesheet" href="/static/style.css">
 <!--
   The web app's layout only. Looks: style.css. Behaviour: pages/*.js (one file per page) and
@@ -13,7 +13,20 @@
 </head>
 <body>
 <header>
-  <div class="brand">🛒 <span id="shopname">Inventory Agent</span></div>
+  <div class="topbar">
+    <div class="when">
+      <span class="live" title="Pages refresh by themselves every few seconds"><i></i> Live</span>
+      <span id="today" title="The shop day all numbers are for"></span>
+      <b id="clock" title="Time now"></b>
+    </div>
+    <div class="brand"><span class="logo">📦</span> <span id="appname">ShelfWise</span>
+      <small id="shopname"></small></div>
+    <div class="tools">
+      <button class="btn-accent" id="briefbtn">☀️ Morning brief</button>
+      <span class="meta">AI: <b id="cost">$0.0000</b></span>
+      <button class="btn-ghost" id="reset" title="Undo every change made in the app">Reset demo</button>
+    </div>
+  </div>
   <nav>
     <a href="#dashboard" data-page="dashboard">Dashboard</a>
     <a href="#stock" data-page="stock">Stock</a>
@@ -24,13 +37,6 @@
     <a href="#approvals" data-page="approvals">Approvals <b id="badge" class="badge"></b></a>
     <a href="#history" data-page="history">History</a>
   </nav>
-  <div class="tools">
-    <span class="live" title="Pages refresh by themselves every few seconds"><i></i> Live</span>
-    <span class="meta" id="today"></span>
-    <button class="btn-light" id="briefbtn">☀️ Morning brief</button>
-    <span class="meta">AI: <b id="cost">$0.0000</b></span>
-    <button class="btn-ghost" id="reset" title="Undo every change made in the app">Reset demo</button>
-  </div>
 </header>
 <div id="error"></div>
 
@@ -117,23 +123,33 @@
 
   <!-- Import: read an export from the shop's own billing software -->
   <section class="page" id="page-import">
-    <div class="panel">
-      <h3>Import from your billing software <small>Tally, Marg, Busy, Vyapar, GoFrugal, myBillBook… export as .xlsx or .csv</small></h3>
-      <div class="toolbar">
-        <select id="importkind">
-          <option value="purchases">Purchase register (deliveries)</option>
-          <option value="sales">Sales register (bills)</option>
-          <option value="stock">Closing stock (compare only)</option>
-        </select>
+    <div class="pagehead"><h2>Import from your billing software</h2>
+      <small>Tally, Marg, Busy, Vyapar, GoFrugal, myBillBook… export the register as .xlsx or .csv and read it in here.
+        Nothing changes until you approve the draft.</small></div>
+
+    <div class="panel step" id="importstep1">
+      <h3><span class="stepno">1</span> What are you importing?</h3>
+      <select id="importkind" hidden>
+        <option value="purchases">purchases</option><option value="sales">sales</option><option value="stock">stock</option>
+      </select>
+      <div class="kinds" id="importkinds">
+        <button class="kind on" data-kind="purchases"><span>📦</span><b>Purchase register</b><small>deliveries from suppliers: stock goes up</small></button>
+        <button class="kind" data-kind="sales"><span>🧾</span><b>Sales register</b><small>the day's bills: stock goes down</small></button>
+        <button class="kind" data-kind="stock"><span>📋</span><b>Closing stock</b><small>compare their count with ours, nothing changes</small></button>
+      </div>
+      <label class="drop" id="importdrop">
         <input type="file" id="importfile" accept=".csv,.xlsx">
+        <span class="dropicon">⬆️</span>
+        <b id="importfilename">Drop the file here, or click to choose it</b>
+        <small>.xlsx or .csv</small>
+      </label>
+      <div class="toolbar center">
         <select id="importsample"></select>
-        <button class="btn" id="importread">Read file</button>
+        <button class="btn big" id="importread">Import →</button>
       </div>
-      <div class="two">
-        <div id="importmap"></div>
-        <div id="importresult" class="result"></div>
-      </div>
+      <div id="importresult" class="importmsg" hidden></div>
     </div>
+
   </section>
 
   <!-- Products: add or edit products and suppliers -->
