@@ -166,3 +166,22 @@ def test_web_history_and_undo_a_counter_bill(client):
 def test_web_history_filters_by_day(client):
     assert client.get("/api/history?day=2026-11-01").json() == []                # nothing was changed that day
     assert client.post("/api/history/999999/undo").status_code == 400
+
+
+# ------------------------------------------------------------ send to suppliers in the app
+
+def test_web_supplier_message_after_approval(client):
+    from app.engine import orders
+    from app.web import server
+    assert client.get("/api/supplier-messages").json() == []               # fresh shop: nothing to tell
+    po = orders.draft_purchase_order("KS018", "reorder", db_path=server.DB_PATH)["po_id"]
+    orders.approve_purchase_order(po, "owner", db_path=server.DB_PATH)
+
+    [msg] = client.get("/api/supplier-messages").json()
+    assert msg["supplier_name"] == "Ravi Vegetable Mandi" and "Tomato - Hybrid: 9 kg" in msg["text"]
+
+    sent = client.post("/api/supplier-messages/sent", json={"supplier_id": "SUP05", "po_ids": [po]})
+    assert sent.json()["reply"].startswith("Marked as sent to Ravi Vegetable Mandi")
+    assert client.get("/api/supplier-messages").json() == []
+    again = client.post("/api/supplier-messages/sent", json={"supplier_id": "SUP05", "po_ids": [po]})
+    assert again.status_code == 400 and "Nothing waiting" in again.json()["detail"]

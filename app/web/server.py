@@ -26,6 +26,8 @@ Addresses ("endpoints") the page uses:
     POST /api/drafts/{id}/skip      owner skips
     GET  /api/history               who changed what, newest first (filters: day, sku, actor)
     POST /api/history/{id}/undo     undo ONE change of today (a whole bill, a delivery, wastage, an order)
+    GET  /api/supplier-messages     one order message per supplier, for the owner to send themselves
+    POST /api/supplier-messages/sent the owner says it went out: logged, leaves the list
     POST /api/reset                 reload the demo shop (undo everything done in the app)
     /api/import...                  importing the shop's own software exports   (import_routes.py)
     /api/products, /api/suppliers   the Products page                           (product_routes.py)
@@ -50,7 +52,7 @@ from app import config
 from app.agents import stock_in
 from app.db import migrate
 from app.db.load_demo import load_demo
-from app.engine import drafts, history, overview
+from app.engine import drafts, history, overview, supplier_message
 from app.llm import chat
 from app.orchestrator import clock, scheduler
 from app.orchestrator.graph import handle
@@ -264,6 +266,25 @@ def undo_change(event_id: int) -> dict:
     """The owner confirmed an undo on the History page. Refusals come back as a clear 400."""
     try:
         return history.undo(event_id, "owner", db_path=DB_PATH)
+    except ValueError as problem:
+        raise HTTPException(status_code=400, detail=str(problem))
+
+
+@app.get("/api/supplier-messages")
+def supplier_messages() -> list[dict]:
+    """Approved orders not yet told to the supplier, as one ready message per supplier. Nothing is sent."""
+    return supplier_message.messages_to_send(db_path=DB_PATH)
+
+
+class SentBody(BaseModel):
+    supplier_id: str
+    po_ids: list[str]
+
+
+@app.post("/api/supplier-messages/sent")
+def supplier_message_sent(body: SentBody) -> dict:
+    try:
+        return supplier_message.mark_sent(body.supplier_id, body.po_ids, "owner", db_path=DB_PATH)
     except ValueError as problem:
         raise HTTPException(status_code=400, detail=str(problem))
 

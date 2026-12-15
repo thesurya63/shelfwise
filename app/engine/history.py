@@ -69,6 +69,8 @@ def _describe(e: dict) -> tuple[str, int | None]:
         return f"Order {d.get('po_id')} placed for {qty}", None
     if kind == "undo":
         return f"Undo of change #{d.get('undoes')}: {d.get('what', '')}", d.get("shelf_change")
+    if kind == "order_sent":
+        return f"Order {', '.join(d.get('po_ids', []))} sent to {d.get('supplier_name')}", None
     if kind.startswith("draft_"):
         return f"Draft {d.get('draft_id')} {kind.split('_', 1)[1]}", None
     return kind.replace("_", " ").capitalize(), None

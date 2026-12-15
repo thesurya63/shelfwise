@@ -96,6 +96,8 @@ date check); voice samples 8/8.
   - [x] Clock switched on in the app (CLOCK=off turns it off); the button and the clock share one run path
         (scheduler.run_day, logged with who started it); dashboard shows 'Agents last ran ... next run'
   - [ ] After approval: supplier message drafted, sent on a second yes (console first, WhatsApp in phase 4)
+    - [x] `engine/supplier_message.py`: one message per supplier, owner sends it and taps Sent (logged)
+    - [x] "Send to suppliers" box on the Approvals page (Copy + Sent buttons)
 - [ ] Then two weeks in one real shop. Ask it for one real export from its billing software first.
 
 ## First prompt for Claude Code

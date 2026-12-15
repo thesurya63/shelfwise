@@ -36,6 +36,10 @@ new suppliers, new products and deliveries, or the day's bills. Nothing changes 
 made today can be undone there (one click, then confirm). Nothing is erased: the undo is added as its own
 entry, so the history always shows the mistake and who fixed it. Older mistakes need a stock count.
 
+**Telling suppliers:** after you approve orders, the Approvals page shows one ready message per supplier
+(in the supplier's units, with the delivery date and payment terms). The app never sends it: copy it into
+WhatsApp or SMS yourself, then tap **Sent ✓** so the app records that the supplier was told.
+
 Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases in `docs/BUILD_PLAN.md`.
 
 ## Datasets

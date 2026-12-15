@@ -144,3 +144,6 @@ input.phone { width:130px; }
 /* History page: an undo row is shown greyed, so the eye goes to the real changes */
 tr.undone td { color: var(--muted); }
 td .chg { font-weight:700; } td .chg.minus { color:var(--bad); } td .chg.plus { color:var(--ok); }
+
+/* Send to suppliers: the message is shown exactly as it will be sent */
+.sendcard pre.message { white-space:pre-wrap; background:#f7f7f2; border:1px solid #e3e3dc; border-radius:6px; padding:8px 10px; font:inherit; margin:6px 0; }

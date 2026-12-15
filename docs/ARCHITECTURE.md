@@ -51,6 +51,8 @@ app/
                        replay (all flagged / top told), delivery_outcomes
     history.py         who changed what (history) and undo of ONE change, same shop day only: never erase,
                        always reverse (a whole bill, a delivery still on the shelf, wastage, an order)
+    supplier_message.py after approval: ONE order message per supplier, in the supplier's units, for the
+                       owner to send (the app never sends); mark_sent logs it so it leaves the list
     risk.py            READ ONLY ₹ at risk per warning: days_until_refill, money_at_risk,
                        ranked_warnings (5 'empty now' + 10 'running out soon' told, the rest 'watch')
     catalog.py         READ ONLY: find_products('Sun Lite oil') -> KS041 (word matching);
@@ -109,7 +111,7 @@ app/
     static/style.css   looks
     static/app.js      talking to the server, switching pages, live refresh, chat, brief popup
     static/pages/      one file per page: common.js (shared helpers, chase box), dashboard.js, stock.js,
-                       billing.js, bills.js, import.js, products.js, approvals.js (draft cards),
+                       billing.js, bills.js, import.js, products.js, approvals.js (draft cards + Send to suppliers),
                        history.js (who changed what + Undo with a confirm, via /api/history)
   prompts/             one .txt per AI job: owner_assistant, morning_brief, sales_sync, stock_in
 tests/
@@ -136,6 +138,7 @@ tests/
   test_outcomes.py     hand-checked cases: bread warned 16 Nov, out 17 Nov; false alarm; already out; deliveries;
                        list A vs list B on the same mornings; ₹ caught
   test_history.py      undo a bill/delivery/wastage/order; refused if already undone, partly sold or yesterday
+  test_supplier_message.py one message per supplier, crates not units, sent once, drafts/cancelled left out
   test_risk.py         30 Nov: milk ₹891 at risk, biscuits ₹0 'watch'; 5 empty + 10 soon = ₹4,405 of ₹4,884
   test_overview.py     counter bill lowers stock at once (8 -> 6), all-or-nothing; stock list; what to order
   test_products.py     product / supplier checks: units, prices, MRP, GSTIN, phone, logging

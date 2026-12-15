@@ -7,8 +7,55 @@ Pages.approvals = {
     const box = $("drafts");
     box.innerHTML = list.length ? "" : `<div class="empty">Nothing is waiting for you.</div>`;
     list.forEach(d => box.appendChild(draftCard(d)));
+    await drawSendBox();
   },
 };
+
+// ------------------------------------------------ Send to suppliers
+// After the owner approves orders, one ready message per supplier. The app never sends it: the owner
+// copies it into WhatsApp / SMS (or reads it out on a call), then taps Sent so the app records it.
+
+async function drawSendBox() {
+  const list = await api("/api/supplier-messages");
+  $("sendbox").hidden = list.length === 0;
+  $("sendlist").innerHTML = "";
+  list.forEach(m => $("sendlist").appendChild(sendCard(m)));
+}
+
+function sendCard(m) {
+  const card = document.createElement("div");
+  card.className = "draft sendcard";
+  const phone = m.phone ? `📞 <a href="tel:${safe(m.phone)}"><b>${safe(m.phone)}</b></a>`
+                        : `<small>no phone saved: add it on the <a href="#products">Products</a> page</small>`;
+  card.innerHTML = `
+    <div class="title">${safe(m.supplier_name)} · ${m.po_ids.length} order(s) · deliver by ${safe(m.deliver_by)}</div>
+    <div class="who">${phone}</div>
+    ${m.notes.map(n => `<div class="warn">⚠ ${safe(n)}</div>`).join("")}
+    <pre class="message">${safe(m.text)}</pre>
+    <div class="actions"><button class="btn-light copy">Copy message</button>
+      <button class="btn sent">Sent ✓</button></div>`;
+  card.querySelector(".copy").onclick = async e => {
+    try { await navigator.clipboard.writeText(m.text); e.target.textContent = "Copied ✓"; }
+    catch {                                // clipboard can be blocked: select the text so Ctrl+C works
+      const range = document.createRange();
+      range.selectNodeContents(card.querySelector("pre.message"));
+      getSelection().removeAllRanges(); getSelection().addRange(range);
+      e.target.textContent = "Selected: press Ctrl+C";
+    }
+  };
+  card.querySelector(".sent").onclick = async () => {
+    card.querySelectorAll("button").forEach(b => b.disabled = true);
+    try {
+      const done = await api("/api/supplier-messages/sent", { method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ supplier_id: m.supplier_id, po_ids: m.po_ids }) });
+      const note = document.createElement("div");
+      note.className = "receipt"; note.textContent = done.reply;
+      card.replaceWith(note);
+    } catch (e) { showError(e.message); card.querySelectorAll("button").forEach(b => b.disabled = false); }
+  };
+  return card;
+}
 
 // What to show next to a line, by kind. Import lines (from the shop's own software) come in 4 types.
 function lineNote(l) {
@@ -70,5 +117,6 @@ async function decide(id, action, card) {
     note.className = "receipt"; note.textContent = result.reply;
     card.replaceWith(note);
     updateBadge();
+    if (action === "approve") await drawSendBox();     // an approved order now needs telling to the supplier
   } catch (e) { showError(e.message); card.querySelectorAll("button").forEach(b => b.disabled = false); }
 }
