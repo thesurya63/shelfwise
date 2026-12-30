@@ -1,8 +1,101 @@
-# Grocery Inventory Data Pack
+# ShelfWise: AI inventory agents for Indian kirana shops
 
-Sample and learning data for building inventory agents for supermarkets, kirana stores and food shops.
-**All money is in Indian rupees (₹).**
-Full guide: https://claude.ai/artifact/2hcEqCJDcJDMc3GerpBWDb
+ShelfWise watches a grocery shop's stock and does the routine work: it warns what is about to run out, drafts
+supplier orders, spots expiring stock and wrong bills, and answers the owner's questions. **It only drafts;
+nothing is ordered, sold or thrown away until the owner approves.** All money is in Indian rupees (₹).
+
+Today it is a web app that runs on the shop's own computer, with a demo shop to try it on. WhatsApp and more
+languages come later.
+
+## What it does
+
+| Page | What the owner gets |
+|---|---|
+| **Dashboard** | Stock value, what is out, low or expiring, today's sales, late deliveries, what to order |
+| **Stock** | Every product live: units left, sales per day, days of cover, next expiry |
+| **Billing** | A counter bill; stock goes down at once |
+| **Supplier bills** | A photo of a bill becomes a delivery draft |
+| **Import** | Purchase, sales or stock exports from Tally, Marg, Busy, Vyapar and others |
+| **Products** | Add or edit products and suppliers |
+| **Approvals** | Every draft from the agents, plus a ready message for each supplier |
+| **History** | Who changed what, and undo one change made today |
+
+There is also a chat assistant (✦) and a ☀️ Morning brief that starts with the money at risk today.
+
+## How it works
+
+```
+ clock (06:00), chat, bill photo, import file
+                     │
+                     ▼
+            app/orchestrator/      decides which agent handles it
+                     │
+                     ▼
+              app/agents/          read the shop, explain, make DRAFTS only
+                     │
+                     ▼
+        owner approves or skips    the approval gate
+                     │
+                     ▼
+              app/engine/          all the maths; the only code that changes stock
+                     │
+                     ▼
+             app/db/shop.db        SQLite; every change is also written to a log
+```
+
+The AI (Claude, through OpenRouter) reads messages and photos and writes the explanations. **It never does the
+maths:** stock, reorder points, expiry and money all come from tested Python code.
+
+## Project tree
+
+```
+inventory agent/
+├── README.md                 this file
+├── CLAUDE.md                 the rules this project is built by
+├── requirements.txt          Python packages
+├── .env.example              names of the settings and secrets needed (no real values)
+│
+├── app/                      ALL THE APPLICATION CODE
+│   ├── config.py             the shop's "today", names and rule numbers
+│   ├── llm.py                the only file that calls the AI model
+│   ├── agents/               one file per agent
+│   │   ├── owner_assistant.py    answers the owner's questions
+│   │   ├── reorder.py            drafts supplier orders
+│   │   ├── expiry_waste.py       expiry alerts and wastage
+│   │   ├── data_checker.py       count gaps, prices above MRP, duplicate bill lines
+│   │   ├── insights.py           yesterday's sales, dead stock, festival demand
+│   │   ├── morning_brief.py      puts the night's findings in one message
+│   │   ├── sales_sync.py         "2 bread sold" → a sale draft
+│   │   └── stock_in.py           bill photo → a delivery draft
+│   ├── engine/               the maths and the only code that changes stock
+│   │   ├── stock.py  orders.py  movements.py  drafts.py      stock, orders, changes, approvals
+│   │   ├── risk.py  outcomes.py                              ₹ at risk; were the warnings right?
+│   │   ├── history.py  supplier_message.py                   undo one change; message per supplier
+│   │   └── catalog.py  products.py  checks.py  trends.py  reports.py  overview.py
+│   ├── importers/            reads exports from the shop's own billing software
+│   ├── orchestrator/         graph.py (routing), scheduler.py (night run), clock.py (daily at 06:00)
+│   ├── tools/registry.py     the read-only tools the assistant may use
+│   ├── prompts/              the AI's instructions, as text files
+│   ├── channels/console.py   chat in the terminal
+│   ├── db/                   schema.sql, load_demo.py, migrate.py, connection.py
+│   └── web/                  server.py and its routes
+│       └── static/           index.html, style.css, app.js
+│           └── pages/        one JavaScript file per page
+│
+├── tests/                    pytest tests, one file per area (samples/ = example exports)
+├── evals/                    scores the real AI on planted problems, bills and messages (costs a little)
+├── data/                     read-only source data
+│   ├── demo_kirana/          the demo shop: 142 products, 90 days
+│   ├── clean/                cleaned extra datasets
+│   └── raw/                  the original downloads
+├── spreadsheets/             the same datasets as Excel workbooks
+├── scripts/                  built the datasets and sample files
+└── docs/
+    ├── ARCHITECTURE.md       every file explained, and the design decisions
+    └── BUILD_PLAN.md         what is built and what comes next
+```
+
+Not in git: `.env` (secrets), `.venv/`, `app/db/shop.db` (built from `data/`) and `logs/`.
 
 ## Set up and run (Windows PowerShell)
 
@@ -28,8 +121,8 @@ python -m scripts.make_import_samples # remake the sample billing-software expor
 ```
 
 **Shops that already bill on a computer:** open the web app's **Import** page, export the purchase or sales
-register from Tally / Marg / Busy / Vyapar / GoFrugal / myBillBook as .xlsx or .csv, and read it in. The app
-shows which column it thinks is which (confirm once; it remembers), then makes ONE draft on the Approvals page:
+register from Tally / Marg / Busy / Vyapar / GoFrugal / myBillBook as .xlsx or .csv, drop it in and press Import.
+The columns are matched automatically (the AI is asked only about unusual names), then ONE draft is made on the Approvals page:
 new suppliers, new products and deliveries, or the day's bills. Nothing changes until you approve.
 
 **Fixing a mistake:** the **History** page lists who changed what. A bill, delivery, wastage entry or order
@@ -43,6 +136,8 @@ WhatsApp or SMS yourself, then tap **Sent ✓** so the app records that the supp
 Rules for building are in `CLAUDE.md`; design in `docs/ARCHITECTURE.md`; phases in `docs/BUILD_PLAN.md`.
 
 ## Datasets
+
+Full guide to the data: https://claude.ai/artifact/2hcEqCJDcJDMc3GerpBWDb
 
 | # | Workbook | Shape | Clean rows | Real? |
 |---|---|---|---|---|
