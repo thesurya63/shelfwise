@@ -7,6 +7,10 @@ nothing is ordered, sold or thrown away until the owner approves.** All money is
 Today it is a web app that runs on the shop's own computer, with a demo shop to try it on. WhatsApp and more
 languages come later.
 
+![The dashboard: stock value, what is out or low, sales, late deliveries and what to order](docs/screenshot_dashboard.png)
+
+*The dashboard. All pictures show the demo shop, which is made up.*
+
 ## What it does
 
 | Page | What the owner gets |
@@ -21,6 +25,21 @@ languages come later.
 | **History** | Who changed what, and undo one change made today |
 
 There is also a chat assistant (✦) and a ☀️ Morning brief that starts with the money at risk today.
+
+### Approvals: the agents suggest, the owner decides
+
+![Two drafts waiting for the owner, with warnings and Approve and Skip buttons](docs/screenshot_approvals.png)
+
+The owner's message said only "milk", so the agent says it guessed which one and warns that none is on the shelf. Nothing changes until
+the owner presses Approve.
+
+### Morning brief: the biggest losses first
+
+![The morning brief, listing products that are empty or running out with the rupees at risk](docs/screenshot_morning_brief.png)
+
+### Stock: every product, live
+
+![The stock page with units left, reorder level, sales per day, days of cover and next expiry](docs/screenshot_stock.png)
 
 ## How it works
 
@@ -92,7 +111,8 @@ inventory agent/
 ├── scripts/                  built the datasets and sample files
 └── docs/
     ├── ARCHITECTURE.md       every file explained, and the design decisions
-    └── BUILD_PLAN.md         what is built and what comes next
+    ├── BUILD_PLAN.md         what is built and what comes next
+    └── screenshot_*.png      the pictures in this README
 ```
 
 Not in git: `.env` (secrets), `.venv/`, `app/db/shop.db` (built from `data/`) and `logs/`.
